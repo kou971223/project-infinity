@@ -1,8 +1,8 @@
 {
   "schema": "PINF-RESEARCH-2",
-  "at": "2026-12-02T03:28:06.055643+00:00",
+  "at": "2026-12-03T08:10:15.191112+00:00",
   "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
-  "runId": "46802735398",
+  "runId": "47064104398",
   "parents": {
     "knowledge": "ba5abbcdbdacb0e4660cc04d580c12dca6eb03d7c9e32739cac861f5bc31a5b9",
     "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
@@ -14,9 +14,9 @@
       "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
       "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-02T03:28:05.769190+00:00",
+      "checkedAt": "2026-12-03T08:10:14.694561+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-      "sourceHash": "c2d26934ec3a83f4af47be97723e2ee3860c3cf820915fb9126df90a0c9d12c9"
+      "sourceHash": "04ccf112fd3c29e21a627cf2d80c554e1bbe8e81541da06c469fc6e126067a9c"
     },
     {
       "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -24,18 +24,73 @@
       "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
       "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-02T03:28:05.994843+00:00",
+      "checkedAt": "2026-12-03T08:10:15.077386+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-      "sourceHash": "b1d7f386fcaaca6bf93d42a93b01ca2dbcf22a9149439ba41a512a524eb038b2"
-    }
-  ],
-  "sourceFailures": [
+      "sourceHash": "192370ce8088ff5b512e942f5af9642e563955f7ecde7de80d6809f02d473989"
+    },
     {
-      "url": "https://rss.arxiv.org/rss/cs.AI",
-      "error": "ValueError"
+      "url": "https://arxiv.org/abs/2612.02471",
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "excerpt": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False stateme",
+      "excerptHash": "71a843f75e3740f6b9ee6b865565d260e5317be37e1313e89bafe05200554d36",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-03T08:10:15.187127+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02533",
+      "title": "A possible path towards intelligence",
+      "excerpt": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the critical region, the network self-organises as a rand",
+      "excerptHash": "f930c23d7a62dd81a6c520c4da0fca53c15aae4a9e619dbc9a5230f4942b633c",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-03T08:10:15.187746+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02538",
+      "title": "Language models as blind estimators of real-world health data",
+      "excerpt": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and computed the true values from the data; for the credentialed datasets only aggregates left the approved envi",
+      "excerptHash": "8230c2f30527162e4cca65af3737c02d4efc3dcf68b5aa47f3884ddf5206981f",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-03T08:10:15.188363+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02543",
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "excerpt": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible",
+      "excerptHash": "4faf743eb5d28e38d76fa5c31dba67e71cb08d94d27149b35479b8754fc55d9e",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-03T08:10:15.188960+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02621",
+      "title": "Multimodal AI Detection In Two Words",
+      "excerpt": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism learning from steering of text generation to multimodal classification. We add two tokens $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$, to the vocabulary of an otherwise-frozen multimodal LLM (MLLM",
+      "excerptHash": "c99c6b23a6f5da8fd99280c9df9ee054c1961c17590d5488cc1d21b1a7a86eab",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-03T08:10:15.189566+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02704",
+      "title": "Detecting Abliteration as a Projection of the Base Weights",
+      "excerpt": "arXiv:2612.02704v1 Announce Type: new Abstract: Abliteration is a cheap and common way to remove refusal behavior from open-weight language models. Since it removes parts of the weight matrix by projection, the difference in base and abliterated weights is a projection of the base weights. Thus, we propose a statistic that detects abliteration by measuring how far this difference is from a projection of the base weights. Evaluated on 72 labeled public derivatives of five base models, it separates all 14 abliterations from all 58 other models, given the base model's weights. The statistic is co",
+      "excerptHash": "05a5349436868469ac7b25c7b1388385bb52919a9213b7254e77c27c58151d70",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-03T08:10:15.190155+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
     }
   ],
-  "task": "discount",
+  "sourceFailures": [],
+  "task": "mean",
   "privateDataUsed": false,
   "generationAttempts": [
     {
@@ -49,72 +104,76 @@
   ],
   "programFailure": "UPSTREAM_BUSY",
   "synthesis": {
-    "trainingSeed": 253068949794399,
+    "trainingSeed": 63266048225732,
     "trainingExamples": [
       {
         "args": {
-          "amount": "800.02",
-          "rate": "-1446.82"
+          "a": "6161.49",
+          "b": "895.18",
+          "c": "-7255.29"
         },
-        "expected": "3093717341/250000"
+        "expected": "-9931/150"
       },
       {
         "args": {
-          "amount": "-4366.21",
-          "rate": "5211.28"
+          "a": "-9180.77",
+          "b": "9291.25",
+          "c": "-5742.08"
         },
-        "expected": "27896152311/125000"
+        "expected": "-9386/5"
       },
       {
         "args": {
-          "amount": "6933.06",
-          "rate": "7230.82"
+          "a": "-4397.73",
+          "b": "1285.86",
+          "c": "4681.05"
         },
-        "expected": "-123596007273/250000"
+        "expected": "26153/50"
       },
       {
         "args": {
-          "amount": "-7535.53",
-          "rate": "8501.20"
+          "a": "-5669.92",
+          "b": "-8133.37",
+          "c": "-1923.50"
         },
-        "expected": "15826873659/25000"
+        "expected": "-1572679/300"
       }
     ],
-    "examined": 55145,
-    "states": 23806,
+    "examined": 15345,
+    "states": 6009,
     "cost": 7
   },
   "programCandidate": {
-    "task": "discount",
+    "task": "mean",
     "expression": [
       "div",
       [
-        "mul",
+        "add",
         [
-          "sub",
+          "add",
           [
-            "const",
-            "100"
+            "var",
+            "a"
           ],
           [
             "var",
-            "rate"
+            "b"
           ]
         ],
         [
           "var",
-          "amount"
+          "c"
         ]
       ],
       [
         "const",
-        "100"
+        "3"
       ]
     ],
     "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
   },
   "candidateOrigin": "local_enumerative_synthesis",
-  "frozenHash": "c42b796ff9da234c1792e8aa9e262f75225c83b57de9af390ebb66fbfd31e654",
+  "frozenHash": "9d4153face81ba49c9578edf64b54c11359dddda9b2aaca638b84a6dfa958f14",
   "knowledgeEvidence": {
     "protocol": "PINF-SOURCE-MATCH-1",
     "verifiedCards": [
@@ -124,9 +183,9 @@
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
         "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-02T03:28:05.769190+00:00",
+        "checkedAt": "2026-12-03T08:10:14.694561+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-        "sourceHash": "c2d26934ec3a83f4af47be97723e2ee3860c3cf820915fb9126df90a0c9d12c9"
+        "sourceHash": "04ccf112fd3c29e21a627cf2d80c554e1bbe8e81541da06c469fc6e126067a9c"
       },
       {
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -134,535 +193,654 @@
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
         "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-02T03:28:05.994843+00:00",
+        "checkedAt": "2026-12-03T08:10:15.077386+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-        "sourceHash": "b1d7f386fcaaca6bf93d42a93b01ca2dbcf22a9149439ba41a512a524eb038b2"
+        "sourceHash": "192370ce8088ff5b512e942f5af9642e563955f7ecde7de80d6809f02d473989"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02471",
+        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "excerpt": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False stateme",
+        "excerptHash": "71a843f75e3740f6b9ee6b865565d260e5317be37e1313e89bafe05200554d36",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-03T08:10:15.187127+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02533",
+        "title": "A possible path towards intelligence",
+        "excerpt": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the critical region, the network self-organises as a rand",
+        "excerptHash": "f930c23d7a62dd81a6c520c4da0fca53c15aae4a9e619dbc9a5230f4942b633c",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-03T08:10:15.187746+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02538",
+        "title": "Language models as blind estimators of real-world health data",
+        "excerpt": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and computed the true values from the data; for the credentialed datasets only aggregates left the approved envi",
+        "excerptHash": "8230c2f30527162e4cca65af3737c02d4efc3dcf68b5aa47f3884ddf5206981f",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-03T08:10:15.188363+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02543",
+        "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+        "excerpt": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible",
+        "excerptHash": "4faf743eb5d28e38d76fa5c31dba67e71cb08d94d27149b35479b8754fc55d9e",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-03T08:10:15.188960+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02621",
+        "title": "Multimodal AI Detection In Two Words",
+        "excerpt": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism learning from steering of text generation to multimodal classification. We add two tokens $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$, to the vocabulary of an otherwise-frozen multimodal LLM (MLLM",
+        "excerptHash": "c99c6b23a6f5da8fd99280c9df9ee054c1961c17590d5488cc1d21b1a7a86eab",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-03T08:10:15.189566+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.02704",
+        "title": "Detecting Abliteration as a Projection of the Base Weights",
+        "excerpt": "arXiv:2612.02704v1 Announce Type: new Abstract: Abliteration is a cheap and common way to remove refusal behavior from open-weight language models. Since it removes parts of the weight matrix by projection, the difference in base and abliterated weights is a projection of the base weights. Thus, we propose a statistic that detects abliteration by measuring how far this difference is from a projection of the base weights. Evaluated on 72 labeled public derivatives of five base models, it separates all 14 abliterations from all 58 other models, given the base model's weights. The statistic is co",
+        "excerptHash": "05a5349436868469ac7b25c7b1388385bb52919a9213b7254e77c27c58151d70",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-03T08:10:15.190155+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39"
       }
     ],
     "rejected": [],
-    "failures": [
-      {
-        "url": "https://rss.arxiv.org/rss/cs.AI",
-        "error": "ValueError"
-      }
-    ]
+    "failures": []
   },
   "programEvidence": {
     "protocol": "PINF-PROGRAM-TEST-1",
-    "candidateHash": "c1dc18c52d1974dfed21804cde39729d94e18f15d8cdd7ca899a186768151df7",
-    "seed": 85424304321740,
+    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
+    "seed": 55143381316298,
     "cases": [
       {
         "args": {
-          "amount": "0",
-          "rate": "0"
+          "a": "0",
+          "b": "0",
+          "c": "0"
         },
         "expected": "0",
         "reply": "0"
       },
       {
         "args": {
-          "amount": "1",
-          "rate": "1"
+          "a": "1",
+          "b": "1",
+          "c": "1"
         },
-        "expected": "99/100",
-        "reply": "99/100"
+        "expected": "1",
+        "reply": "1"
       },
       {
         "args": {
-          "amount": "-1",
-          "rate": "-1"
+          "a": "-1",
+          "b": "-1",
+          "c": "-1"
         },
-        "expected": "-101/100",
-        "reply": "-101/100"
+        "expected": "-1",
+        "reply": "-1"
       },
       {
         "args": {
-          "amount": "-6700.63",
-          "rate": "-9814.44"
+          "a": "9213.29",
+          "b": "-7576.98",
+          "c": "-8137.78"
         },
-        "expected": "-166082485243/250000",
-        "reply": "-166082485243/250000"
+        "expected": "-650147/300",
+        "reply": "-650147/300"
       },
       {
         "args": {
-          "amount": "9948.38",
-          "rate": "-9028.30"
+          "a": "52.92",
+          "b": "-3457.67",
+          "c": "3583.97"
         },
-        "expected": "45405898577/50000",
-        "reply": "45405898577/50000"
+        "expected": "2987/50",
+        "reply": "2987/50"
       },
       {
         "args": {
-          "amount": "-1612.19",
-          "rate": "1304.82"
+          "a": "-664.91",
+          "b": "8043.61",
+          "c": "851.25"
         },
-        "expected": "9711993779/500000",
-        "reply": "9711993779/500000"
+        "expected": "164599/60",
+        "reply": "164599/60"
       },
       {
         "args": {
-          "amount": "6008.79",
-          "rate": "-2370.44"
+          "a": "-5272.65",
+          "b": "-6061.35",
+          "c": "47.54"
         },
-        "expected": "37110887919/250000",
-        "reply": "37110887919/250000"
+        "expected": "-564323/150",
+        "reply": "-564323/150"
       },
       {
         "args": {
-          "amount": "1585.14",
-          "rate": "6952.31"
+          "a": "3597.97",
+          "b": "-9002.14",
+          "c": "350.92"
         },
-        "expected": "-54309353367/500000",
-        "reply": "-54309353367/500000"
+        "expected": "-20213/12",
+        "reply": "-20213/12"
       },
       {
         "args": {
-          "amount": "2244.25",
-          "rate": "-8295.28"
+          "a": "2718.16",
+          "b": "2090.33",
+          "c": "-9878.00"
         },
-        "expected": "942055357/5000",
-        "reply": "942055357/5000"
+        "expected": "-506951/300",
+        "reply": "-506951/300"
       },
       {
         "args": {
-          "amount": "1378.72",
-          "rate": "-6847.36"
+          "a": "-2500.84",
+          "b": "5499.62",
+          "c": "-2840.62"
         },
-        "expected": "1496635028/15625",
-        "reply": "1496635028/15625"
+        "expected": "1318/25",
+        "reply": "1318/25"
       },
       {
         "args": {
-          "amount": "2723.43",
-          "rate": "4267.44"
+          "a": "-6495.30",
+          "b": "-1579.89",
+          "c": "5401.21"
         },
-        "expected": "-14187163899/125000",
-        "reply": "-14187163899/125000"
+        "expected": "-133699/150",
+        "reply": "-133699/150"
       },
       {
         "args": {
-          "amount": "5879.46",
-          "rate": "-3553.97"
+          "a": "5459.96",
+          "b": "3253.21",
+          "c": "8910.39"
         },
-        "expected": "107416852281/500000",
-        "reply": "107416852281/500000"
+        "expected": "146863/25",
+        "reply": "146863/25"
       },
       {
         "args": {
-          "amount": "1423.13",
-          "rate": "3106.96"
+          "a": "9105.93",
+          "b": "6952.15",
+          "c": "-2987.20"
         },
-        "expected": "-5349118731/125000",
-        "reply": "-5349118731/125000"
+        "expected": "108924/25",
+        "reply": "108924/25"
       },
       {
         "args": {
-          "amount": "9276.80",
-          "rate": "-9587.88"
+          "a": "-1783.33",
+          "b": "-4850.30",
+          "c": "4836.15"
         },
-        "expected": "2808516412/3125",
-        "reply": "2808516412/3125"
+        "expected": "-14979/25",
+        "reply": "-14979/25"
       },
       {
         "args": {
-          "amount": "1030.66",
-          "rate": "4762.57"
+          "a": "9089.31",
+          "b": "-2343.26",
+          "c": "443.30"
         },
-        "expected": "-24027621981/500000",
-        "reply": "-24027621981/500000"
+        "expected": "47929/20",
+        "reply": "47929/20"
       },
       {
         "args": {
-          "amount": "-2254.56",
-          "rate": "-7631.04"
+          "a": "-8213.78",
+          "b": "-4155.87",
+          "c": "-1861.14"
         },
-        "expected": "-2723452116/15625",
-        "reply": "-2723452116/15625"
+        "expected": "-1423079/300",
+        "reply": "-1423079/300"
       },
       {
         "args": {
-          "amount": "7221.06",
-          "rate": "9512.21"
+          "a": "4832.87",
+          "b": "3880.26",
+          "c": "59.09"
         },
-        "expected": "-339830665713/500000",
-        "reply": "-339830665713/500000"
+        "expected": "438611/150",
+        "reply": "438611/150"
       },
       {
         "args": {
-          "amount": "-1974.53",
-          "rate": "-2414.18"
+          "a": "-6722.13",
+          "b": "2208.99",
+          "c": "-3532.63"
         },
-        "expected": "-24821619177/500000",
-        "reply": "-24821619177/500000"
+        "expected": "-804577/300",
+        "reply": "-804577/300"
       },
       {
         "args": {
-          "amount": "1407.11",
-          "rate": "-8688.51"
+          "a": "3922.56",
+          "b": "263.35",
+          "c": "-7427.63"
         },
-        "expected": "123664003061/1000000",
-        "reply": "123664003061/1000000"
+        "expected": "-81043/75",
+        "reply": "-81043/75"
       },
       {
         "args": {
-          "amount": "-5095.41",
-          "rate": "-7617.29"
+          "a": "-6335.00",
+          "b": "3793.05",
+          "c": "2681.70"
         },
-        "expected": "-393227566389/1000000",
-        "reply": "-393227566389/1000000"
+        "expected": "559/12",
+        "reply": "559/12"
       },
       {
         "args": {
-          "amount": "304.75",
-          "rate": "-6127.40"
+          "a": "3730.17",
+          "b": "-4793.63",
+          "c": "-3098.43"
         },
-        "expected": "37956003/2000",
-        "reply": "37956003/2000"
+        "expected": "-416189/300",
+        "reply": "-416189/300"
       },
       {
         "args": {
-          "amount": "-506.61",
-          "rate": "-7049.87"
+          "a": "-8258.94",
+          "b": "-4268.13",
+          "c": "-324.99"
         },
-        "expected": "-36221956407/1000000",
-        "reply": "-36221956407/1000000"
+        "expected": "-214201/50",
+        "reply": "-214201/50"
       },
       {
         "args": {
-          "amount": "-5253.06",
-          "rate": "3506.90"
+          "a": "1172.34",
+          "b": "-7305.91",
+          "c": "-4560.73"
         },
-        "expected": "8948325057/50000",
-        "reply": "8948325057/50000"
+        "expected": "-106943/30",
+        "reply": "-106943/30"
       },
       {
         "args": {
-          "amount": "-8521.10",
-          "rate": "9645.29"
+          "a": "-6420.50",
+          "b": "5337.48",
+          "c": "6311.21"
         },
-        "expected": "81336370619/100000",
-        "reply": "81336370619/100000"
+        "expected": "174273/100",
+        "reply": "174273/100"
       },
       {
         "args": {
-          "amount": "-3553.29",
-          "rate": "2620.32"
+          "a": "3981.06",
+          "b": "-5695.29",
+          "c": "1259.66"
         },
-        "expected": "1399285602/15625",
-        "reply": "1399285602/15625"
+        "expected": "-45457/300",
+        "reply": "-45457/300"
       },
       {
         "args": {
-          "amount": "9069.59",
-          "rate": "7042.27"
+          "a": "7181.38",
+          "b": "8700.92",
+          "c": "-4573.35"
         },
-        "expected": "-629635425693/1000000",
-        "reply": "-629635425693/1000000"
+        "expected": "75393/20",
+        "reply": "75393/20"
       },
       {
         "args": {
-          "amount": "-362.13",
-          "rate": "-928.17"
+          "a": "5397.81",
+          "b": "2880.55",
+          "c": "-2413.34"
         },
-        "expected": "-3723312021/1000000",
-        "reply": "-3723312021/1000000"
+        "expected": "293251/150",
+        "reply": "293251/150"
       },
       {
         "args": {
-          "amount": "2335.72",
-          "rate": "3737.57"
+          "a": "6540.38",
+          "b": "-1509.73",
+          "c": "-2655.77"
         },
-        "expected": "-21240862501/250000",
-        "reply": "-21240862501/250000"
+        "expected": "59372/75",
+        "reply": "59372/75"
       },
       {
         "args": {
-          "amount": "-188.04",
-          "rate": "-1027.85"
+          "a": "1791.18",
+          "b": "4877.41",
+          "c": "9289.84"
         },
-        "expected": "-106040457/50000",
-        "reply": "-106040457/50000"
+        "expected": "1595843/300",
+        "reply": "1595843/300"
       },
       {
         "args": {
-          "amount": "-9373.81",
-          "rate": "-2564.76"
+          "a": "-8987.37",
+          "b": "-1480.26",
+          "c": "9517.92"
         },
-        "expected": "-62447384839/250000",
-        "reply": "-62447384839/250000"
+        "expected": "-31657/100",
+        "reply": "-31657/100"
       },
       {
         "args": {
-          "amount": "576.63",
-          "rate": "5991.90"
+          "a": "8911.62",
+          "b": "-3113.19",
+          "c": "9966.20"
         },
-        "expected": "-3397446297/100000",
-        "reply": "-3397446297/100000"
+        "expected": "1576463/300",
+        "reply": "1576463/300"
       },
       {
         "args": {
-          "amount": "-6578.31",
-          "rate": "4724.09"
+          "a": "-7960.63",
+          "b": "-208.00",
+          "c": "4648.71"
         },
-        "expected": "304186974879/1000000",
-        "reply": "304186974879/1000000"
+        "expected": "-87998/75",
+        "reply": "-87998/75"
       },
       {
         "args": {
-          "amount": "-445.81",
-          "rate": "558.46"
+          "a": "-5039.02",
+          "b": "-9808.14",
+          "c": "-5778.99"
         },
-        "expected": "1021930263/500000",
-        "reply": "1021930263/500000"
+        "expected": "-412523/60",
+        "reply": "-412523/60"
       },
       {
         "args": {
-          "amount": "4789.87",
-          "rate": "6223.12"
+          "a": "9431.80",
+          "b": "4633.79",
+          "c": "8652.66"
         },
-        "expected": "-36661185993/125000",
-        "reply": "-36661185993/125000"
+        "expected": "30291/4",
+        "reply": "30291/4"
       },
       {
         "args": {
-          "amount": "-749.66",
-          "rate": "3784.11"
+          "a": "-1859.69",
+          "b": "9722.63",
+          "c": "9486.85"
         },
-        "expected": "13809149513/500000",
-        "reply": "13809149513/500000"
+        "expected": "1734979/300",
+        "reply": "1734979/300"
       },
       {
         "args": {
-          "amount": "-117.22",
-          "rate": "967.25"
+          "a": "7731.65",
+          "b": "3974.87",
+          "c": "-9563.55"
         },
-        "expected": "20331809/20000",
-        "reply": "20331809/20000"
+        "expected": "214297/300",
+        "reply": "214297/300"
       },
       {
         "args": {
-          "amount": "-5020.60",
-          "rate": "5007.23"
+          "a": "7028.02",
+          "b": "-7310.95",
+          "c": "-4506.37"
         },
-        "expected": "12318619469/50000",
-        "reply": "12318619469/50000"
+        "expected": "-47893/30",
+        "reply": "-47893/30"
       },
       {
         "args": {
-          "amount": "8923.21",
-          "rate": "-9197.44"
+          "a": "-6941.08",
+          "b": "-4095.04",
+          "c": "-5537.04"
         },
-        "expected": "51851880989/62500",
-        "reply": "51851880989/62500"
+        "expected": "-414329/75",
+        "reply": "-414329/75"
       },
       {
         "args": {
-          "amount": "-31.45",
-          "rate": "1863.62"
+          "a": "4095.28",
+          "b": "5112.73",
+          "c": "1112.90"
         },
-        "expected": "55465849/100000",
-        "reply": "55465849/100000"
+        "expected": "1032091/300",
+        "reply": "1032091/300"
       },
       {
         "args": {
-          "amount": "3461.88",
-          "rate": "-7993.59"
+          "a": "-651.90",
+          "b": "-3642.80",
+          "c": "2594.49"
         },
-        "expected": "70047593373/250000",
-        "reply": "70047593373/250000"
+        "expected": "-170021/300",
+        "reply": "-170021/300"
       },
       {
         "args": {
-          "amount": "-9357.42",
-          "rate": "6339.23"
+          "a": "3621.80",
+          "b": "7138.33",
+          "c": "-8089.72"
         },
-        "expected": "291915477933/500000",
-        "reply": "291915477933/500000"
+        "expected": "267041/300",
+        "reply": "267041/300"
       },
       {
         "args": {
-          "amount": "-4713.49",
-          "rate": "5568.03"
+          "a": "3287.94",
+          "b": "-6845.31",
+          "c": "-5605.11"
         },
-        "expected": "257735047247/1000000",
-        "reply": "257735047247/1000000"
+        "expected": "-76354/25",
+        "reply": "-76354/25"
       },
       {
         "args": {
-          "amount": "7485.36",
-          "rate": "8844.47"
+          "a": "6660.11",
+          "b": "-4909.30",
+          "c": "4788.40"
         },
-        "expected": "-81819382449/125000",
-        "reply": "-81819382449/125000"
+        "expected": "653921/300",
+        "reply": "653921/300"
       },
       {
         "args": {
-          "amount": "-3892.11",
-          "rate": "6816.31"
+          "a": "-6533.92",
+          "b": "-6727.30",
+          "c": "-1201.08"
         },
-        "expected": "261406173141/1000000",
-        "reply": "261406173141/1000000"
+        "expected": "-144623/30",
+        "reply": "-144623/30"
       },
       {
         "args": {
-          "amount": "-8142.62",
-          "rate": "5968.97"
+          "a": "5647.16",
+          "b": "7090.71",
+          "c": "7025.39"
         },
-        "expected": "238943962507/500000",
-        "reply": "238943962507/500000"
+        "expected": "988163/150",
+        "reply": "988163/150"
       },
       {
         "args": {
-          "amount": "1606.06",
-          "rate": "5837.77"
+          "a": "7736.52",
+          "b": "-1783.83",
+          "c": "-8905.42"
         },
-        "expected": "-46076014431/500000",
-        "reply": "-46076014431/500000"
+        "expected": "-295273/300",
+        "reply": "-295273/300"
       },
       {
         "args": {
-          "amount": "562.40",
-          "rate": "-6818.49"
+          "a": "7590.02",
+          "b": "-1019.89",
+          "c": "-5095.20"
         },
-        "expected": "486369847/12500",
-        "reply": "486369847/12500"
+        "expected": "147493/300",
+        "reply": "147493/300"
       },
       {
         "args": {
-          "amount": "6385.67",
-          "rate": "2805.61"
+          "a": "-6318.08",
+          "b": "-2077.19",
+          "c": "3675.85"
         },
-        "expected": "-172771326087/1000000",
-        "reply": "-172771326087/1000000"
+        "expected": "-78657/50",
+        "reply": "-78657/50"
       },
       {
         "args": {
-          "amount": "-5349.91",
-          "rate": "3223.04"
+          "a": "8323.88",
+          "b": "-5874.21",
+          "c": "8083.02"
         },
-        "expected": "10442489329/62500",
-        "reply": "10442489329/62500"
+        "expected": "1053269/300",
+        "reply": "1053269/300"
       },
       {
         "args": {
-          "amount": "-2240.68",
-          "rate": "-8631.35"
+          "a": "7655.73",
+          "b": "-4645.66",
+          "c": "192.75"
         },
-        "expected": "-9782080659/50000",
-        "reply": "-9782080659/50000"
+        "expected": "160141/150",
+        "reply": "160141/150"
       },
       {
         "args": {
-          "amount": "-7088.19",
-          "rate": "-489.35"
+          "a": "-5217.77",
+          "b": "9882.03",
+          "c": "390.16"
         },
-        "expected": "-8354849553/200000",
-        "reply": "-8354849553/200000"
+        "expected": "252721/150",
+        "reply": "252721/150"
       },
       {
         "args": {
-          "amount": "-3263.48",
-          "rate": "2139.36"
+          "a": "8611.82",
+          "b": "-7194.08",
+          "c": "-1169.67"
         },
-        "expected": "1039907902/15625",
-        "reply": "1039907902/15625"
+        "expected": "8269/100",
+        "reply": "8269/100"
       },
       {
         "args": {
-          "amount": "-6021.35",
-          "rate": "9474.56"
+          "a": "1601.48",
+          "b": "5420.53",
+          "c": "5018.72"
         },
-        "expected": "7055938357/12500",
-        "reply": "7055938357/12500"
+        "expected": "1204073/300",
+        "reply": "1204073/300"
       },
       {
         "args": {
-          "amount": "455.10",
-          "rate": "-7955.69"
+          "a": "-9023.44",
+          "b": "6258.74",
+          "c": "331.29"
         },
-        "expected": "3666144519/100000",
-        "reply": "3666144519/100000"
+        "expected": "-243341/300",
+        "reply": "-243341/300"
       },
       {
         "args": {
-          "amount": "-5245.09",
-          "rate": "-826.62"
+          "a": "-1460.58",
+          "b": "9107.75",
+          "c": "2854.36"
         },
-        "expected": "-24301026479/500000",
-        "reply": "-24301026479/500000"
+        "expected": "350051/100",
+        "reply": "350051/100"
       },
       {
         "args": {
-          "amount": "-7333.37",
-          "rate": "-24.30"
+          "a": "-7176.00",
+          "b": "2031.03",
+          "c": "-8873.67"
         },
-        "expected": "-911537891/100000",
-        "reply": "-911537891/100000"
+        "expected": "-116822/25",
+        "reply": "-116822/25"
       },
       {
         "args": {
-          "amount": "-3440.42",
-          "rate": "-9842.36"
+          "a": "5463.79",
+          "b": "8644.76",
+          "c": "-9606.23"
         },
-        "expected": "-42757367739/125000",
-        "reply": "-42757367739/125000"
+        "expected": "112558/75",
+        "reply": "112558/75"
       },
       {
         "args": {
-          "amount": "7742.35",
-          "rate": "-7679.08"
+          "a": "-4311.65",
+          "b": "-2269.18",
+          "c": "545.00"
         },
-        "expected": "30114180019/50000",
-        "reply": "30114180019/50000"
+        "expected": "-603583/300",
+        "reply": "-603583/300"
       },
       {
         "args": {
-          "amount": "1826.97",
-          "rate": "8615.71"
+          "a": "-9947.72",
+          "b": "-8256.44",
+          "c": "1194.44"
         },
-        "expected": "-155579466987/1000000",
-        "reply": "-155579466987/1000000"
+        "expected": "-425243/75",
+        "reply": "-425243/75"
       },
       {
         "args": {
-          "amount": "2104.25",
-          "rate": "6866.30"
+          "a": "-9071.27",
+          "b": "-1739.53",
+          "c": "-105.84"
         },
-        "expected": "-569519471/4000",
-        "reply": "-569519471/4000"
+        "expected": "-90972/25",
+        "reply": "-90972/25"
       },
       {
         "args": {
-          "amount": "3134.71",
-          "rate": "5334.12"
+          "a": "-1607.43",
+          "b": "3004.40",
+          "c": "-9626.85"
         },
-        "expected": "-41018620763/250000",
-        "reply": "-41018620763/250000"
+        "expected": "-205747/75",
+        "reply": "-205747/75"
       },
       {
         "args": {
-          "amount": "-481.69",
-          "rate": "-5605.97"
+          "a": "-9521.41",
+          "b": "-9843.57",
+          "c": "6101.66"
         },
-        "expected": "-27485086893/1000000",
-        "reply": "-27485086893/1000000"
+        "expected": "-331583/75",
+        "reply": "-331583/75"
       },
       {
         "args": {
-          "amount": "5934.41",
-          "rate": "5591.32"
+          "a": "9559.81",
+          "b": "-6002.51",
+          "c": "-7506.36"
         },
-        "expected": "-81469360803/250000",
-        "reply": "-81469360803/250000"
+        "expected": "-197453/150",
+        "reply": "-197453/150"
       },
       {
         "args": {
-          "amount": "-6042.76",
-          "rate": "-6469.76"
+          "a": "2824.48",
+          "b": "4211.61",
+          "c": "-3987.45"
         },
-        "expected": "-6203044209/15625",
-        "reply": "-6203044209/15625"
+        "expected": "76216/75",
+        "reply": "76216/75"
       }
     ],
     "nodes": 7,
@@ -670,8 +848,8 @@
   },
   "validationCompleted": true,
   "decisions": {
-    "knowledge": "NO_CHANGE",
+    "knowledge": "ADOPT",
     "programs": "NO_GAIN"
   },
-  "recordHash": "ec09b3670620ddce17a18ce657e2bb15528904ea2bbf3294c819a5625c2f8354"
+  "recordHash": "54ab2c7d5a68b10183b2d7a8183ddbd8effd26b6b5cc6e6708d4990d421a48db"
 }
