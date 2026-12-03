@@ -1,14 +1,14 @@
 {
   "schema": "PINF-RUNTIME-PUBLIC-1",
-  "at": "2026-12-02T08:56:06.595Z",
-  "runId": "46845894078",
+  "at": "2026-12-03T11:28:21.022Z",
+  "runId": "47096169795",
   "event": "schedule",
   "decision": "NO_CHANGE",
   "applied": false,
   "candidate": {
     "schema": "PINF-BACKEND-REPORT-1",
-    "exp": "EXP-8f837787-e729-4b67-9b9e-3ddeba3dfa54",
-    "at": "2026-12-02T08:55:49.636Z",
+    "exp": "EXP-2e6c9bee-5d4d-4329-8526-48c501499931",
+    "at": "2026-12-03T11:28:04.976Z",
     "protocol": {
       "id": "PINF-BACKEND-ACC-1",
       "candidateCount": 8,
@@ -95,6 +95,21 @@
         "title": "Transformers.js 3.8.1 dtypes",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "status": "official_document_body_retrieved_not_independent_validation"
+      },
+      {
+        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "url": "https://arxiv.org/abs/2612.02471",
+        "status": "metadata_only_not_fulltext_verified"
+      },
+      {
+        "title": "A possible path towards intelligence",
+        "url": "https://arxiv.org/abs/2612.02533",
+        "status": "metadata_only_not_fulltext_verified"
+      },
+      {
+        "title": "Language models as blind estimators of real-world health data",
+        "url": "https://arxiv.org/abs/2612.02538",
+        "status": "metadata_only_not_fulltext_verified"
       }
     ],
     "sources": [
@@ -102,11 +117,11 @@
         "id": "HF-WEBGPU-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-02T08:55:48Z",
+        "at": "2026-12-03T11:28:03Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "db9149d6963d418602a02380dfc30708d56c2c6ac1a8f65cbd5612c988eed24d",
+        "sha256": "82cb95d5238a3d413d3a5ab24f21ea6666ed1700c85a289712beb992d4f4f804",
         "bytes": 110262,
         "scope": "documentation_body_retrieved",
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
@@ -116,11 +131,11 @@
         "id": "HF-DTYPES-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-02T08:55:49Z",
+        "at": "2026-12-03T11:28:04Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "6e55d67372e95ce584d9817b4433f39f0cdc4b20f2a5a28c94d4a76d9ed4e311",
+        "sha256": "cf91f0be3741535522163cf0ffeafa6944f72ce43f6333dc9d98d699a83b1613",
         "bytes": 111891,
         "scope": "documentation_body_retrieved",
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages const messages = [ { role : \"system\" , content : \"You are a helpful assistant.\" }, { role : \"user\" , content : \"Tell me a funny joke.\" }, ]; // Generate a response const output = await generator (messages, { max_new_tokens : 128 }); console . log (output[ 0 ]. generated_text . at (- 1 ). content ); Per-module dtypes Some encoder-decoder models, like Whisper or Florence-2, are extremely sensitive ",
@@ -130,15 +145,16 @@
         "id": "ARXIV-AI-RSS",
         "url": "https://rss.arxiv.org/rss/cs.AI",
         "kind": "primary_abstract_feed",
-        "at": "2026-12-02T08:55:49Z",
+        "at": "2026-12-03T11:28:04Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "arxiv-feed",
-        "access": "unavailable",
-        "errorType": "ValueError",
-        "scope": "unverified"
+        "access": "fetched",
+        "sha256": "9b3873fafc63a6ccf6f0f73a1d1ca229a2225bca1e42315b3c60f57b1f25dd39",
+        "bytes": 880162,
+        "scope": "feed_only"
       }
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "independentEvidenceCount": "not_established",
     "privateDataUsed": false,
     "limits": [
@@ -149,5 +165,5 @@
   },
   "chatModelUpdated": false,
   "overallProjectAccepted": false,
-  "recordHash": "28f4f61e8f9369d8b6e14b7f65704107469792c5a1a026cb91267124d1a64477"
+  "recordHash": "c9e5ed8be587dff353cd4dcd47464d65a24c9fe4afc7966f467f1066d49684fe"
 }
