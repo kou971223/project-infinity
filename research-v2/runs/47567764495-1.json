@@ -1,0 +1,735 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2026-12-05T20:50:51.706078+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "47567764495",
+  "parents": {
+    "knowledge": "bbe639ad82146c956a40e8cf03ae86e3e087cdd7afc2df8965f2ddd1f22248ff",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-05T20:50:51.331462+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "dda96c7cbdc63691cf41847e0fa9d21997cf721c7a5b37a62f1315adc08b6c11"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-05T20:50:51.593678+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "16ecec05d429db00dc7cd279b15b8f8adfe87a10284dd891615fae0b9b4f9a24"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "mean",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 231105929057297,
+    "trainingExamples": [
+      {
+        "args": {
+          "a": "5765.91",
+          "b": "-9973.92",
+          "c": "2677.86"
+        },
+        "expected": "-10201/20"
+      },
+      {
+        "args": {
+          "a": "4949.00",
+          "b": "-73.97",
+          "c": "2563.44"
+        },
+        "expected": "247949/100"
+      },
+      {
+        "args": {
+          "a": "-5501.78",
+          "b": "3414.52",
+          "c": "8130.29"
+        },
+        "expected": "604303/300"
+      },
+      {
+        "args": {
+          "a": "9812.13",
+          "b": "3442.13",
+          "c": "1779.85"
+        },
+        "expected": "501137/100"
+      }
+    ],
+    "examined": 15345,
+    "states": 6008,
+    "cost": 7
+  },
+  "programCandidate": {
+    "task": "mean",
+    "expression": [
+      "div",
+      [
+        "add",
+        [
+          "add",
+          [
+            "var",
+            "a"
+          ],
+          [
+            "var",
+            "b"
+          ]
+        ],
+        [
+          "var",
+          "c"
+        ]
+      ],
+      [
+        "const",
+        "3"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "1dcfa250daf45fe0dfe215917a0b00d0dd00d0c9750181de2070cdf0c76fd702",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-05T20:50:51.331462+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "dda96c7cbdc63691cf41847e0fa9d21997cf721c7a5b37a62f1315adc08b6c11"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-05T20:50:51.593678+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "16ecec05d429db00dc7cd279b15b8f8adfe87a10284dd891615fae0b9b4f9a24"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
+    "seed": 97387781901268,
+    "cases": [
+      {
+        "args": {
+          "a": "0",
+          "b": "0",
+          "c": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "a": "1",
+          "b": "1",
+          "c": "1"
+        },
+        "expected": "1",
+        "reply": "1"
+      },
+      {
+        "args": {
+          "a": "-1",
+          "b": "-1",
+          "c": "-1"
+        },
+        "expected": "-1",
+        "reply": "-1"
+      },
+      {
+        "args": {
+          "a": "7240.67",
+          "b": "3879.25",
+          "c": "1246.75"
+        },
+        "expected": "1236667/300",
+        "reply": "1236667/300"
+      },
+      {
+        "args": {
+          "a": "-3666.76",
+          "b": "4247.79",
+          "c": "664.58"
+        },
+        "expected": "124561/300",
+        "reply": "124561/300"
+      },
+      {
+        "args": {
+          "a": "1151.41",
+          "b": "-4913.72",
+          "c": "8187.49"
+        },
+        "expected": "73753/50",
+        "reply": "73753/50"
+      },
+      {
+        "args": {
+          "a": "9673.02",
+          "b": "5622.02",
+          "c": "-4356.76"
+        },
+        "expected": "273457/75",
+        "reply": "273457/75"
+      },
+      {
+        "args": {
+          "a": "-998.83",
+          "b": "-984.91",
+          "c": "7288.55"
+        },
+        "expected": "176827/100",
+        "reply": "176827/100"
+      },
+      {
+        "args": {
+          "a": "-7227.90",
+          "b": "-7175.88",
+          "c": "-625.97"
+        },
+        "expected": "-60119/12",
+        "reply": "-60119/12"
+      },
+      {
+        "args": {
+          "a": "6431.17",
+          "b": "-4533.36",
+          "c": "-3502.58"
+        },
+        "expected": "-160477/300",
+        "reply": "-160477/300"
+      },
+      {
+        "args": {
+          "a": "-1756.95",
+          "b": "-11.44",
+          "c": "5024.41"
+        },
+        "expected": "54267/50",
+        "reply": "54267/50"
+      },
+      {
+        "args": {
+          "a": "1687.37",
+          "b": "-9814.46",
+          "c": "7937.31"
+        },
+        "expected": "-3163/50",
+        "reply": "-3163/50"
+      },
+      {
+        "args": {
+          "a": "-4295.20",
+          "b": "-1653.57",
+          "c": "6077.58"
+        },
+        "expected": "12881/300",
+        "reply": "12881/300"
+      },
+      {
+        "args": {
+          "a": "-6516.58",
+          "b": "-6774.28",
+          "c": "-7151.38"
+        },
+        "expected": "-170352/25",
+        "reply": "-170352/25"
+      },
+      {
+        "args": {
+          "a": "-9278.17",
+          "b": "-1850.18",
+          "c": "9120.07"
+        },
+        "expected": "-50207/75",
+        "reply": "-50207/75"
+      },
+      {
+        "args": {
+          "a": "2183.83",
+          "b": "-7409.94",
+          "c": "275.78"
+        },
+        "expected": "-165011/100",
+        "reply": "-165011/100"
+      },
+      {
+        "args": {
+          "a": "-4485.96",
+          "b": "5732.93",
+          "c": "3928.30"
+        },
+        "expected": "172509/100",
+        "reply": "172509/100"
+      },
+      {
+        "args": {
+          "a": "-9333.94",
+          "b": "6243.31",
+          "c": "-1975.49"
+        },
+        "expected": "-126653/75",
+        "reply": "-126653/75"
+      },
+      {
+        "args": {
+          "a": "2838.78",
+          "b": "-9441.41",
+          "c": "4909.40"
+        },
+        "expected": "-56441/100",
+        "reply": "-56441/100"
+      },
+      {
+        "args": {
+          "a": "-562.11",
+          "b": "-3010.01",
+          "c": "1124.38"
+        },
+        "expected": "-122387/150",
+        "reply": "-122387/150"
+      },
+      {
+        "args": {
+          "a": "-4758.59",
+          "b": "3282.04",
+          "c": "-9258.11"
+        },
+        "expected": "-178911/50",
+        "reply": "-178911/50"
+      },
+      {
+        "args": {
+          "a": "7758.23",
+          "b": "-1558.72",
+          "c": "2082.73"
+        },
+        "expected": "207056/75",
+        "reply": "207056/75"
+      },
+      {
+        "args": {
+          "a": "-8452.85",
+          "b": "8650.94",
+          "c": "-3662.43"
+        },
+        "expected": "-57739/50",
+        "reply": "-57739/50"
+      },
+      {
+        "args": {
+          "a": "7127.69",
+          "b": "9457.57",
+          "c": "-2302.55"
+        },
+        "expected": "1428271/300",
+        "reply": "1428271/300"
+      },
+      {
+        "args": {
+          "a": "-6700.09",
+          "b": "-4490.67",
+          "c": "3366.76"
+        },
+        "expected": "-2608",
+        "reply": "-2608"
+      },
+      {
+        "args": {
+          "a": "4888.91",
+          "b": "-7572.62",
+          "c": "-1211.64"
+        },
+        "expected": "-25969/20",
+        "reply": "-25969/20"
+      },
+      {
+        "args": {
+          "a": "4778.91",
+          "b": "5337.16",
+          "c": "-229.98"
+        },
+        "expected": "988609/300",
+        "reply": "988609/300"
+      },
+      {
+        "args": {
+          "a": "-9400.82",
+          "b": "-5911.86",
+          "c": "-7736.76"
+        },
+        "expected": "-576236/75",
+        "reply": "-576236/75"
+      },
+      {
+        "args": {
+          "a": "-4620.80",
+          "b": "-6141.43",
+          "c": "-6992.39"
+        },
+        "expected": "-887731/150",
+        "reply": "-887731/150"
+      },
+      {
+        "args": {
+          "a": "-1895.32",
+          "b": "-3907.09",
+          "c": "5157.60"
+        },
+        "expected": "-64481/300",
+        "reply": "-64481/300"
+      },
+      {
+        "args": {
+          "a": "5941.91",
+          "b": "-2451.32",
+          "c": "-715.72"
+        },
+        "expected": "277487/300",
+        "reply": "277487/300"
+      },
+      {
+        "args": {
+          "a": "-9728.33",
+          "b": "-1520.58",
+          "c": "-8674.44"
+        },
+        "expected": "-398467/60",
+        "reply": "-398467/60"
+      },
+      {
+        "args": {
+          "a": "-734.63",
+          "b": "7498.54",
+          "c": "-7711.38"
+        },
+        "expected": "-94747/300",
+        "reply": "-94747/300"
+      },
+      {
+        "args": {
+          "a": "-3406.46",
+          "b": "3708.52",
+          "c": "9539.38"
+        },
+        "expected": "82012/25",
+        "reply": "82012/25"
+      },
+      {
+        "args": {
+          "a": "5067.80",
+          "b": "-7133.84",
+          "c": "5918.73"
+        },
+        "expected": "128423/100",
+        "reply": "128423/100"
+      },
+      {
+        "args": {
+          "a": "9327.20",
+          "b": "1176.76",
+          "c": "-7090.87"
+        },
+        "expected": "341309/300",
+        "reply": "341309/300"
+      },
+      {
+        "args": {
+          "a": "105.42",
+          "b": "-3411.34",
+          "c": "-4288.16"
+        },
+        "expected": "-63284/25",
+        "reply": "-63284/25"
+      },
+      {
+        "args": {
+          "a": "-9755.57",
+          "b": "-4969.01",
+          "c": "1194.27"
+        },
+        "expected": "-1353031/300",
+        "reply": "-1353031/300"
+      },
+      {
+        "args": {
+          "a": "-7059.68",
+          "b": "2859.43",
+          "c": "-8089.55"
+        },
+        "expected": "-20483/5",
+        "reply": "-20483/5"
+      },
+      {
+        "args": {
+          "a": "-7668.65",
+          "b": "9701.77",
+          "c": "4828.97"
+        },
+        "expected": "686209/300",
+        "reply": "686209/300"
+      },
+      {
+        "args": {
+          "a": "1903.17",
+          "b": "-8522.15",
+          "c": "2806.81"
+        },
+        "expected": "-381217/300",
+        "reply": "-381217/300"
+      },
+      {
+        "args": {
+          "a": "-4781.40",
+          "b": "5730.22",
+          "c": "6329.40"
+        },
+        "expected": "363911/150",
+        "reply": "363911/150"
+      },
+      {
+        "args": {
+          "a": "8013.68",
+          "b": "7600.51",
+          "c": "8889.21"
+        },
+        "expected": "40839/5",
+        "reply": "40839/5"
+      },
+      {
+        "args": {
+          "a": "-3970.46",
+          "b": "1955.63",
+          "c": "3873.94"
+        },
+        "expected": "185911/300",
+        "reply": "185911/300"
+      },
+      {
+        "args": {
+          "a": "-6347.77",
+          "b": "1474.75",
+          "c": "7341.72"
+        },
+        "expected": "8229/10",
+        "reply": "8229/10"
+      },
+      {
+        "args": {
+          "a": "2713.13",
+          "b": "6877.25",
+          "c": "4307.29"
+        },
+        "expected": "1389767/300",
+        "reply": "1389767/300"
+      },
+      {
+        "args": {
+          "a": "2920.52",
+          "b": "-9536.70",
+          "c": "-1211.25"
+        },
+        "expected": "-782743/300",
+        "reply": "-782743/300"
+      },
+      {
+        "args": {
+          "a": "2066.16",
+          "b": "-7179.94",
+          "c": "-8134.62"
+        },
+        "expected": "-66242/15",
+        "reply": "-66242/15"
+      },
+      {
+        "args": {
+          "a": "-4004.90",
+          "b": "-9351.01",
+          "c": "-3252.79"
+        },
+        "expected": "-166087/30",
+        "reply": "-166087/30"
+      },
+      {
+        "args": {
+          "a": "504.55",
+          "b": "-7139.55",
+          "c": "-1931.87"
+        },
+        "expected": "-856687/300",
+        "reply": "-856687/300"
+      },
+      {
+        "args": {
+          "a": "-3679.97",
+          "b": "731.95",
+          "c": "361.10"
+        },
+        "expected": "-64673/75",
+        "reply": "-64673/75"
+      },
+      {
+        "args": {
+          "a": "9864.67",
+          "b": "5398.13",
+          "c": "5910.67"
+        },
+        "expected": "2117347/300",
+        "reply": "2117347/300"
+      },
+      {
+        "args": {
+          "a": "5750.14",
+          "b": "931.02",
+          "c": "-264.81"
+        },
+        "expected": "128327/60",
+        "reply": "128327/60"
+      },
+      {
+        "args": {
+          "a": "-538.08",
+          "b": "-9398.43",
+          "c": "7337.86"
+        },
+        "expected": "-51973/60",
+        "reply": "-51973/60"
+      },
+      {
+        "args": {
+          "a": "-7072.23",
+          "b": "2064.95",
+          "c": "2209.04"
+        },
+        "expected": "-69956/75",
+        "reply": "-69956/75"
+      },
+      {
+        "args": {
+          "a": "8053.04",
+          "b": "5470.01",
+          "c": "-1093.75"
+        },
+        "expected": "41431/10",
+        "reply": "41431/10"
+      },
+      {
+        "args": {
+          "a": "7462.10",
+          "b": "7502.92",
+          "c": "-4590.22"
+        },
+        "expected": "51874/15",
+        "reply": "51874/15"
+      },
+      {
+        "args": {
+          "a": "-9780.97",
+          "b": "8407.23",
+          "c": "8507.63"
+        },
+        "expected": "713389/300",
+        "reply": "713389/300"
+      },
+      {
+        "args": {
+          "a": "-7091.51",
+          "b": "3418.66",
+          "c": "2063.11"
+        },
+        "expected": "-26829/50",
+        "reply": "-26829/50"
+      },
+      {
+        "args": {
+          "a": "9645.64",
+          "b": "3336.40",
+          "c": "-7602.56"
+        },
+        "expected": "44829/25",
+        "reply": "44829/25"
+      },
+      {
+        "args": {
+          "a": "-6128.93",
+          "b": "-944.20",
+          "c": "-8549.98"
+        },
+        "expected": "-1562311/300",
+        "reply": "-1562311/300"
+      },
+      {
+        "args": {
+          "a": "-4114.77",
+          "b": "4233.60",
+          "c": "-2417.03"
+        },
+        "expected": "-11491/15",
+        "reply": "-11491/15"
+      },
+      {
+        "args": {
+          "a": "-7763.81",
+          "b": "5046.20",
+          "c": "-1841.03"
+        },
+        "expected": "-113966/75",
+        "reply": "-113966/75"
+      },
+      {
+        "args": {
+          "a": "718.90",
+          "b": "-1679.96",
+          "c": "9539.94"
+        },
+        "expected": "214472/75",
+        "reply": "214472/75"
+      }
+    ],
+    "nodes": 7,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "NO_CHANGE",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "fb87b69f67a20ad5f99f9654844e1e8bc2439aab7552cb796ee0eadbef1b6a6f"
+}
