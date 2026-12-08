@@ -1,14 +1,14 @@
 {
   "schema": "PINF-RUNTIME-PUBLIC-1",
-  "at": "2026-12-08T07:39:26.009Z",
-  "runId": "48012458718",
+  "at": "2026-12-08T20:21:19.707Z",
+  "runId": "48152695376",
   "event": "schedule",
   "decision": "NO_CHANGE",
   "applied": false,
   "candidate": {
     "schema": "PINF-BACKEND-REPORT-1",
-    "exp": "EXP-b8109d38-e6d1-4e77-a0e2-65be3c471e10",
-    "at": "2026-12-08T07:39:13.431Z",
+    "exp": "EXP-08f9ae1b-8361-4ca7-8fb7-b25eaa6bffeb",
+    "at": "2026-12-08T20:21:03.269Z",
     "protocol": {
       "id": "PINF-BACKEND-ACC-1",
       "candidateCount": 8,
@@ -80,7 +80,7 @@
     "taxonomy": "E1 application reliability",
     "overallProjectAccepted": false,
     "decision": "NO_CHANGE",
-    "elapsedMs": 6
+    "elapsedMs": 4
   },
   "sources": {
     "schema": "PINF-SOURCES-1",
@@ -95,21 +95,6 @@
         "title": "Transformers.js 3.8.1 dtypes",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "status": "official_document_body_retrieved_not_independent_validation"
-      },
-      {
-        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-        "url": "https://arxiv.org/abs/2612.06323",
-        "status": "metadata_only_not_fulltext_verified"
-      },
-      {
-        "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-        "url": "https://arxiv.org/abs/2612.06327",
-        "status": "metadata_only_not_fulltext_verified"
-      },
-      {
-        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-        "url": "https://arxiv.org/abs/2612.06334",
-        "status": "metadata_only_not_fulltext_verified"
       }
     ],
     "sources": [
@@ -117,11 +102,11 @@
         "id": "HF-WEBGPU-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-08T07:39:12Z",
+        "at": "2026-12-08T20:21:02Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "066beacee77ed55af1f386be60e02741d953b178dc680a98d3c8a7e35003b6c7",
+        "sha256": "bbeceb4745e070784a67d9d01fe1059a19abe87d2443816cbcaf44298bd200d8",
         "bytes": 110282,
         "scope": "documentation_body_retrieved",
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
@@ -131,11 +116,11 @@
         "id": "HF-DTYPES-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-08T07:39:13Z",
+        "at": "2026-12-08T20:21:02Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "827173ab1f3c38ea3480c015890ee70ffae35562d29185180c10e857aaa32121",
+        "sha256": "1e441de6949d6d5ace1ad3bd5c4a9cf0aa42c8ad01387d81d8b78b92b6517320",
         "bytes": 111911,
         "scope": "documentation_body_retrieved",
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages const messages = [ { role : \"system\" , content : \"You are a helpful assistant.\" }, { role : \"user\" , content : \"Tell me a funny joke.\" }, ]; // Generate a response const output = await generator (messages, { max_new_tokens : 128 }); console . log (output[ 0 ]. generated_text . at (- 1 ). content ); Per-module dtypes Some encoder-decoder models, like Whisper or Florence-2, are extremely sensitive ",
@@ -145,16 +130,15 @@
         "id": "ARXIV-AI-RSS",
         "url": "https://rss.arxiv.org/rss/cs.AI",
         "kind": "primary_abstract_feed",
-        "at": "2026-12-08T07:39:13Z",
+        "at": "2026-12-08T20:21:03Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "arxiv-feed",
-        "access": "fetched",
-        "sha256": "b09a6e048b09b49434ab25d543c1132a113fd4afa10b75964b6ee81cff679fb9",
-        "bytes": 736471,
-        "scope": "feed_only"
+        "access": "unavailable",
+        "errorType": "ValueError",
+        "scope": "unverified"
       }
     ],
-    "sourceCount": 3,
+    "sourceCount": 2,
     "independentEvidenceCount": "not_established",
     "privateDataUsed": false,
     "limits": [
@@ -165,5 +149,5 @@
   },
   "chatModelUpdated": false,
   "overallProjectAccepted": false,
-  "recordHash": "c7dca35e6d66c417ba6a74a92c5b9cd58d2d978f808eb6674dfdc51d25ece12a"
+  "recordHash": "578cd8775ff72d864f327a7a03dbf875fb625f9fa22d9275e4baff451adf89ea"
 }
