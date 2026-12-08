@@ -1,8 +1,8 @@
 {
   "schema": "PINF-RESEARCH-2",
-  "at": "2026-12-08T02:32:07.922058+00:00",
+  "at": "2026-12-08T18:59:47.325738+00:00",
   "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
-  "runId": "47971575251",
+  "runId": "48136746252",
   "parents": {
     "knowledge": "5890283bced5880e4cf79f8e7e6ced33a9cdce1ad288f7e2d980d31842e857f3",
     "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
@@ -14,9 +14,9 @@
       "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
       "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.372261+00:00",
+      "checkedAt": "2026-12-08T18:59:46.941974+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-      "sourceHash": "9b2f0ab5cec7a44e3070b09dee55f734e88b2dcc5bba7e14a518dd894d38554d"
+      "sourceHash": "d32c8176b496317999d36fd18042a5c68dc6a2febc63a3a778ab1acdd8cad89d"
     },
     {
       "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -24,73 +24,18 @@
       "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
       "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.720459+00:00",
+      "checkedAt": "2026-12-08T18:59:47.126004+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-      "sourceHash": "a39a294bbf962fb6085fa3fea5d49cc5bb4abf17335c4934cb7a20284f448988"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.06323",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "excerpt": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 2",
-      "excerptHash": "8c75d4d4cdc53b97a2ec66449e3df3fa31e725b9fbcb3f9cc4ba3908bfac7e2c",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.919123+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.06327",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "excerpt": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step num",
-      "excerptHash": "4485df9a13589b462d7efdf95691cf6a14c6cd96bebfccb6a925cb23d52bca75",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.919600+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.06334",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "excerpt": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: ",
-      "excerptHash": "c9137b1dd21ec5c08d862242cd44c12d72d023974d1a221e0d476eb2b0b7be12",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.920039+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.06341",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "excerpt": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies ",
-      "excerptHash": "0ca9ae868aed11359f1ec26c34c42149bb6c7e4fdaa0805136fc4c9715a891d1",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.920486+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.06345",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "excerpt": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined",
-      "excerptHash": "89e0f2966350d4b3680b8b2a2ae616c3bb04ef647ef1dbb69840f87a24d1259f",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.920920+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.06351",
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "excerpt": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end",
-      "excerptHash": "427699a11a1710d5158e9323be259a0274322d7e647fd3c609990e279c507ed0",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-08T02:32:07.921367+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+      "sourceHash": "af462137a7ae13583c19eb5aa139655e76a8088638ff7ba57e0fdddacaabd7ef"
     }
   ],
-  "sourceFailures": [],
-  "task": "mean",
+  "sourceFailures": [
+    {
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "error": "ValueError"
+    }
+  ],
+  "task": "rectangle",
   "privateDataUsed": false,
   "generationAttempts": [
     {
@@ -104,76 +49,58 @@
   ],
   "programFailure": "UPSTREAM_BUSY",
   "synthesis": {
-    "trainingSeed": 41704350898749,
+    "trainingSeed": 275458458969836,
     "trainingExamples": [
       {
         "args": {
-          "a": "-4873.33",
-          "b": "-29.94",
-          "c": "8476.22"
+          "width": "6592.98",
+          "height": "1002.27"
         },
-        "expected": "71459/60"
+        "expected": "33039730323/5000"
       },
       {
         "args": {
-          "a": "4582.73",
-          "b": "-8955.17",
-          "c": "-724.68"
+          "width": "-5090.10",
+          "height": "1767.32"
         },
-        "expected": "-42476/25"
+        "expected": "-2248958883/250"
       },
       {
         "args": {
-          "a": "-2058.04",
-          "b": "2517.68",
-          "c": "9162.12"
+          "width": "5653.08",
+          "height": "-2508.51"
         },
-        "expected": "240544/75"
+        "expected": "-35452019277/2500"
       },
       {
         "args": {
-          "a": "-6380.96",
-          "b": "1150.07",
-          "c": "5676.38"
+          "width": "-5859.11",
+          "height": "-6069.57"
         },
-        "expected": "44549/300"
+        "expected": "355622782827/10000"
       }
     ],
-    "examined": 15345,
-    "states": 6009,
-    "cost": 7
+    "examined": 13,
+    "states": 11,
+    "cost": 3
   },
   "programCandidate": {
-    "task": "mean",
+    "task": "rectangle",
     "expression": [
-      "div",
+      "mul",
       [
-        "add",
-        [
-          "add",
-          [
-            "var",
-            "a"
-          ],
-          [
-            "var",
-            "b"
-          ]
-        ],
-        [
-          "var",
-          "c"
-        ]
+        "var",
+        "width"
       ],
       [
-        "const",
-        "3"
+        "var",
+        "height"
       ]
     ],
     "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
   },
   "candidateOrigin": "local_enumerative_synthesis",
-  "frozenHash": "4c3cb7e0045d1e658dc9d255aa7a48c93aeb778baeb05c1ac894e33a8a86a0fc",
+  "frozenHash": "0a94ebfd46662ec678cd598be2acaecbcd527c12350aff5ee2e706773eaf31f8",
   "knowledgeEvidence": {
     "protocol": "PINF-SOURCE-MATCH-1",
     "verifiedCards": [
@@ -183,9 +110,9 @@
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
         "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.372261+00:00",
+        "checkedAt": "2026-12-08T18:59:46.941974+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-        "sourceHash": "9b2f0ab5cec7a44e3070b09dee55f734e88b2dcc5bba7e14a518dd894d38554d"
+        "sourceHash": "d32c8176b496317999d36fd18042a5c68dc6a2febc63a3a778ab1acdd8cad89d"
       },
       {
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -193,657 +120,538 @@
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
         "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.720459+00:00",
+        "checkedAt": "2026-12-08T18:59:47.126004+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-        "sourceHash": "a39a294bbf962fb6085fa3fea5d49cc5bb4abf17335c4934cb7a20284f448988"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.06323",
-        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-        "excerpt": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 2",
-        "excerptHash": "8c75d4d4cdc53b97a2ec66449e3df3fa31e725b9fbcb3f9cc4ba3908bfac7e2c",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.919123+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.06327",
-        "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-        "excerpt": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step num",
-        "excerptHash": "4485df9a13589b462d7efdf95691cf6a14c6cd96bebfccb6a925cb23d52bca75",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.919600+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.06334",
-        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-        "excerpt": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: ",
-        "excerptHash": "c9137b1dd21ec5c08d862242cd44c12d72d023974d1a221e0d476eb2b0b7be12",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.920039+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.06341",
-        "title": "OwnPI: Your Own Principal Investigator",
-        "excerpt": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies ",
-        "excerptHash": "0ca9ae868aed11359f1ec26c34c42149bb6c7e4fdaa0805136fc4c9715a891d1",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.920486+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.06345",
-        "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-        "excerpt": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined",
-        "excerptHash": "89e0f2966350d4b3680b8b2a2ae616c3bb04ef647ef1dbb69840f87a24d1259f",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.920920+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.06351",
-        "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-        "excerpt": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end",
-        "excerptHash": "427699a11a1710d5158e9323be259a0274322d7e647fd3c609990e279c507ed0",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-08T02:32:07.921367+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+        "sourceHash": "af462137a7ae13583c19eb5aa139655e76a8088638ff7ba57e0fdddacaabd7ef"
       }
     ],
     "rejected": [],
-    "failures": []
+    "failures": [
+      {
+        "url": "https://rss.arxiv.org/rss/cs.AI",
+        "error": "ValueError"
+      }
+    ]
   },
   "programEvidence": {
     "protocol": "PINF-PROGRAM-TEST-1",
-    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
-    "seed": 37522066566919,
+    "candidateHash": "324b15105b3461574070689c61898ed3a741dcd0c3126a48e004878893c9184f",
+    "seed": 15421909376506,
     "cases": [
       {
         "args": {
-          "a": "0",
-          "b": "0",
-          "c": "0"
+          "width": "0",
+          "height": "0"
         },
         "expected": "0",
         "reply": "0"
       },
       {
         "args": {
-          "a": "1",
-          "b": "1",
-          "c": "1"
+          "width": "1",
+          "height": "1"
         },
         "expected": "1",
         "reply": "1"
       },
       {
         "args": {
-          "a": "-1",
-          "b": "-1",
-          "c": "-1"
+          "width": "-1",
+          "height": "-1"
         },
-        "expected": "-1",
-        "reply": "-1"
+        "expected": "1",
+        "reply": "1"
       },
       {
         "args": {
-          "a": "4111.31",
-          "b": "3521.26",
-          "c": "-9841.21"
+          "width": "-8130.66",
+          "height": "2137.19"
         },
-        "expected": "-55216/75",
-        "reply": "-55216/75"
+        "expected": "-86883826227/5000",
+        "reply": "-86883826227/5000"
       },
       {
         "args": {
-          "a": "6903.10",
-          "b": "-3358.78",
-          "c": "-7688.28"
+          "width": "-7559.67",
+          "height": "-2911.91"
         },
-        "expected": "-34533/25",
-        "reply": "-34533/25"
+        "expected": "220130786697/10000",
+        "reply": "220130786697/10000"
       },
       {
         "args": {
-          "a": "9320.69",
-          "b": "-974.90",
-          "c": "-7243.57"
+          "width": "-2807.36",
+          "height": "-5602.78"
         },
-        "expected": "55111/150",
-        "reply": "55111/150"
+        "expected": "9830637788/625",
+        "reply": "9830637788/625"
       },
       {
         "args": {
-          "a": "9428.95",
-          "b": "4893.15",
-          "c": "-5253.96"
+          "width": "8581.37",
+          "height": "-4055.69"
         },
-        "expected": "453407/150",
-        "reply": "453407/150"
+        "expected": "-348033764953/10000",
+        "reply": "-348033764953/10000"
       },
       {
         "args": {
-          "a": "8327.91",
-          "b": "6475.21",
-          "c": "7195.45"
+          "width": "-7853.53",
+          "height": "-3744.43"
         },
-        "expected": "2199857/300",
-        "reply": "2199857/300"
+        "expected": "294069933379/10000",
+        "reply": "294069933379/10000"
       },
       {
         "args": {
-          "a": "2538.41",
-          "b": "9994.25",
-          "c": "-4516.47"
+          "width": "6113.06",
+          "height": "-4009.09"
         },
-        "expected": "801619/300",
-        "reply": "801619/300"
+        "expected": "-122539038577/5000",
+        "reply": "-122539038577/5000"
       },
       {
         "args": {
-          "a": "-7783.28",
-          "b": "-2758.34",
-          "c": "-1635.34"
+          "width": "-7393.17",
+          "height": "2180.49"
         },
-        "expected": "-304424/75",
-        "reply": "-304424/75"
+        "expected": "-161207332533/10000",
+        "reply": "-161207332533/10000"
       },
       {
         "args": {
-          "a": "-5586.15",
-          "b": "6458.96",
-          "c": "2052.43"
+          "width": "-49.39",
+          "height": "-4310.06"
         },
-        "expected": "24377/25",
-        "reply": "24377/25"
+        "expected": "1064369317/5000",
+        "reply": "1064369317/5000"
       },
       {
         "args": {
-          "a": "5472.88",
-          "b": "2468.97",
-          "c": "154.08"
+          "width": "6165.60",
+          "height": "-6647.39"
         },
-        "expected": "809593/300",
-        "reply": "809593/300"
+        "expected": "-5123143473/125",
+        "reply": "-5123143473/125"
       },
       {
         "args": {
-          "a": "-499.12",
-          "b": "-9357.55",
-          "c": "5113.40"
+          "width": "3516.83",
+          "height": "8176.23"
         },
-        "expected": "-158109/100",
-        "reply": "-158109/100"
+        "expected": "287544109509/10000",
+        "reply": "287544109509/10000"
       },
       {
         "args": {
-          "a": "-319.54",
-          "b": "5892.35",
-          "c": "3688.83"
+          "width": "-5293.39",
+          "height": "4286.19"
         },
-        "expected": "231541/75",
-        "reply": "231541/75"
+        "expected": "-226884752841/10000",
+        "reply": "-226884752841/10000"
       },
       {
         "args": {
-          "a": "-7367.17",
-          "b": "-5178.31",
-          "c": "-6394.59"
+          "width": "-7776.90",
+          "height": "309.95"
         },
-        "expected": "-1894007/300",
-        "reply": "-1894007/300"
+        "expected": "-482090031/200",
+        "reply": "-482090031/200"
       },
       {
         "args": {
-          "a": "4839.48",
-          "b": "9410.30",
-          "c": "191.02"
+          "width": "6378.14",
+          "height": "-5399.41"
         },
-        "expected": "24068/5",
-        "reply": "24068/5"
+        "expected": "-172190964487/5000",
+        "reply": "-172190964487/5000"
       },
       {
         "args": {
-          "a": "1692.73",
-          "b": "-4612.58",
-          "c": "-8066.27"
+          "width": "4011.91",
+          "height": "-1160.63"
         },
-        "expected": "-91551/25",
-        "reply": "-91551/25"
+        "expected": "-46563431033/10000",
+        "reply": "-46563431033/10000"
       },
       {
         "args": {
-          "a": "2573.73",
-          "b": "53.27",
-          "c": "4930.35"
+          "width": "-9937.62",
+          "height": "-8935.95"
         },
-        "expected": "151147/60",
-        "reply": "151147/60"
+        "expected": "88802075439/1000",
+        "reply": "88802075439/1000"
       },
       {
         "args": {
-          "a": "2025.63",
-          "b": "9308.56",
-          "c": "1086.96"
+          "width": "-2414.86",
+          "height": "2130.06"
         },
-        "expected": "248423/60",
-        "reply": "248423/60"
+        "expected": "-12859491729/2500",
+        "reply": "-12859491729/2500"
       },
       {
         "args": {
-          "a": "-3798.99",
-          "b": "-3284.82",
-          "c": "-6265.71"
+          "width": "9067.78",
+          "height": "389.44"
         },
-        "expected": "-111246/25",
-        "reply": "-111246/25"
+        "expected": "2207097652/625",
+        "reply": "2207097652/625"
       },
       {
         "args": {
-          "a": "4491.57",
-          "b": "6920.31",
-          "c": "-7058.58"
+          "width": "-8592.46",
+          "height": "4701.96"
         },
-        "expected": "14511/10",
-        "reply": "14511/10"
+        "expected": "-50501754027/1250",
+        "reply": "-50501754027/1250"
       },
       {
         "args": {
-          "a": "-9695.88",
-          "b": "-5795.60",
-          "c": "-8201.10"
+          "width": "7437.19",
+          "height": "3572.99"
         },
-        "expected": "-1184629/150",
-        "reply": "-1184629/150"
+        "expected": "265730054981/10000",
+        "reply": "265730054981/10000"
       },
       {
         "args": {
-          "a": "-4471.92",
-          "b": "-1353.56",
-          "c": "5337.31"
+          "width": "937.85",
+          "height": "-4278.13"
         },
-        "expected": "-48817/300",
-        "reply": "-48817/300"
+        "expected": "-8024488441/2000",
+        "reply": "-8024488441/2000"
       },
       {
         "args": {
-          "a": "-7855.37",
-          "b": "-2473.00",
-          "c": "9085.76"
+          "width": "242.75",
+          "height": "-3762.84"
         },
-        "expected": "-124261/300",
-        "reply": "-124261/300"
+        "expected": "-91342941/100",
+        "reply": "-91342941/100"
       },
       {
         "args": {
-          "a": "-4596.79",
-          "b": "-4894.48",
-          "c": "502.83"
+          "width": "-3738.90",
+          "height": "2826.45"
         },
-        "expected": "-224711/75",
-        "reply": "-224711/75"
+        "expected": "-2113562781/200",
+        "reply": "-2113562781/200"
       },
       {
         "args": {
-          "a": "8466.94",
-          "b": "-1463.85",
-          "c": "6998.42"
+          "width": "-1873.60",
+          "height": "-321.87"
         },
-        "expected": "466717/100",
-        "reply": "466717/100"
+        "expected": "75381954/125",
+        "reply": "75381954/125"
       },
       {
         "args": {
-          "a": "-5337.37",
-          "b": "673.26",
-          "c": "-3889.35"
+          "width": "8568.97",
+          "height": "-3281.36"
         },
-        "expected": "-427673/150",
-        "reply": "-427673/150"
+        "expected": "-35147344249/1250",
+        "reply": "-35147344249/1250"
       },
       {
         "args": {
-          "a": "-1991.14",
-          "b": "8581.59",
-          "c": "9926.35"
+          "width": "-1118.46",
+          "height": "-3746.44"
         },
-        "expected": "27528/5",
-        "reply": "27528/5"
+        "expected": "5237804103/1250",
+        "reply": "5237804103/1250"
       },
       {
         "args": {
-          "a": "-5599.01",
-          "b": "-3688.41",
-          "c": "-1244.51"
+          "width": "9864.82",
+          "height": "-2042.36"
         },
-        "expected": "-1053193/300",
-        "reply": "-1053193/300"
+        "expected": "-25184392219/1250",
+        "reply": "-25184392219/1250"
       },
       {
         "args": {
-          "a": "-8990.89",
-          "b": "-3878.04",
-          "c": "137.18"
+          "width": "-9752.67",
+          "height": "6186.84"
         },
-        "expected": "-50927/12",
-        "reply": "-50927/12"
+        "expected": "-150845522157/2500",
+        "reply": "-150845522157/2500"
       },
       {
         "args": {
-          "a": "1253.84",
-          "b": "3397.46",
-          "c": "9378.61"
+          "width": "-4554.26",
+          "height": "5248.10"
         },
-        "expected": "1402991/300",
-        "reply": "1402991/300"
+        "expected": "-11950605953/500",
+        "reply": "-11950605953/500"
       },
       {
         "args": {
-          "a": "-7199.81",
-          "b": "-1437.23",
-          "c": "7328.31"
+          "width": "675.19",
+          "height": "7127.27"
         },
-        "expected": "-130873/300",
-        "reply": "-130873/300"
+        "expected": "48122614313/10000",
+        "reply": "48122614313/10000"
       },
       {
         "args": {
-          "a": "176.34",
-          "b": "-4407.36",
-          "c": "-2347.31"
+          "width": "-7244.69",
+          "height": "-9362.10"
         },
-        "expected": "-657833/300",
-        "reply": "-657833/300"
+        "expected": "67825512249/1000",
+        "reply": "67825512249/1000"
       },
       {
         "args": {
-          "a": "9853.67",
-          "b": "3585.00",
-          "c": "2255.50"
+          "width": "7560.34",
+          "height": "3807.55"
         },
-        "expected": "523139/100",
-        "reply": "523139/100"
+        "expected": "28786372567/1000",
+        "reply": "28786372567/1000"
       },
       {
         "args": {
-          "a": "474.13",
-          "b": "-8196.82",
-          "c": "-4690.48"
+          "width": "-2241.25",
+          "height": "3403.74"
         },
-        "expected": "-1241317/300",
-        "reply": "-1241317/300"
+        "expected": "-305145291/40",
+        "reply": "-305145291/40"
       },
       {
         "args": {
-          "a": "-1236.06",
-          "b": "536.61",
-          "c": "-9706.21"
+          "width": "-732.94",
+          "height": "-6596.69"
         },
-        "expected": "-520283/150",
-        "reply": "-520283/150"
+        "expected": "24174889843/5000",
+        "reply": "24174889843/5000"
       },
       {
         "args": {
-          "a": "876.97",
-          "b": "2219.84",
-          "c": "-8141.77"
+          "width": "-3694.02",
+          "height": "8594.58"
         },
-        "expected": "-126124/75",
-        "reply": "-126124/75"
+        "expected": "-79371376029/2500",
+        "reply": "-79371376029/2500"
       },
       {
         "args": {
-          "a": "-8554.57",
-          "b": "-174.14",
-          "c": "7841.78"
+          "width": "7663.19",
+          "height": "3445.87"
         },
-        "expected": "-88693/300",
-        "reply": "-88693/300"
+        "expected": "264063565253/10000",
+        "reply": "264063565253/10000"
       },
       {
         "args": {
-          "a": "-8940.61",
-          "b": "-5425.74",
-          "c": "1375.75"
+          "width": "5103.38",
+          "height": "-8443.56"
         },
-        "expected": "-21651/5",
-        "reply": "-21651/5"
+        "expected": "-53863369041/1250",
+        "reply": "-53863369041/1250"
       },
       {
         "args": {
-          "a": "9030.13",
-          "b": "-6744.99",
-          "c": "-5870.14"
+          "width": "9486.58",
+          "height": "4651.72"
         },
-        "expected": "-1195",
-        "reply": "-1195"
+        "expected": "55161142397/1250",
+        "reply": "55161142397/1250"
       },
       {
         "args": {
-          "a": "8401.85",
-          "b": "1546.25",
-          "c": "8938.78"
+          "width": "-8897.17",
+          "height": "9847.58"
         },
-        "expected": "472172/75",
-        "reply": "472172/75"
+        "expected": "-438077966743/5000",
+        "reply": "-438077966743/5000"
       },
       {
         "args": {
-          "a": "-5664.33",
-          "b": "-5834.36",
-          "c": "-4576.25"
+          "width": "-2138.03",
+          "height": "4151.14"
         },
-        "expected": "-803747/150",
-        "reply": "-803747/150"
+        "expected": "-44376309271/5000",
+        "reply": "-44376309271/5000"
       },
       {
         "args": {
-          "a": "-4751.92",
-          "b": "-9287.30",
-          "c": "5566.53"
+          "width": "-4849.37",
+          "height": "3298.85"
         },
-        "expected": "-282423/100",
-        "reply": "-282423/100"
+        "expected": "-31994688449/2000",
+        "reply": "-31994688449/2000"
       },
       {
         "args": {
-          "a": "499.89",
-          "b": "-9961.93",
-          "c": "8273.89"
+          "width": "3036.26",
+          "height": "4430.59"
         },
-        "expected": "-7921/20",
-        "reply": "-7921/20"
+        "expected": "67262115967/5000",
+        "reply": "67262115967/5000"
       },
       {
         "args": {
-          "a": "-7414.84",
-          "b": "5799.65",
-          "c": "2379.27"
+          "width": "-9137.89",
+          "height": "-4912.29"
         },
-        "expected": "19102/75",
-        "reply": "19102/75"
+        "expected": "448879656681/10000",
+        "reply": "448879656681/10000"
       },
       {
         "args": {
-          "a": "2764.65",
-          "b": "-5680.94",
-          "c": "6433.22"
+          "width": "7706.56",
+          "height": "-8681.34"
         },
-        "expected": "117231/100",
-        "reply": "117231/100"
+        "expected": "-41814542244/625",
+        "reply": "-41814542244/625"
       },
       {
         "args": {
-          "a": "-2595.33",
-          "b": "-9958.50",
-          "c": "1353.72"
+          "width": "-5056.65",
+          "height": "-646.16"
         },
-        "expected": "-373337/100",
-        "reply": "-373337/100"
+        "expected": "816851241/250",
+        "reply": "816851241/250"
       },
       {
         "args": {
-          "a": "-8836.53",
-          "b": "398.45",
-          "c": "4561.48"
+          "width": "44.64",
+          "height": "5319.68"
         },
-        "expected": "-6461/5",
-        "reply": "-6461/5"
+        "expected": "148419072/625",
+        "reply": "148419072/625"
       },
       {
         "args": {
-          "a": "9369.96",
-          "b": "5951.60",
-          "c": "8966.24"
+          "width": "9744.71",
+          "height": "-5475.50"
         },
-        "expected": "121439/15",
-        "reply": "121439/15"
+        "expected": "-10671431921/200",
+        "reply": "-10671431921/200"
       },
       {
         "args": {
-          "a": "7371.16",
-          "b": "138.85",
-          "c": "6864.09"
+          "width": "1649.33",
+          "height": "9063.73"
         },
-        "expected": "143741/30",
-        "reply": "143741/30"
+        "expected": "149490818009/10000",
+        "reply": "149490818009/10000"
       },
       {
         "args": {
-          "a": "3533.77",
-          "b": "9053.28",
-          "c": "-4964.03"
+          "width": "-6923.31",
+          "height": "2659.81"
         },
-        "expected": "381151/150",
-        "reply": "381151/150"
+        "expected": "-184146891711/10000",
+        "reply": "-184146891711/10000"
       },
       {
         "args": {
-          "a": "-1511.93",
-          "b": "4911.36",
-          "c": "-6198.25"
+          "width": "-9124.51",
+          "height": "-1198.50"
         },
-        "expected": "-46647/50",
-        "reply": "-46647/50"
+        "expected": "2187145047/200",
+        "reply": "2187145047/200"
       },
       {
         "args": {
-          "a": "6163.30",
-          "b": "9905.78",
-          "c": "8071.80"
+          "width": "7519.44",
+          "height": "7147.41"
         },
-        "expected": "201174/25",
-        "reply": "201174/25"
+        "expected": "67180650813/1250",
+        "reply": "67180650813/1250"
       },
       {
         "args": {
-          "a": "-3019.06",
-          "b": "-8668.41",
-          "c": "9029.44"
+          "width": "2085.51",
+          "height": "-2356.44"
         },
-        "expected": "-88601/100",
-        "reply": "-88601/100"
+        "expected": "-12285947961/2500",
+        "reply": "-12285947961/2500"
       },
       {
         "args": {
-          "a": "-2647.88",
-          "b": "-8633.99",
-          "c": "-6540.33"
+          "width": "-4601.84",
+          "height": "3475.61"
         },
-        "expected": "-89111/15",
-        "reply": "-89111/15"
+        "expected": "-19992751403/1250",
+        "reply": "-19992751403/1250"
       },
       {
         "args": {
-          "a": "-6133.77",
-          "b": "-1934.26",
-          "c": "5721.09"
+          "width": "1703.22",
+          "height": "-2760.99"
         },
-        "expected": "-117347/150",
-        "reply": "-117347/150"
+        "expected": "-23512866939/5000",
+        "reply": "-23512866939/5000"
       },
       {
         "args": {
-          "a": "4315.34",
-          "b": "-1143.09",
-          "c": "-2269.68"
+          "width": "-4527.67",
+          "height": "1251.43"
         },
-        "expected": "90257/300",
-        "reply": "90257/300"
+        "expected": "-56660620681/10000",
+        "reply": "-56660620681/10000"
       },
       {
         "args": {
-          "a": "-8810.86",
-          "b": "-425.06",
-          "c": "-2188.99"
+          "width": "-2984.32",
+          "height": "8464.19"
         },
-        "expected": "-1142491/300",
-        "reply": "-1142491/300"
+        "expected": "-15787407188/625",
+        "reply": "-15787407188/625"
       },
       {
         "args": {
-          "a": "3779.82",
-          "b": "4586.28",
-          "c": "6177.13"
+          "width": "1274.76",
+          "height": "-2185.31"
         },
-        "expected": "1454323/300",
-        "reply": "1454323/300"
+        "expected": "-6964364439/2500",
+        "reply": "-6964364439/2500"
       },
       {
         "args": {
-          "a": "-6979.97",
-          "b": "-1691.39",
-          "c": "4021.69"
+          "width": "-1245.33",
+          "height": "-5817.08"
         },
-        "expected": "-154989/100",
-        "reply": "-154989/100"
+        "expected": "18110460591/2500",
+        "reply": "18110460591/2500"
       },
       {
         "args": {
-          "a": "2793.80",
-          "b": "-8542.74",
-          "c": "-5477.57"
+          "width": "5511.31",
+          "height": "4828.27"
         },
-        "expected": "-374217/100",
-        "reply": "-374217/100"
+        "expected": "266100927337/10000",
+        "reply": "266100927337/10000"
       },
       {
         "args": {
-          "a": "6518.30",
-          "b": "439.19",
-          "c": "9785.21"
+          "width": "1975.16",
+          "height": "-2312.59"
         },
-        "expected": "55809/10",
-        "reply": "55809/10"
+        "expected": "-11419338161/2500",
+        "reply": "-11419338161/2500"
       },
       {
         "args": {
-          "a": "-7879.32",
-          "b": "-5469.16",
-          "c": "-4145.00"
+          "width": "8063.35",
+          "height": "-2952.91"
         },
-        "expected": "-145779/25",
-        "reply": "-145779/25"
+        "expected": "-47620693697/2000",
+        "reply": "-47620693697/2000"
       },
       {
         "args": {
-          "a": "4023.86",
-          "b": "9676.50",
-          "c": "-1460.20"
+          "width": "-3371.08",
+          "height": "6366.91"
         },
-        "expected": "306004/75",
-        "reply": "306004/75"
+        "expected": "-53658407407/2500",
+        "reply": "-53658407407/2500"
       }
     ],
-    "nodes": 7,
+    "nodes": 3,
     "passed": true
   },
   "validationCompleted": true,
@@ -851,5 +659,5 @@
     "knowledge": "NO_CHANGE",
     "programs": "NO_GAIN"
   },
-  "recordHash": "ef43bc447da2ddcf6fdb6d3a39e74db3c154cb48e41248f5c7ef5afc5ef3ff49"
+  "recordHash": "82abe3949c77b8db6b5693b2a7fba7942ebf8cace4e0ddf52e37b35c4f16420c"
 }
