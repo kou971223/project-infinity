@@ -1,0 +1,855 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2026-12-08T02:32:07.922058+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "47971575251",
+  "parents": {
+    "knowledge": "5890283bced5880e4cf79f8e7e6ced33a9cdce1ad288f7e2d980d31842e857f3",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.372261+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "9b2f0ab5cec7a44e3070b09dee55f734e88b2dcc5bba7e14a518dd894d38554d"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.720459+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "a39a294bbf962fb6085fa3fea5d49cc5bb4abf17335c4934cb7a20284f448988"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06323",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "excerpt": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 2",
+      "excerptHash": "8c75d4d4cdc53b97a2ec66449e3df3fa31e725b9fbcb3f9cc4ba3908bfac7e2c",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.919123+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06327",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "excerpt": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step num",
+      "excerptHash": "4485df9a13589b462d7efdf95691cf6a14c6cd96bebfccb6a925cb23d52bca75",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.919600+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06334",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "excerpt": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: ",
+      "excerptHash": "c9137b1dd21ec5c08d862242cd44c12d72d023974d1a221e0d476eb2b0b7be12",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.920039+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06341",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "excerpt": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies ",
+      "excerptHash": "0ca9ae868aed11359f1ec26c34c42149bb6c7e4fdaa0805136fc4c9715a891d1",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.920486+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06345",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "excerpt": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined",
+      "excerptHash": "89e0f2966350d4b3680b8b2a2ae616c3bb04ef647ef1dbb69840f87a24d1259f",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.920920+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06351",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "excerpt": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end",
+      "excerptHash": "427699a11a1710d5158e9323be259a0274322d7e647fd3c609990e279c507ed0",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-08T02:32:07.921367+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "mean",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 41704350898749,
+    "trainingExamples": [
+      {
+        "args": {
+          "a": "-4873.33",
+          "b": "-29.94",
+          "c": "8476.22"
+        },
+        "expected": "71459/60"
+      },
+      {
+        "args": {
+          "a": "4582.73",
+          "b": "-8955.17",
+          "c": "-724.68"
+        },
+        "expected": "-42476/25"
+      },
+      {
+        "args": {
+          "a": "-2058.04",
+          "b": "2517.68",
+          "c": "9162.12"
+        },
+        "expected": "240544/75"
+      },
+      {
+        "args": {
+          "a": "-6380.96",
+          "b": "1150.07",
+          "c": "5676.38"
+        },
+        "expected": "44549/300"
+      }
+    ],
+    "examined": 15345,
+    "states": 6009,
+    "cost": 7
+  },
+  "programCandidate": {
+    "task": "mean",
+    "expression": [
+      "div",
+      [
+        "add",
+        [
+          "add",
+          [
+            "var",
+            "a"
+          ],
+          [
+            "var",
+            "b"
+          ]
+        ],
+        [
+          "var",
+          "c"
+        ]
+      ],
+      [
+        "const",
+        "3"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "4c3cb7e0045d1e658dc9d255aa7a48c93aeb778baeb05c1ac894e33a8a86a0fc",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.372261+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "9b2f0ab5cec7a44e3070b09dee55f734e88b2dcc5bba7e14a518dd894d38554d"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.720459+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "a39a294bbf962fb6085fa3fea5d49cc5bb4abf17335c4934cb7a20284f448988"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06323",
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "excerpt": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 2",
+        "excerptHash": "8c75d4d4cdc53b97a2ec66449e3df3fa31e725b9fbcb3f9cc4ba3908bfac7e2c",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.919123+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06327",
+        "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+        "excerpt": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step num",
+        "excerptHash": "4485df9a13589b462d7efdf95691cf6a14c6cd96bebfccb6a925cb23d52bca75",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.919600+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06334",
+        "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+        "excerpt": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: ",
+        "excerptHash": "c9137b1dd21ec5c08d862242cd44c12d72d023974d1a221e0d476eb2b0b7be12",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.920039+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06341",
+        "title": "OwnPI: Your Own Principal Investigator",
+        "excerpt": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies ",
+        "excerptHash": "0ca9ae868aed11359f1ec26c34c42149bb6c7e4fdaa0805136fc4c9715a891d1",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.920486+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06345",
+        "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+        "excerpt": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined",
+        "excerptHash": "89e0f2966350d4b3680b8b2a2ae616c3bb04ef647ef1dbb69840f87a24d1259f",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.920920+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06351",
+        "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+        "excerpt": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end",
+        "excerptHash": "427699a11a1710d5158e9323be259a0274322d7e647fd3c609990e279c507ed0",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-08T02:32:07.921367+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "906920775da4dba61aaf0ac828966e005085b60a8e6cf8a8cecec2bdbe36ba76"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
+    "seed": 37522066566919,
+    "cases": [
+      {
+        "args": {
+          "a": "0",
+          "b": "0",
+          "c": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "a": "1",
+          "b": "1",
+          "c": "1"
+        },
+        "expected": "1",
+        "reply": "1"
+      },
+      {
+        "args": {
+          "a": "-1",
+          "b": "-1",
+          "c": "-1"
+        },
+        "expected": "-1",
+        "reply": "-1"
+      },
+      {
+        "args": {
+          "a": "4111.31",
+          "b": "3521.26",
+          "c": "-9841.21"
+        },
+        "expected": "-55216/75",
+        "reply": "-55216/75"
+      },
+      {
+        "args": {
+          "a": "6903.10",
+          "b": "-3358.78",
+          "c": "-7688.28"
+        },
+        "expected": "-34533/25",
+        "reply": "-34533/25"
+      },
+      {
+        "args": {
+          "a": "9320.69",
+          "b": "-974.90",
+          "c": "-7243.57"
+        },
+        "expected": "55111/150",
+        "reply": "55111/150"
+      },
+      {
+        "args": {
+          "a": "9428.95",
+          "b": "4893.15",
+          "c": "-5253.96"
+        },
+        "expected": "453407/150",
+        "reply": "453407/150"
+      },
+      {
+        "args": {
+          "a": "8327.91",
+          "b": "6475.21",
+          "c": "7195.45"
+        },
+        "expected": "2199857/300",
+        "reply": "2199857/300"
+      },
+      {
+        "args": {
+          "a": "2538.41",
+          "b": "9994.25",
+          "c": "-4516.47"
+        },
+        "expected": "801619/300",
+        "reply": "801619/300"
+      },
+      {
+        "args": {
+          "a": "-7783.28",
+          "b": "-2758.34",
+          "c": "-1635.34"
+        },
+        "expected": "-304424/75",
+        "reply": "-304424/75"
+      },
+      {
+        "args": {
+          "a": "-5586.15",
+          "b": "6458.96",
+          "c": "2052.43"
+        },
+        "expected": "24377/25",
+        "reply": "24377/25"
+      },
+      {
+        "args": {
+          "a": "5472.88",
+          "b": "2468.97",
+          "c": "154.08"
+        },
+        "expected": "809593/300",
+        "reply": "809593/300"
+      },
+      {
+        "args": {
+          "a": "-499.12",
+          "b": "-9357.55",
+          "c": "5113.40"
+        },
+        "expected": "-158109/100",
+        "reply": "-158109/100"
+      },
+      {
+        "args": {
+          "a": "-319.54",
+          "b": "5892.35",
+          "c": "3688.83"
+        },
+        "expected": "231541/75",
+        "reply": "231541/75"
+      },
+      {
+        "args": {
+          "a": "-7367.17",
+          "b": "-5178.31",
+          "c": "-6394.59"
+        },
+        "expected": "-1894007/300",
+        "reply": "-1894007/300"
+      },
+      {
+        "args": {
+          "a": "4839.48",
+          "b": "9410.30",
+          "c": "191.02"
+        },
+        "expected": "24068/5",
+        "reply": "24068/5"
+      },
+      {
+        "args": {
+          "a": "1692.73",
+          "b": "-4612.58",
+          "c": "-8066.27"
+        },
+        "expected": "-91551/25",
+        "reply": "-91551/25"
+      },
+      {
+        "args": {
+          "a": "2573.73",
+          "b": "53.27",
+          "c": "4930.35"
+        },
+        "expected": "151147/60",
+        "reply": "151147/60"
+      },
+      {
+        "args": {
+          "a": "2025.63",
+          "b": "9308.56",
+          "c": "1086.96"
+        },
+        "expected": "248423/60",
+        "reply": "248423/60"
+      },
+      {
+        "args": {
+          "a": "-3798.99",
+          "b": "-3284.82",
+          "c": "-6265.71"
+        },
+        "expected": "-111246/25",
+        "reply": "-111246/25"
+      },
+      {
+        "args": {
+          "a": "4491.57",
+          "b": "6920.31",
+          "c": "-7058.58"
+        },
+        "expected": "14511/10",
+        "reply": "14511/10"
+      },
+      {
+        "args": {
+          "a": "-9695.88",
+          "b": "-5795.60",
+          "c": "-8201.10"
+        },
+        "expected": "-1184629/150",
+        "reply": "-1184629/150"
+      },
+      {
+        "args": {
+          "a": "-4471.92",
+          "b": "-1353.56",
+          "c": "5337.31"
+        },
+        "expected": "-48817/300",
+        "reply": "-48817/300"
+      },
+      {
+        "args": {
+          "a": "-7855.37",
+          "b": "-2473.00",
+          "c": "9085.76"
+        },
+        "expected": "-124261/300",
+        "reply": "-124261/300"
+      },
+      {
+        "args": {
+          "a": "-4596.79",
+          "b": "-4894.48",
+          "c": "502.83"
+        },
+        "expected": "-224711/75",
+        "reply": "-224711/75"
+      },
+      {
+        "args": {
+          "a": "8466.94",
+          "b": "-1463.85",
+          "c": "6998.42"
+        },
+        "expected": "466717/100",
+        "reply": "466717/100"
+      },
+      {
+        "args": {
+          "a": "-5337.37",
+          "b": "673.26",
+          "c": "-3889.35"
+        },
+        "expected": "-427673/150",
+        "reply": "-427673/150"
+      },
+      {
+        "args": {
+          "a": "-1991.14",
+          "b": "8581.59",
+          "c": "9926.35"
+        },
+        "expected": "27528/5",
+        "reply": "27528/5"
+      },
+      {
+        "args": {
+          "a": "-5599.01",
+          "b": "-3688.41",
+          "c": "-1244.51"
+        },
+        "expected": "-1053193/300",
+        "reply": "-1053193/300"
+      },
+      {
+        "args": {
+          "a": "-8990.89",
+          "b": "-3878.04",
+          "c": "137.18"
+        },
+        "expected": "-50927/12",
+        "reply": "-50927/12"
+      },
+      {
+        "args": {
+          "a": "1253.84",
+          "b": "3397.46",
+          "c": "9378.61"
+        },
+        "expected": "1402991/300",
+        "reply": "1402991/300"
+      },
+      {
+        "args": {
+          "a": "-7199.81",
+          "b": "-1437.23",
+          "c": "7328.31"
+        },
+        "expected": "-130873/300",
+        "reply": "-130873/300"
+      },
+      {
+        "args": {
+          "a": "176.34",
+          "b": "-4407.36",
+          "c": "-2347.31"
+        },
+        "expected": "-657833/300",
+        "reply": "-657833/300"
+      },
+      {
+        "args": {
+          "a": "9853.67",
+          "b": "3585.00",
+          "c": "2255.50"
+        },
+        "expected": "523139/100",
+        "reply": "523139/100"
+      },
+      {
+        "args": {
+          "a": "474.13",
+          "b": "-8196.82",
+          "c": "-4690.48"
+        },
+        "expected": "-1241317/300",
+        "reply": "-1241317/300"
+      },
+      {
+        "args": {
+          "a": "-1236.06",
+          "b": "536.61",
+          "c": "-9706.21"
+        },
+        "expected": "-520283/150",
+        "reply": "-520283/150"
+      },
+      {
+        "args": {
+          "a": "876.97",
+          "b": "2219.84",
+          "c": "-8141.77"
+        },
+        "expected": "-126124/75",
+        "reply": "-126124/75"
+      },
+      {
+        "args": {
+          "a": "-8554.57",
+          "b": "-174.14",
+          "c": "7841.78"
+        },
+        "expected": "-88693/300",
+        "reply": "-88693/300"
+      },
+      {
+        "args": {
+          "a": "-8940.61",
+          "b": "-5425.74",
+          "c": "1375.75"
+        },
+        "expected": "-21651/5",
+        "reply": "-21651/5"
+      },
+      {
+        "args": {
+          "a": "9030.13",
+          "b": "-6744.99",
+          "c": "-5870.14"
+        },
+        "expected": "-1195",
+        "reply": "-1195"
+      },
+      {
+        "args": {
+          "a": "8401.85",
+          "b": "1546.25",
+          "c": "8938.78"
+        },
+        "expected": "472172/75",
+        "reply": "472172/75"
+      },
+      {
+        "args": {
+          "a": "-5664.33",
+          "b": "-5834.36",
+          "c": "-4576.25"
+        },
+        "expected": "-803747/150",
+        "reply": "-803747/150"
+      },
+      {
+        "args": {
+          "a": "-4751.92",
+          "b": "-9287.30",
+          "c": "5566.53"
+        },
+        "expected": "-282423/100",
+        "reply": "-282423/100"
+      },
+      {
+        "args": {
+          "a": "499.89",
+          "b": "-9961.93",
+          "c": "8273.89"
+        },
+        "expected": "-7921/20",
+        "reply": "-7921/20"
+      },
+      {
+        "args": {
+          "a": "-7414.84",
+          "b": "5799.65",
+          "c": "2379.27"
+        },
+        "expected": "19102/75",
+        "reply": "19102/75"
+      },
+      {
+        "args": {
+          "a": "2764.65",
+          "b": "-5680.94",
+          "c": "6433.22"
+        },
+        "expected": "117231/100",
+        "reply": "117231/100"
+      },
+      {
+        "args": {
+          "a": "-2595.33",
+          "b": "-9958.50",
+          "c": "1353.72"
+        },
+        "expected": "-373337/100",
+        "reply": "-373337/100"
+      },
+      {
+        "args": {
+          "a": "-8836.53",
+          "b": "398.45",
+          "c": "4561.48"
+        },
+        "expected": "-6461/5",
+        "reply": "-6461/5"
+      },
+      {
+        "args": {
+          "a": "9369.96",
+          "b": "5951.60",
+          "c": "8966.24"
+        },
+        "expected": "121439/15",
+        "reply": "121439/15"
+      },
+      {
+        "args": {
+          "a": "7371.16",
+          "b": "138.85",
+          "c": "6864.09"
+        },
+        "expected": "143741/30",
+        "reply": "143741/30"
+      },
+      {
+        "args": {
+          "a": "3533.77",
+          "b": "9053.28",
+          "c": "-4964.03"
+        },
+        "expected": "381151/150",
+        "reply": "381151/150"
+      },
+      {
+        "args": {
+          "a": "-1511.93",
+          "b": "4911.36",
+          "c": "-6198.25"
+        },
+        "expected": "-46647/50",
+        "reply": "-46647/50"
+      },
+      {
+        "args": {
+          "a": "6163.30",
+          "b": "9905.78",
+          "c": "8071.80"
+        },
+        "expected": "201174/25",
+        "reply": "201174/25"
+      },
+      {
+        "args": {
+          "a": "-3019.06",
+          "b": "-8668.41",
+          "c": "9029.44"
+        },
+        "expected": "-88601/100",
+        "reply": "-88601/100"
+      },
+      {
+        "args": {
+          "a": "-2647.88",
+          "b": "-8633.99",
+          "c": "-6540.33"
+        },
+        "expected": "-89111/15",
+        "reply": "-89111/15"
+      },
+      {
+        "args": {
+          "a": "-6133.77",
+          "b": "-1934.26",
+          "c": "5721.09"
+        },
+        "expected": "-117347/150",
+        "reply": "-117347/150"
+      },
+      {
+        "args": {
+          "a": "4315.34",
+          "b": "-1143.09",
+          "c": "-2269.68"
+        },
+        "expected": "90257/300",
+        "reply": "90257/300"
+      },
+      {
+        "args": {
+          "a": "-8810.86",
+          "b": "-425.06",
+          "c": "-2188.99"
+        },
+        "expected": "-1142491/300",
+        "reply": "-1142491/300"
+      },
+      {
+        "args": {
+          "a": "3779.82",
+          "b": "4586.28",
+          "c": "6177.13"
+        },
+        "expected": "1454323/300",
+        "reply": "1454323/300"
+      },
+      {
+        "args": {
+          "a": "-6979.97",
+          "b": "-1691.39",
+          "c": "4021.69"
+        },
+        "expected": "-154989/100",
+        "reply": "-154989/100"
+      },
+      {
+        "args": {
+          "a": "2793.80",
+          "b": "-8542.74",
+          "c": "-5477.57"
+        },
+        "expected": "-374217/100",
+        "reply": "-374217/100"
+      },
+      {
+        "args": {
+          "a": "6518.30",
+          "b": "439.19",
+          "c": "9785.21"
+        },
+        "expected": "55809/10",
+        "reply": "55809/10"
+      },
+      {
+        "args": {
+          "a": "-7879.32",
+          "b": "-5469.16",
+          "c": "-4145.00"
+        },
+        "expected": "-145779/25",
+        "reply": "-145779/25"
+      },
+      {
+        "args": {
+          "a": "4023.86",
+          "b": "9676.50",
+          "c": "-1460.20"
+        },
+        "expected": "306004/75",
+        "reply": "306004/75"
+      }
+    ],
+    "nodes": 7,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "NO_CHANGE",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "ef43bc447da2ddcf6fdb6d3a39e74db3c154cb48e41248f5c7ef5afc5ef3ff49"
+}
