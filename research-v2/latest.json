@@ -1,8 +1,8 @@
 {
   "schema": "PINF-RESEARCH-2",
-  "at": "2026-12-10T03:34:11.709644+00:00",
+  "at": "2026-12-10T23:28:24.130484+00:00",
   "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
-  "runId": "48465348191",
+  "runId": "48672657029",
   "parents": {
     "knowledge": "5890283bced5880e4cf79f8e7e6ced33a9cdce1ad288f7e2d980d31842e857f3",
     "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
@@ -14,9 +14,9 @@
       "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
       "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-10T03:34:11.480385+00:00",
+      "checkedAt": "2026-12-10T23:28:23.806187+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-      "sourceHash": "ad3c94e74846a7f262bf44bc898ce2b15940a246e04f7605e9c2daf7406c0822"
+      "sourceHash": "e90d0baea4f9538f1b0f71c05603e601654912a5cba41e04648305ee4223fcfa"
     },
     {
       "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -24,18 +24,73 @@
       "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
       "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-10T03:34:11.653771+00:00",
+      "checkedAt": "2026-12-10T23:28:23.998896+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-      "sourceHash": "49f46be64ddbf8408febd922d91ca54b49905ac5a5b3e9788649690859070a2e"
-    }
-  ],
-  "sourceFailures": [
+      "sourceHash": "4a8dba51289f09b6a35c58c966a4d2681f6dc847398e4c3095c95bfed7061e61"
+    },
     {
-      "url": "https://rss.arxiv.org/rss/cs.AI",
-      "error": "ValueError"
+      "url": "https://arxiv.org/abs/2612.13797",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "excerpt": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distan",
+      "excerptHash": "d9d4c4fe7d86578d6b829d1df66945d359d6fa36b091668f9de20f5cbf604668",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-10T23:28:24.126489+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13798",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "excerpt": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed",
+      "excerptHash": "8208580ad07165abdee1d493c1d73e04a5bf9b861bd99cefecd7377c07a55bdf",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-10T23:28:24.127109+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13814",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "excerpt": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on Ga",
+      "excerptHash": "bf2ec38494cf47ed6cdafb13add2fb303c0b9ee62a4c12f9c101bbe48750ad67",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-10T23:28:24.127712+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13878",
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "excerpt": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measuremen",
+      "excerptHash": "a54bb14451b66719c9aa82f2fab7ced61ad49c7ad7e6fe8e4f0a53c9191b99d7",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-10T23:28:24.128324+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13894",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "excerpt": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough",
+      "excerptHash": "6b41d5f0faccb56cfec515ba99bd7aa7f705f0ec663c7374b2388f85e7308b33",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-10T23:28:24.128920+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13901",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "excerpt": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output",
+      "excerptHash": "234dd8526dc5b39e7978253847f7b46e7a57c7cd636c6a929532e49b195d7433",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-10T23:28:24.129527+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
     }
   ],
-  "task": "discount",
+  "sourceFailures": [],
+  "task": "mean",
   "privateDataUsed": false,
   "generationAttempts": [
     {
@@ -49,72 +104,76 @@
   ],
   "programFailure": "UPSTREAM_BUSY",
   "synthesis": {
-    "trainingSeed": 29950951787539,
+    "trainingSeed": 184226719125476,
     "trainingExamples": [
       {
         "args": {
-          "amount": "7984.94",
-          "rate": "-7318.97"
+          "a": "-1215.51",
+          "b": "7006.32",
+          "c": "318.55"
         },
-        "expected": "296200151559/500000"
+        "expected": "152734/75"
       },
       {
         "args": {
-          "amount": "-3972.18",
-          "rate": "-8005.58"
+          "a": "-840.68",
+          "b": "5232.41",
+          "c": "9842.61"
         },
-        "expected": "-80492056911/250000"
+        "expected": "237239/50"
       },
       {
         "args": {
-          "amount": "-2955.45",
-          "rate": "-1309.68"
+          "a": "7539.94",
+          "b": "-6560.58",
+          "c": "4384.34"
         },
-        "expected": "-1041559689/25000"
+        "expected": "17879/10"
       },
       {
         "args": {
-          "amount": "2768.78",
-          "rate": "-8315.85"
+          "a": "-4522.95",
+          "b": "9493.37",
+          "c": "-1628.04"
         },
-        "expected": "23301637163/100000"
+        "expected": "167119/150"
       }
     ],
-    "examined": 55145,
-    "states": 23806,
+    "examined": 15345,
+    "states": 6008,
     "cost": 7
   },
   "programCandidate": {
-    "task": "discount",
+    "task": "mean",
     "expression": [
       "div",
       [
-        "mul",
+        "add",
         [
-          "sub",
+          "add",
           [
-            "const",
-            "100"
+            "var",
+            "a"
           ],
           [
             "var",
-            "rate"
+            "b"
           ]
         ],
         [
           "var",
-          "amount"
+          "c"
         ]
       ],
       [
         "const",
-        "100"
+        "3"
       ]
     ],
     "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
   },
   "candidateOrigin": "local_enumerative_synthesis",
-  "frozenHash": "2c400e6925433fb63ff48a8da5b7c6b792839dc17c78d20b9574462c5362373d",
+  "frozenHash": "da26afd2d49b22c5ecdb5b24fbb6d398605c3d0617a74de3488cf5dfa9e9cbe5",
   "knowledgeEvidence": {
     "protocol": "PINF-SOURCE-MATCH-1",
     "verifiedCards": [
@@ -124,9 +183,9 @@
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
         "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-10T03:34:11.480385+00:00",
+        "checkedAt": "2026-12-10T23:28:23.806187+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-        "sourceHash": "ad3c94e74846a7f262bf44bc898ce2b15940a246e04f7605e9c2daf7406c0822"
+        "sourceHash": "e90d0baea4f9538f1b0f71c05603e601654912a5cba41e04648305ee4223fcfa"
       },
       {
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -134,535 +193,654 @@
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
         "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-10T03:34:11.653771+00:00",
+        "checkedAt": "2026-12-10T23:28:23.998896+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-        "sourceHash": "49f46be64ddbf8408febd922d91ca54b49905ac5a5b3e9788649690859070a2e"
+        "sourceHash": "4a8dba51289f09b6a35c58c966a4d2681f6dc847398e4c3095c95bfed7061e61"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13797",
+        "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+        "excerpt": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distan",
+        "excerptHash": "d9d4c4fe7d86578d6b829d1df66945d359d6fa36b091668f9de20f5cbf604668",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-10T23:28:24.126489+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13798",
+        "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+        "excerpt": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed",
+        "excerptHash": "8208580ad07165abdee1d493c1d73e04a5bf9b861bd99cefecd7377c07a55bdf",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-10T23:28:24.127109+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13814",
+        "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+        "excerpt": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on Ga",
+        "excerptHash": "bf2ec38494cf47ed6cdafb13add2fb303c0b9ee62a4c12f9c101bbe48750ad67",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-10T23:28:24.127712+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13878",
+        "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+        "excerpt": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measuremen",
+        "excerptHash": "a54bb14451b66719c9aa82f2fab7ced61ad49c7ad7e6fe8e4f0a53c9191b99d7",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-10T23:28:24.128324+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13894",
+        "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+        "excerpt": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough",
+        "excerptHash": "6b41d5f0faccb56cfec515ba99bd7aa7f705f0ec663c7374b2388f85e7308b33",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-10T23:28:24.128920+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.13901",
+        "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+        "excerpt": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output",
+        "excerptHash": "234dd8526dc5b39e7978253847f7b46e7a57c7cd636c6a929532e49b195d7433",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-10T23:28:24.129527+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "8c7359ad6bfa4ae619cd4af689300943ff3a868f4d71fa010e22c442b82cbbe8"
       }
     ],
     "rejected": [],
-    "failures": [
-      {
-        "url": "https://rss.arxiv.org/rss/cs.AI",
-        "error": "ValueError"
-      }
-    ]
+    "failures": []
   },
   "programEvidence": {
     "protocol": "PINF-PROGRAM-TEST-1",
-    "candidateHash": "c1dc18c52d1974dfed21804cde39729d94e18f15d8cdd7ca899a186768151df7",
-    "seed": 89636372237510,
+    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
+    "seed": 232272382192512,
     "cases": [
       {
         "args": {
-          "amount": "0",
-          "rate": "0"
+          "a": "0",
+          "b": "0",
+          "c": "0"
         },
         "expected": "0",
         "reply": "0"
       },
       {
         "args": {
-          "amount": "1",
-          "rate": "1"
+          "a": "1",
+          "b": "1",
+          "c": "1"
         },
-        "expected": "99/100",
-        "reply": "99/100"
+        "expected": "1",
+        "reply": "1"
       },
       {
         "args": {
-          "amount": "-1",
-          "rate": "-1"
+          "a": "-1",
+          "b": "-1",
+          "c": "-1"
         },
-        "expected": "-101/100",
-        "reply": "-101/100"
+        "expected": "-1",
+        "reply": "-1"
       },
       {
         "args": {
-          "amount": "3554.89",
-          "rate": "4192.69"
+          "a": "2197.94",
+          "b": "-9239.32",
+          "c": "-5877.66"
         },
-        "expected": "-145490627541/1000000",
-        "reply": "-145490627541/1000000"
+        "expected": "-322976/75",
+        "reply": "-322976/75"
       },
       {
         "args": {
-          "amount": "9397.72",
-          "rate": "2710.95"
+          "a": "-21.97",
+          "b": "-4244.22",
+          "c": "1204.50"
         },
-        "expected": "-12268488517/50000",
-        "reply": "-12268488517/50000"
+        "expected": "-306169/300",
+        "reply": "-306169/300"
       },
       {
         "args": {
-          "amount": "3970.53",
-          "rate": "-7182.04"
+          "a": "-1416.23",
+          "b": "-8909.86",
+          "c": "-568.10"
         },
-        "expected": "72283895703/250000",
-        "reply": "72283895703/250000"
+        "expected": "-1089419/300",
+        "reply": "-1089419/300"
       },
       {
         "args": {
-          "amount": "-2594.29",
-          "rate": "4138.46"
+          "a": "-2568.19",
+          "b": "4677.58",
+          "c": "-6660.70"
         },
-        "expected": "52384681967/500000",
-        "reply": "52384681967/500000"
+        "expected": "-455131/300",
+        "reply": "-455131/300"
       },
       {
         "args": {
-          "amount": "-6259.26",
-          "rate": "-8889.61"
+          "a": "-4829.88",
+          "b": "-5240.74",
+          "c": "-2557.44"
         },
-        "expected": "-281341531443/500000",
-        "reply": "-281341531443/500000"
+        "expected": "-631403/150",
+        "reply": "-631403/150"
       },
       {
         "args": {
-          "amount": "6325.71",
-          "rate": "1970.22"
+          "a": "6667.24",
+          "b": "-9440.31",
+          "c": "-5410.84"
         },
-        "expected": "-59152346781/500000",
-        "reply": "-59152346781/500000"
+        "expected": "-272797/100",
+        "reply": "-272797/100"
       },
       {
         "args": {
-          "amount": "-2885.37",
-          "rate": "-4966.17"
+          "a": "6983.68",
+          "b": "8073.51",
+          "c": "6741.08"
         },
-        "expected": "-146177749329/1000000",
-        "reply": "-146177749329/1000000"
+        "expected": "726609/100",
+        "reply": "726609/100"
       },
       {
         "args": {
-          "amount": "3710.37",
-          "rate": "-7112.85"
+          "a": "571.97",
+          "b": "4255.37",
+          "c": "278.53"
         },
-        "expected": "53524684509/200000",
-        "reply": "53524684509/200000"
+        "expected": "510587/300",
+        "reply": "510587/300"
       },
       {
         "args": {
-          "amount": "6665.39",
-          "rate": "-6380.24"
+          "a": "-2934.26",
+          "b": "-4472.47",
+          "c": "-1570.17"
         },
-        "expected": "53991658617/125000",
-        "reply": "53991658617/125000"
+        "expected": "-29923/10",
+        "reply": "-29923/10"
       },
       {
         "args": {
-          "amount": "-1184.49",
-          "rate": "-9070.55"
+          "a": "-4279.57",
+          "b": "5254.20",
+          "c": "7254.45"
         },
-        "expected": "-21724849539/200000",
-        "reply": "-21724849539/200000"
+        "expected": "205727/75",
+        "reply": "205727/75"
       },
       {
         "args": {
-          "amount": "-1915.23",
-          "rate": "3679.10"
+          "a": "-3031.31",
+          "b": "-829.07",
+          "c": "-7358.91"
         },
-        "expected": "6854799693/100000",
-        "reply": "6854799693/100000"
+        "expected": "-1121929/300",
+        "reply": "-1121929/300"
       },
       {
         "args": {
-          "amount": "1901.69",
-          "rate": "-7188.38"
+          "a": "-6975.55",
+          "b": "-7716.05",
+          "c": "7453.70"
         },
-        "expected": "69301196811/500000",
-        "reply": "69301196811/500000"
+        "expected": "-72379/30",
+        "reply": "-72379/30"
       },
       {
         "args": {
-          "amount": "-1864.60",
-          "rate": "-9116.77"
+          "a": "-9161.84",
+          "b": "5830.40",
+          "c": "7475.06"
         },
-        "expected": "-8592794671/50000",
-        "reply": "-8592794671/50000"
+        "expected": "207181/150",
+        "reply": "207181/150"
       },
       {
         "args": {
-          "amount": "2874.81",
-          "rate": "5849.72"
+          "a": "7936.19",
+          "b": "-43.85",
+          "c": "4004.90"
         },
-        "expected": "-41323381383/250000",
-        "reply": "-41323381383/250000"
+        "expected": "297431/75",
+        "reply": "297431/75"
       },
       {
         "args": {
-          "amount": "-5707.53",
-          "rate": "3533.89"
+          "a": "-776.90",
+          "b": "5899.91",
+          "c": "-3506.46"
         },
-        "expected": "195990301917/1000000",
-        "reply": "195990301917/1000000"
+        "expected": "10777/20",
+        "reply": "10777/20"
       },
       {
         "args": {
-          "amount": "-2306.77",
-          "rate": "-4894.61"
+          "a": "101.38",
+          "b": "1679.26",
+          "c": "-5018.85"
         },
-        "expected": "-115214165097/1000000",
-        "reply": "-115214165097/1000000"
+        "expected": "-323821/300",
+        "reply": "-323821/300"
       },
       {
         "args": {
-          "amount": "8804.46",
-          "rate": "1552.80"
+          "a": "1674.95",
+          "b": "6245.64",
+          "c": "5239.97"
         },
-        "expected": "-399722484/3125",
-        "reply": "-399722484/3125"
+        "expected": "329014/75",
+        "reply": "329014/75"
       },
       {
         "args": {
-          "amount": "9666.05",
-          "rate": "213.69"
+          "a": "4004.83",
+          "b": "-9107.44",
+          "c": "1779.37"
         },
-        "expected": "-2197866449/200000",
-        "reply": "-2197866449/200000"
+        "expected": "-83081/75",
+        "reply": "-83081/75"
       },
       {
         "args": {
-          "amount": "2308.92",
-          "rate": "-5438.08"
+          "a": "434.53",
+          "b": "430.57",
+          "c": "9906.25"
         },
-        "expected": "1997966199/15625",
-        "reply": "1997966199/15625"
+        "expected": "71809/20",
+        "reply": "71809/20"
       },
       {
         "args": {
-          "amount": "-5498.45",
-          "rate": "-4492.90"
+          "a": "2293.88",
+          "b": "-232.53",
+          "c": "7892.75"
         },
-        "expected": "-5050766201/20000",
-        "reply": "-5050766201/20000"
+        "expected": "99541/30",
+        "reply": "99541/30"
       },
       {
         "args": {
-          "amount": "-8358.65",
-          "rate": "5678.24"
+          "a": "4770.04",
+          "b": "-9369.71",
+          "c": "-9909.63"
         },
-        "expected": "1457079868/3125",
-        "reply": "1457079868/3125"
+        "expected": "-145093/30",
+        "reply": "-145093/30"
       },
       {
         "args": {
-          "amount": "1337.62",
-          "rate": "-5713.61"
+          "a": "2978.06",
+          "b": "3516.09",
+          "c": "8834.08"
         },
-        "expected": "38882005041/500000",
-        "reply": "38882005041/500000"
+        "expected": "510941/100",
+        "reply": "510941/100"
       },
       {
         "args": {
-          "amount": "4621.18",
-          "rate": "633.60"
+          "a": "5837.26",
+          "b": "-3218.14",
+          "c": "8357.09"
         },
-        "expected": "-154116353/6250",
-        "reply": "-154116353/6250"
+        "expected": "1097621/300",
+        "reply": "1097621/300"
       },
       {
         "args": {
-          "amount": "9524.28",
-          "rate": "-4901.31"
+          "a": "8833.81",
+          "b": "-4230.16",
+          "c": "-8883.79"
         },
-        "expected": "119084692017/250000",
-        "reply": "119084692017/250000"
+        "expected": "-214007/150",
+        "reply": "-214007/150"
       },
       {
         "args": {
-          "amount": "-3312.48",
-          "rate": "9682.73"
+          "a": "-3851.87",
+          "b": "-4724.96",
+          "c": "-2483.18"
         },
-        "expected": "19839125919/62500",
-        "reply": "19839125919/62500"
+        "expected": "-368667/100",
+        "reply": "-368667/100"
       },
       {
         "args": {
-          "amount": "-9469.42",
-          "rate": "-7386.07"
+          "a": "-8381.13",
+          "b": "-7048.89",
+          "c": "2420.55"
         },
-        "expected": "-354443704897/500000",
-        "reply": "-354443704897/500000"
+        "expected": "-433649/100",
+        "reply": "-433649/100"
       },
       {
         "args": {
-          "amount": "2322.36",
-          "rate": "5521.54"
+          "a": "-296.32",
+          "b": "-1212.64",
+          "c": "28.31"
         },
-        "expected": "-15738459543/125000",
-        "reply": "-15738459543/125000"
+        "expected": "-9871/20",
+        "reply": "-9871/20"
       },
       {
         "args": {
-          "amount": "7959.14",
-          "rate": "-684.74"
+          "a": "-2930.52",
+          "b": "7699.11",
+          "c": "-8168.57"
         },
-        "expected": "15614638809/250000",
-        "reply": "15614638809/250000"
+        "expected": "-169999/150",
+        "reply": "-169999/150"
       },
       {
         "args": {
-          "amount": "7850.39",
-          "rate": "249.98"
+          "a": "5438.25",
+          "b": "-3038.45",
+          "c": "1778.23"
         },
-        "expected": "-5887007461/500000",
-        "reply": "-5887007461/500000"
+        "expected": "417803/300",
+        "reply": "417803/300"
       },
       {
         "args": {
-          "amount": "-6968.70",
-          "rate": "1622.34"
+          "a": "-3237.78",
+          "b": "4620.26",
+          "c": "6474.10"
         },
-        "expected": "5304365379/50000",
-        "reply": "5304365379/50000"
+        "expected": "130943/50",
+        "reply": "130943/50"
       },
       {
         "args": {
-          "amount": "-1551.64",
-          "rate": "4572.09"
+          "a": "5175.79",
+          "b": "7768.95",
+          "c": "-5515.85"
         },
-        "expected": "17347684319/250000",
-        "reply": "17347684319/250000"
+        "expected": "742889/300",
+        "reply": "742889/300"
       },
       {
         "args": {
-          "amount": "8056.17",
-          "rate": "-9441.45"
+          "a": "3538.79",
+          "b": "-496.01",
+          "c": "-7229.71"
         },
-        "expected": "153735086493/200000",
-        "reply": "153735086493/200000"
+        "expected": "-418693/300",
+        "reply": "-418693/300"
       },
       {
         "args": {
-          "amount": "3444.94",
-          "rate": "-5368.91"
+          "a": "7299.16",
+          "b": "-1748.52",
+          "c": "-3215.94"
         },
-        "expected": "94200334077/500000",
-        "reply": "94200334077/500000"
+        "expected": "23347/30",
+        "reply": "23347/30"
       },
       {
         "args": {
-          "amount": "3677.83",
-          "rate": "-7080.80"
+          "a": "-9485.16",
+          "b": "-9279.20",
+          "c": "4044.24"
         },
-        "expected": "825305052/3125",
-        "reply": "825305052/3125"
+        "expected": "-368003/75",
+        "reply": "-368003/75"
       },
       {
         "args": {
-          "amount": "6672.12",
-          "rate": "540.93"
+          "a": "-3937.81",
+          "b": "1594.68",
+          "c": "1897.13"
         },
-        "expected": "-7354844679/250000",
-        "reply": "-7354844679/250000"
+        "expected": "-446/3",
+        "reply": "-446/3"
       },
       {
         "args": {
-          "amount": "-3406.96",
-          "rate": "-6183.87"
+          "a": "-561.39",
+          "b": "9289.50",
+          "c": "-1735.83"
         },
-        "expected": "-26761117169/125000",
-        "reply": "-26761117169/125000"
+        "expected": "58269/25",
+        "reply": "58269/25"
       },
       {
         "args": {
-          "amount": "-8500.51",
-          "rate": "-6000.98"
+          "a": "-4025.11",
+          "b": "-1370.53",
+          "c": "7171.75"
         },
-        "expected": "-259307207499/500000",
-        "reply": "-259307207499/500000"
+        "expected": "177611/300",
+        "reply": "177611/300"
       },
       {
         "args": {
-          "amount": "-1813.41",
-          "rate": "1289.06"
+          "a": "-8409.79",
+          "b": "-42.23",
+          "c": "-150.08"
         },
-        "expected": "10781266473/500000",
-        "reply": "10781266473/500000"
+        "expected": "-86021/30",
+        "reply": "-86021/30"
       },
       {
         "args": {
-          "amount": "7499.34",
-          "rate": "2869.05"
+          "a": "-5882.85",
+          "b": "-3970.46",
+          "c": "-9350.15"
         },
-        "expected": "-20766047427/100000",
-        "reply": "-20766047427/100000"
+        "expected": "-960173/150",
+        "reply": "-960173/150"
       },
       {
         "args": {
-          "amount": "-5076.19",
-          "rate": "6661.13"
+          "a": "483.32",
+          "b": "-6392.53",
+          "c": "-1754.69"
         },
-        "expected": "333055424947/1000000",
-        "reply": "333055424947/1000000"
+        "expected": "-76639/30",
+        "reply": "-76639/30"
       },
       {
         "args": {
-          "amount": "2685.54",
-          "rate": "-1779.48"
+          "a": "-7616.34",
+          "b": "-4361.83",
+          "c": "1050.41"
         },
-        "expected": "6309273399/125000",
-        "reply": "6309273399/125000"
+        "expected": "-273194/75",
+        "reply": "-273194/75"
       },
       {
         "args": {
-          "amount": "6670.57",
-          "rate": "-5842.35"
+          "a": "-8661.22",
+          "b": "-7084.97",
+          "c": "9575.77"
         },
-        "expected": "79277723279/200000",
-        "reply": "79277723279/200000"
+        "expected": "-308521/150",
+        "reply": "-308521/150"
       },
       {
         "args": {
-          "amount": "5743.96",
-          "rate": "4113.19"
+          "a": "-4756.53",
+          "b": "-5620.64",
+          "c": "-2861.68"
         },
-        "expected": "-57629007081/250000",
-        "reply": "-57629007081/250000"
+        "expected": "-88259/20",
+        "reply": "-88259/20"
       },
       {
         "args": {
-          "amount": "3400.21",
-          "rate": "-1341.91"
+          "a": "-1418.40",
+          "b": "-5233.78",
+          "c": "-9363.98"
         },
-        "expected": "49027968011/1000000",
-        "reply": "49027968011/1000000"
+        "expected": "-133468/25",
+        "reply": "-133468/25"
       },
       {
         "args": {
-          "amount": "-3238.73",
-          "rate": "9320.87"
+          "a": "7163.46",
+          "b": "-1155.47",
+          "c": "-1619.93"
         },
-        "expected": "298639082951/1000000",
-        "reply": "298639082951/1000000"
+        "expected": "219403/150",
+        "reply": "219403/150"
       },
       {
         "args": {
-          "amount": "-8436.18",
-          "rate": "-658.65"
+          "a": "3408.87",
+          "b": "2428.76",
+          "c": "1264.75"
         },
-        "expected": "-6400107957/100000",
-        "reply": "-6400107957/100000"
+        "expected": "118373/50",
+        "reply": "118373/50"
       },
       {
         "args": {
-          "amount": "-6263.51",
-          "rate": "-3192.31"
+          "a": "-2243.69",
+          "b": "7392.41",
+          "c": "-1286.68"
         },
-        "expected": "-206214166081/1000000",
-        "reply": "-206214166081/1000000"
+        "expected": "96551/75",
+        "reply": "96551/75"
       },
       {
         "args": {
-          "amount": "255.36",
-          "rate": "-5883.82"
+          "a": "-6666.30",
+          "b": "9478.56",
+          "c": "-6132.19"
         },
-        "expected": "238754418/15625",
-        "reply": "238754418/15625"
+        "expected": "-331993/300",
+        "reply": "-331993/300"
       },
       {
         "args": {
-          "amount": "-2517.87",
-          "rate": "-5620.57"
+          "a": "5117.48",
+          "b": "-4479.31",
+          "c": "-4597.24"
         },
-        "expected": "-144036515859/1000000",
-        "reply": "-144036515859/1000000"
+        "expected": "-131969/100",
+        "reply": "-131969/100"
       },
       {
         "args": {
-          "amount": "2904.35",
-          "rate": "189.20"
+          "a": "9013.14",
+          "b": "8956.39",
+          "c": "-778.45"
         },
-        "expected": "-12953401/5000",
-        "reply": "-12953401/5000"
+        "expected": "143259/25",
+        "reply": "143259/25"
       },
       {
         "args": {
-          "amount": "5401.67",
-          "rate": "-4960.93"
+          "a": "9016.46",
+          "b": "3672.60",
+          "c": "60.84"
         },
-        "expected": "273374737531/1000000",
-        "reply": "273374737531/1000000"
+        "expected": "127499/30",
+        "reply": "127499/30"
       },
       {
         "args": {
-          "amount": "5171.05",
-          "rate": "2353.39"
+          "a": "6085.59",
+          "b": "4173.56",
+          "c": "-3308.33"
         },
-        "expected": "-23304784719/200000",
-        "reply": "-23304784719/200000"
+        "expected": "115847/50",
+        "reply": "115847/50"
       },
       {
         "args": {
-          "amount": "7434.40",
-          "rate": "6418.55"
+          "a": "4000.10",
+          "b": "-8032.59",
+          "c": "1420.52"
         },
-        "expected": "-1174365703/2500",
-        "reply": "-1174365703/2500"
+        "expected": "-261197/300",
+        "reply": "-261197/300"
       },
       {
         "args": {
-          "amount": "4149.70",
-          "rate": "354.64"
+          "a": "1988.21",
+          "b": "9287.39",
+          "c": "961.73"
         },
-        "expected": "-132084951/12500",
-        "reply": "-132084951/12500"
+        "expected": "407911/100",
+        "reply": "407911/100"
       },
       {
         "args": {
-          "amount": "-7044.86",
-          "rate": "219.95"
+          "a": "-88.46",
+          "b": "3253.78",
+          "c": "-5841.58"
         },
-        "expected": "845030957/100000",
-        "reply": "845030957/100000"
+        "expected": "-133813/150",
+        "reply": "-133813/150"
       },
       {
         "args": {
-          "amount": "7982.20",
-          "rate": "-2838.95"
+          "a": "-20.93",
+          "b": "464.63",
+          "c": "-1090.00"
         },
-        "expected": "2345928669/10000",
-        "reply": "2345928669/10000"
+        "expected": "-6463/30",
+        "reply": "-6463/30"
       },
       {
         "args": {
-          "amount": "6833.32",
-          "rate": "-9512.75"
+          "a": "935.67",
+          "b": "792.18",
+          "c": "-5213.27"
         },
-        "expected": "6568699683/10000",
-        "reply": "6568699683/10000"
+        "expected": "-174271/150",
+        "reply": "-174271/150"
       },
       {
         "args": {
-          "amount": "4279.44",
-          "rate": "-2862.37"
+          "a": "-9830.77",
+          "b": "4960.54",
+          "c": "8975.65"
         },
-        "expected": "15846605841/125000",
-        "reply": "15846605841/125000"
+        "expected": "205271/150",
+        "reply": "205271/150"
       },
       {
         "args": {
-          "amount": "6215.88",
-          "rate": "-7109.49"
+          "a": "-7342.81",
+          "b": "5906.70",
+          "c": "-8628.64"
         },
-        "expected": "112033311753/250000",
-        "reply": "112033311753/250000"
+        "expected": "-40259/12",
+        "reply": "-40259/12"
       },
       {
         "args": {
-          "amount": "6547.05",
-          "rate": "-6918.16"
+          "a": "7104.97",
+          "b": "-4494.98",
+          "c": "-2458.70"
         },
-        "expected": "11487061107/25000",
-        "reply": "11487061107/25000"
+        "expected": "5043/100",
+        "reply": "5043/100"
       },
       {
         "args": {
-          "amount": "2391.81",
-          "rate": "-7388.54"
+          "a": "7855.52",
+          "b": "8459.21",
+          "c": "-2021.91"
         },
-        "expected": "89555824287/500000",
-        "reply": "89555824287/500000"
+        "expected": "714641/150",
+        "reply": "714641/150"
       }
     ],
     "nodes": 7,
@@ -670,8 +848,8 @@
   },
   "validationCompleted": true,
   "decisions": {
-    "knowledge": "NO_CHANGE",
+    "knowledge": "ADOPT",
     "programs": "NO_GAIN"
   },
-  "recordHash": "e8ba03b3face22be2f781308d864d598cc0f4755976db89f5fabdc4e913bdba6"
+  "recordHash": "0eb649228988ed2fd0eef368a8b64a0003e40484a31cce5132898508e8190ef0"
 }
