@@ -1,0 +1,773 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2026-12-14T14:51:08.303634+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "49313983281",
+  "parents": {
+    "knowledge": "f76eca86862e05398fa71786011815149d75947c8bb75cc429e068db77d88008",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-14T14:51:07.913948+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "ce0e90d095697311ecd47d35d9d5de24f52b7dc9327b2cfba45239417a79df1d"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-14T14:51:08.116278+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "7bd3785a7752bcb75f6921e8b33c52bd3494db055d9eacea9e7786f6897bf256"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17398",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "excerpt": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitio",
+      "excerptHash": "97343344e36a26713f64758dbe6d9c8c4576e7ca0bc2762007842643dfb87a98",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-14T14:51:08.300873+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17405",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "excerpt": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-re",
+      "excerptHash": "9732ca7235ae1384ed71976156dcf3c6c32ffd9c26ea4bbcca40991015e35927",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-14T14:51:08.301315+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17422",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "excerpt": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%.",
+      "excerptHash": "88242747564fa37cabd51b4934cce57da2bec7a79aafcc8984cc6a4a09f9c087",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-14T14:51:08.301750+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17425",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "excerpt": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode b",
+      "excerptHash": "09397552db27118ed7bbeffe56c329e90bf4686d96498e3d9614aff3db4a8000",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-14T14:51:08.302167+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17446",
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "excerpt": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which ",
+      "excerptHash": "bc3e178264ed38336a4ed4e13b999183ac8d91930640a94bb0b9be77c2203484",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-14T14:51:08.302602+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17451",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "excerpt": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its sha",
+      "excerptHash": "2cc7854e728e43a75bf51fecdc44ed15367bb46f8f1bd583d22280f5ac1d917f",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-14T14:51:08.303018+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "rectangle",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 129035821280790,
+    "trainingExamples": [
+      {
+        "args": {
+          "width": "-7831.69",
+          "height": "782.75"
+        },
+        "expected": "-2452102139/400"
+      },
+      {
+        "args": {
+          "width": "-5362.24",
+          "height": "5877.07"
+        },
+        "expected": "-19696412398/625"
+      },
+      {
+        "args": {
+          "width": "-9989.91",
+          "height": "-1345.76"
+        },
+        "expected": "8402513301/625"
+      },
+      {
+        "args": {
+          "width": "376.67",
+          "height": "-8264.19"
+        },
+        "expected": "-31128724473/10000"
+      }
+    ],
+    "examined": 13,
+    "states": 11,
+    "cost": 3
+  },
+  "programCandidate": {
+    "task": "rectangle",
+    "expression": [
+      "mul",
+      [
+        "var",
+        "width"
+      ],
+      [
+        "var",
+        "height"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "08d827337d65a66f58c25b12f23c9ab593f1b2df7ce3e4a0240dcb737a8351e5",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-14T14:51:07.913948+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "ce0e90d095697311ecd47d35d9d5de24f52b7dc9327b2cfba45239417a79df1d"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-14T14:51:08.116278+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "7bd3785a7752bcb75f6921e8b33c52bd3494db055d9eacea9e7786f6897bf256"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.17398",
+        "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+        "excerpt": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitio",
+        "excerptHash": "97343344e36a26713f64758dbe6d9c8c4576e7ca0bc2762007842643dfb87a98",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-14T14:51:08.300873+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.17405",
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "excerpt": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-re",
+        "excerptHash": "9732ca7235ae1384ed71976156dcf3c6c32ffd9c26ea4bbcca40991015e35927",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-14T14:51:08.301315+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.17422",
+        "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+        "excerpt": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%.",
+        "excerptHash": "88242747564fa37cabd51b4934cce57da2bec7a79aafcc8984cc6a4a09f9c087",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-14T14:51:08.301750+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.17425",
+        "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+        "excerpt": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode b",
+        "excerptHash": "09397552db27118ed7bbeffe56c329e90bf4686d96498e3d9614aff3db4a8000",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-14T14:51:08.302167+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.17446",
+        "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+        "excerpt": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which ",
+        "excerptHash": "bc3e178264ed38336a4ed4e13b999183ac8d91930640a94bb0b9be77c2203484",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-14T14:51:08.302602+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.17451",
+        "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+        "excerpt": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its sha",
+        "excerptHash": "2cc7854e728e43a75bf51fecdc44ed15367bb46f8f1bd583d22280f5ac1d917f",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-14T14:51:08.303018+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "24a9281d5f9cee59860a6c89a1390a54d8386880ffc31f9eb74d9e1d64704749"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "324b15105b3461574070689c61898ed3a741dcd0c3126a48e004878893c9184f",
+    "seed": 223702283640606,
+    "cases": [
+      {
+        "args": {
+          "width": "0",
+          "height": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "width": "1",
+          "height": "1"
+        },
+        "expected": "1",
+        "reply": "1"
+      },
+      {
+        "args": {
+          "width": "-1",
+          "height": "-1"
+        },
+        "expected": "1",
+        "reply": "1"
+      },
+      {
+        "args": {
+          "width": "-5972.34",
+          "height": "6064.85"
+        },
+        "expected": "-36221346249/1000",
+        "reply": "-36221346249/1000"
+      },
+      {
+        "args": {
+          "width": "175.86",
+          "height": "7809.24"
+        },
+        "expected": "1716666183/1250",
+        "reply": "1716666183/1250"
+      },
+      {
+        "args": {
+          "width": "7547.91",
+          "height": "-208.99"
+        },
+        "expected": "-15774377109/10000",
+        "reply": "-15774377109/10000"
+      },
+      {
+        "args": {
+          "width": "-4150.57",
+          "height": "2540.98"
+        },
+        "expected": "-52732576793/5000",
+        "reply": "-52732576793/5000"
+      },
+      {
+        "args": {
+          "width": "-1966.40",
+          "height": "-3595.93"
+        },
+        "expected": "883879594/125",
+        "reply": "883879594/125"
+      },
+      {
+        "args": {
+          "width": "-6004.53",
+          "height": "2196.31"
+        },
+        "expected": "-131878092843/10000",
+        "reply": "-131878092843/10000"
+      },
+      {
+        "args": {
+          "width": "1146.71",
+          "height": "3547.65"
+        },
+        "expected": "8136251463/2000",
+        "reply": "8136251463/2000"
+      },
+      {
+        "args": {
+          "width": "-3565.38",
+          "height": "6019.62"
+        },
+        "expected": "-53655581889/2500",
+        "reply": "-53655581889/2500"
+      },
+      {
+        "args": {
+          "width": "878.92",
+          "height": "-7275.66"
+        },
+        "expected": "-7993403859/1250",
+        "reply": "-7993403859/1250"
+      },
+      {
+        "args": {
+          "width": "-8184.71",
+          "height": "-8952.25"
+        },
+        "expected": "29308628039/400",
+        "reply": "29308628039/400"
+      },
+      {
+        "args": {
+          "width": "-5018.26",
+          "height": "-7106.73"
+        },
+        "expected": "178317094449/5000",
+        "reply": "178317094449/5000"
+      },
+      {
+        "args": {
+          "width": "3363.33",
+          "height": "-4192.53"
+        },
+        "expected": "-141008619249/10000",
+        "reply": "-141008619249/10000"
+      },
+      {
+        "args": {
+          "width": "-1357.70",
+          "height": "6779.81"
+        },
+        "expected": "-9204948037/1000",
+        "reply": "-9204948037/1000"
+      },
+      {
+        "args": {
+          "width": "919.61",
+          "height": "-5176.96"
+        },
+        "expected": "-2975490116/625",
+        "reply": "-2975490116/625"
+      },
+      {
+        "args": {
+          "width": "1677.79",
+          "height": "9802.37"
+        },
+        "expected": "164463183623/10000",
+        "reply": "164463183623/10000"
+      },
+      {
+        "args": {
+          "width": "-9175.90",
+          "height": "-8188.33"
+        },
+        "expected": "75135297247/1000",
+        "reply": "75135297247/1000"
+      },
+      {
+        "args": {
+          "width": "6967.68",
+          "height": "-6506.00"
+        },
+        "expected": "-1133293152/25",
+        "reply": "-1133293152/25"
+      },
+      {
+        "args": {
+          "width": "2077.94",
+          "height": "-9070.54"
+        },
+        "expected": "-47120094719/2500",
+        "reply": "-47120094719/2500"
+      },
+      {
+        "args": {
+          "width": "2303.35",
+          "height": "-4354.98"
+        },
+        "expected": "-10031043183/1000",
+        "reply": "-10031043183/1000"
+      },
+      {
+        "args": {
+          "width": "-3200.76",
+          "height": "-7914.10"
+        },
+        "expected": "6332783679/250",
+        "reply": "6332783679/250"
+      },
+      {
+        "args": {
+          "width": "-3923.41",
+          "height": "-4627.96"
+        },
+        "expected": "45393461359/2500",
+        "reply": "45393461359/2500"
+      },
+      {
+        "args": {
+          "width": "4147.30",
+          "height": "-4967.82"
+        },
+        "expected": "-10301519943/500",
+        "reply": "-10301519943/500"
+      },
+      {
+        "args": {
+          "width": "-6746.86",
+          "height": "9633.17"
+        },
+        "expected": "-324968246731/5000",
+        "reply": "-324968246731/5000"
+      },
+      {
+        "args": {
+          "width": "-5411.05",
+          "height": "5339.94"
+        },
+        "expected": "-28894682337/1000",
+        "reply": "-28894682337/1000"
+      },
+      {
+        "args": {
+          "width": "-6206.20",
+          "height": "-505.51"
+        },
+        "expected": "1568648081/500",
+        "reply": "1568648081/500"
+      },
+      {
+        "args": {
+          "width": "3348.08",
+          "height": "3785.75"
+        },
+        "expected": "633749693/50",
+        "reply": "633749693/50"
+      },
+      {
+        "args": {
+          "width": "-7338.10",
+          "height": "-3144.99"
+        },
+        "expected": "23078251119/1000",
+        "reply": "23078251119/1000"
+      },
+      {
+        "args": {
+          "width": "681.61",
+          "height": "5434.15"
+        },
+        "expected": "7407941963/2000",
+        "reply": "7407941963/2000"
+      },
+      {
+        "args": {
+          "width": "658.83",
+          "height": "-643.23"
+        },
+        "expected": "-4237792209/10000",
+        "reply": "-4237792209/10000"
+      },
+      {
+        "args": {
+          "width": "-9742.61",
+          "height": "-5519.56"
+        },
+        "expected": "134437301129/2500",
+        "reply": "134437301129/2500"
+      },
+      {
+        "args": {
+          "width": "8579.62",
+          "height": "-5948.07"
+        },
+        "expected": "-255160901667/5000",
+        "reply": "-255160901667/5000"
+      },
+      {
+        "args": {
+          "width": "6174.72",
+          "height": "-6648.89"
+        },
+        "expected": "-25659396288/625",
+        "reply": "-25659396288/625"
+      },
+      {
+        "args": {
+          "width": "-1165.80",
+          "height": "-3605.27"
+        },
+        "expected": "2101511883/500",
+        "reply": "2101511883/500"
+      },
+      {
+        "args": {
+          "width": "4139.31",
+          "height": "2699.91"
+        },
+        "expected": "111757644621/10000",
+        "reply": "111757644621/10000"
+      },
+      {
+        "args": {
+          "width": "7455.76",
+          "height": "-2754.03"
+        },
+        "expected": "-25666733391/1250",
+        "reply": "-25666733391/1250"
+      },
+      {
+        "args": {
+          "width": "902.40",
+          "height": "-7439.93"
+        },
+        "expected": "-839224104/125",
+        "reply": "-839224104/125"
+      },
+      {
+        "args": {
+          "width": "-6167.60",
+          "height": "6877.94"
+        },
+        "expected": "-5302547843/125",
+        "reply": "-5302547843/125"
+      },
+      {
+        "args": {
+          "width": "-2337.40",
+          "height": "-7690.18"
+        },
+        "expected": "4493756683/250",
+        "reply": "4493756683/250"
+      },
+      {
+        "args": {
+          "width": "8142.48",
+          "height": "-8652.42"
+        },
+        "expected": "-44032598001/625",
+        "reply": "-44032598001/625"
+      },
+      {
+        "args": {
+          "width": "-4902.59",
+          "height": "117.73"
+        },
+        "expected": "-5771819207/10000",
+        "reply": "-5771819207/10000"
+      },
+      {
+        "args": {
+          "width": "-2658.82",
+          "height": "8357.76"
+        },
+        "expected": "-13888612152/625",
+        "reply": "-13888612152/625"
+      },
+      {
+        "args": {
+          "width": "1228.44",
+          "height": "-4155.44"
+        },
+        "expected": "-3190442946/625",
+        "reply": "-3190442946/625"
+      },
+      {
+        "args": {
+          "width": "2303.13",
+          "height": "-511.16"
+        },
+        "expected": "-2943169827/2500",
+        "reply": "-2943169827/2500"
+      },
+      {
+        "args": {
+          "width": "8117.22",
+          "height": "-1443.00"
+        },
+        "expected": "-585657423/50",
+        "reply": "-585657423/50"
+      },
+      {
+        "args": {
+          "width": "2330.85",
+          "height": "4234.04"
+        },
+        "expected": "4934456067/500",
+        "reply": "4934456067/500"
+      },
+      {
+        "args": {
+          "width": "-9820.89",
+          "height": "9039.26"
+        },
+        "expected": "-443867890707/5000",
+        "reply": "-443867890707/5000"
+      },
+      {
+        "args": {
+          "width": "-2875.14",
+          "height": "8619.23"
+        },
+        "expected": "-123907464711/5000",
+        "reply": "-123907464711/5000"
+      },
+      {
+        "args": {
+          "width": "275.30",
+          "height": "-6418.95"
+        },
+        "expected": "-353427387/200",
+        "reply": "-353427387/200"
+      },
+      {
+        "args": {
+          "width": "-624.14",
+          "height": "-2665.11"
+        },
+        "expected": "8317008777/5000",
+        "reply": "8317008777/5000"
+      },
+      {
+        "args": {
+          "width": "1350.78",
+          "height": "-4841.62"
+        },
+        "expected": "-16349908659/2500",
+        "reply": "-16349908659/2500"
+      },
+      {
+        "args": {
+          "width": "6808.73",
+          "height": "-5280.69"
+        },
+        "expected": "-359547924237/10000",
+        "reply": "-359547924237/10000"
+      },
+      {
+        "args": {
+          "width": "-3068.97",
+          "height": "-7051.80"
+        },
+        "expected": "10820881323/500",
+        "reply": "10820881323/500"
+      },
+      {
+        "args": {
+          "width": "959.24",
+          "height": "-3140.20"
+        },
+        "expected": "-376525681/125",
+        "reply": "-376525681/125"
+      },
+      {
+        "args": {
+          "width": "-7639.44",
+          "height": "-5917.59"
+        },
+        "expected": "56508842187/1250",
+        "reply": "56508842187/1250"
+      },
+      {
+        "args": {
+          "width": "-4023.62",
+          "height": "2994.05"
+        },
+        "expected": "-12046919461/1000",
+        "reply": "-12046919461/1000"
+      },
+      {
+        "args": {
+          "width": "6813.75",
+          "height": "6038.11"
+        },
+        "expected": "3291373761/80",
+        "reply": "3291373761/80"
+      },
+      {
+        "args": {
+          "width": "-6002.45",
+          "height": "4872.46"
+        },
+        "expected": "-29246697527/1000",
+        "reply": "-29246697527/1000"
+      },
+      {
+        "args": {
+          "width": "7096.96",
+          "height": "2014.29"
+        },
+        "expected": "8934584724/625",
+        "reply": "8934584724/625"
+      },
+      {
+        "args": {
+          "width": "1094.19",
+          "height": "9038.04"
+        },
+        "expected": "24723332469/2500",
+        "reply": "24723332469/2500"
+      },
+      {
+        "args": {
+          "width": "5300.56",
+          "height": "-8861.52"
+        },
+        "expected": "-29356886532/625",
+        "reply": "-29356886532/625"
+      },
+      {
+        "args": {
+          "width": "-2686.62",
+          "height": "-6240.56"
+        },
+        "expected": "10478758317/625",
+        "reply": "10478758317/625"
+      }
+    ],
+    "nodes": 3,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "ADOPT",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "8d9c02a8746bc1c738cb4f1cd2276aacc020dd22d94f57377f8763d13eeb4d88"
+}
