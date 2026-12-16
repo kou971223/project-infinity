@@ -1,14 +1,14 @@
 {
   "schema": "PINF-RUNTIME-PUBLIC-1",
-  "at": "2026-12-16T01:05:39.156Z",
-  "runId": "49689501003",
+  "at": "2026-12-16T12:20:12.561Z",
+  "runId": "49795039174",
   "event": "schedule",
   "decision": "NO_CHANGE",
   "applied": false,
   "candidate": {
     "schema": "PINF-BACKEND-REPORT-1",
-    "exp": "EXP-a01a4a0b-8b79-4b57-b3d1-3f987b4d7aeb",
-    "at": "2026-12-16T01:05:29.870Z",
+    "exp": "EXP-72ccc9f6-0f80-4a62-bb6a-9b711f687384",
+    "at": "2026-12-16T12:19:59.680Z",
     "protocol": {
       "id": "PINF-BACKEND-ACC-1",
       "candidateCount": 8,
@@ -95,6 +95,21 @@
         "title": "Transformers.js 3.8.1 dtypes",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "status": "official_document_body_retrieved_not_independent_validation"
+      },
+      {
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "url": "https://arxiv.org/abs/2612.22966",
+        "status": "metadata_only_not_fulltext_verified"
+      },
+      {
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "url": "https://arxiv.org/abs/2612.22969",
+        "status": "metadata_only_not_fulltext_verified"
+      },
+      {
+        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+        "url": "https://arxiv.org/abs/2612.22981",
+        "status": "metadata_only_not_fulltext_verified"
       }
     ],
     "sources": [
@@ -102,11 +117,11 @@
         "id": "HF-WEBGPU-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-16T01:05:28Z",
+        "at": "2026-12-16T12:19:59Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "3f16d967025d144cd479be35fc7a3c7549cc0e0c687b557eb8e7fc11f48bec04",
+        "sha256": "8d3686ab88e879110581f8b1113f7a97bf7d34b3601e0ee92c80d4d44f38d22a",
         "bytes": 117913,
         "scope": "documentation_body_retrieved",
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
@@ -116,11 +131,11 @@
         "id": "HF-DTYPES-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-16T01:05:29Z",
+        "at": "2026-12-16T12:19:59Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "f8812a2c936ae4e7121128f279f96c18905cadf15dad9e3fbc64e5de59048b00",
+        "sha256": "def2ca4de451f937809c2d6bf2d1509932c48d2c8d4443e755a393655b5e492c",
         "bytes": 119542,
         "scope": "documentation_body_retrieved",
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages const messages = [ { role : \"system\" , content : \"You are a helpful assistant.\" }, { role : \"user\" , content : \"Tell me a funny joke.\" }, ]; // Generate a response const output = await generator (messages, { max_new_tokens : 128 }); console . log (output[ 0 ]. generated_text . at (- 1 ). content ); Per-module dtypes Some encoder-decoder models, like Whisper or Florence-2, are extremely sensitive ",
@@ -130,15 +145,16 @@
         "id": "ARXIV-AI-RSS",
         "url": "https://rss.arxiv.org/rss/cs.AI",
         "kind": "primary_abstract_feed",
-        "at": "2026-12-16T01:05:29Z",
+        "at": "2026-12-16T12:19:59Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "arxiv-feed",
-        "access": "unavailable",
-        "errorType": "ValueError",
-        "scope": "unverified"
+        "access": "fetched",
+        "sha256": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14",
+        "bytes": 995360,
+        "scope": "feed_only"
       }
     ],
-    "sourceCount": 2,
+    "sourceCount": 3,
     "independentEvidenceCount": "not_established",
     "privateDataUsed": false,
     "limits": [
@@ -149,5 +165,5 @@
   },
   "chatModelUpdated": false,
   "overallProjectAccepted": false,
-  "recordHash": "767b515056e4c9ab9c847b1f65ea6076b8c523e40eed172d25da57ffb31b088d"
+  "recordHash": "d63bb1fc899d5a3fe1ce53ec3b69f7c83689bcd3b57464f1c580e0f01f7f5988"
 }
