@@ -1,0 +1,787 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2026-12-16T08:48:05.333409+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "49756908852",
+  "parents": {
+    "knowledge": "2dba969f99b61f3f66f633ff98db4f945e8f8ea2d69da8b41861c2b062610219",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-16T08:48:04.535674+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "1c754a9127052e9b7c877f77be2b872f9974325cacaebc7462a38ef930650f28"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-16T08:48:05.289664+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "35bb6d43afd9737081932fe4ee2a68c45a4c49c988ee5824560fc2a6aee296dd"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22966",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "excerpt": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based",
+      "excerptHash": "c3bd5b3ce8f7956b2a8974e27f803cb067cbf54902e5565d45740fb386bc0bcf",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-16T08:48:05.328891+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22969",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "excerpt": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted ",
+      "excerptHash": "28a39aa2090f47097766d7e911da7d4296bb3f9babcca29d93c75a3856f4f727",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-16T08:48:05.329587+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22981",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "excerpt": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while p",
+      "excerptHash": "f9baebfb839d2ecc716011a045b4215248e4a4163191b289cd51a498c631ee74",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-16T08:48:05.330263+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22994",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "excerpt": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream",
+      "excerptHash": "bc219a6fa91eec60af1c14f168052b3c17a5a0cbb9b8fb36010fe78a9e00e2a3",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-16T08:48:05.330925+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22997",
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "excerpt": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play out in practice. This paper presents the first systematic, empirical study of how monitorability var",
+      "excerptHash": "843d07e4d6ddc763442ce3447cef85b2847fb97f3a16022def27368aaacf6028",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-16T08:48:05.331601+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.23011",
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "excerpt": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not known failure. It locks the engineering result and keeps that result apart from money. A posted-offer model gives a test for high-type entry and strict low-type exclusion with a cash budget and",
+      "excerptHash": "4aa633c627faa52fb91c0a7afb69cce83a700f7ffdfb7e406cfd6b04cfce5166",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-16T08:48:05.332287+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "discount",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 103795716080794,
+    "trainingExamples": [
+      {
+        "args": {
+          "amount": "2268.90",
+          "rate": "2607.30"
+        },
+        "expected": "-568881297/10000"
+      },
+      {
+        "args": {
+          "amount": "-7539.20",
+          "rate": "-8123.96"
+        },
+        "expected": "-1937564976/3125"
+      },
+      {
+        "args": {
+          "amount": "9296.18",
+          "rate": "3353.08"
+        },
+        "expected": "-37801521543/125000"
+      },
+      {
+        "args": {
+          "amount": "-5496.03",
+          "rate": "-7346.71"
+        },
+        "expected": "-409273415613/1000000"
+      }
+    ],
+    "examined": 55145,
+    "states": 23803,
+    "cost": 7
+  },
+  "programCandidate": {
+    "task": "discount",
+    "expression": [
+      "div",
+      [
+        "mul",
+        [
+          "sub",
+          [
+            "const",
+            "100"
+          ],
+          [
+            "var",
+            "rate"
+          ]
+        ],
+        [
+          "var",
+          "amount"
+        ]
+      ],
+      [
+        "const",
+        "100"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "38553614ec579383460715dad552000840b831bf542a5d9a1b6d2aac82d0332c",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-16T08:48:04.535674+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "1c754a9127052e9b7c877f77be2b872f9974325cacaebc7462a38ef930650f28"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-16T08:48:05.289664+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "35bb6d43afd9737081932fe4ee2a68c45a4c49c988ee5824560fc2a6aee296dd"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22966",
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "excerpt": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based",
+        "excerptHash": "c3bd5b3ce8f7956b2a8974e27f803cb067cbf54902e5565d45740fb386bc0bcf",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-16T08:48:05.328891+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22969",
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "excerpt": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted ",
+        "excerptHash": "28a39aa2090f47097766d7e911da7d4296bb3f9babcca29d93c75a3856f4f727",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-16T08:48:05.329587+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22981",
+        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+        "excerpt": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while p",
+        "excerptHash": "f9baebfb839d2ecc716011a045b4215248e4a4163191b289cd51a498c631ee74",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-16T08:48:05.330263+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22994",
+        "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+        "excerpt": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream",
+        "excerptHash": "bc219a6fa91eec60af1c14f168052b3c17a5a0cbb9b8fb36010fe78a9e00e2a3",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-16T08:48:05.330925+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.22997",
+        "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+        "excerpt": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play out in practice. This paper presents the first systematic, empirical study of how monitorability var",
+        "excerptHash": "843d07e4d6ddc763442ce3447cef85b2847fb97f3a16022def27368aaacf6028",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-16T08:48:05.331601+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.23011",
+        "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+        "excerpt": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not known failure. It locks the engineering result and keeps that result apart from money. A posted-offer model gives a test for high-type entry and strict low-type exclusion with a cash budget and",
+        "excerptHash": "4aa633c627faa52fb91c0a7afb69cce83a700f7ffdfb7e406cfd6b04cfce5166",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-16T08:48:05.332287+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "c1dc18c52d1974dfed21804cde39729d94e18f15d8cdd7ca899a186768151df7",
+    "seed": 204500783782445,
+    "cases": [
+      {
+        "args": {
+          "amount": "0",
+          "rate": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "amount": "1",
+          "rate": "1"
+        },
+        "expected": "99/100",
+        "reply": "99/100"
+      },
+      {
+        "args": {
+          "amount": "-1",
+          "rate": "-1"
+        },
+        "expected": "-101/100",
+        "reply": "-101/100"
+      },
+      {
+        "args": {
+          "amount": "4173.50",
+          "rate": "-5644.16"
+        },
+        "expected": "299665647/1250",
+        "reply": "299665647/1250"
+      },
+      {
+        "args": {
+          "amount": "-8391.57",
+          "rate": "-7083.48"
+        },
+        "expected": "-150701688159/250000",
+        "reply": "-150701688159/250000"
+      },
+      {
+        "args": {
+          "amount": "5083.26",
+          "rate": "-3499.77"
+        },
+        "expected": "91492834251/500000",
+        "reply": "91492834251/500000"
+      },
+      {
+        "args": {
+          "amount": "6489.65",
+          "rate": "-4583.35"
+        },
+        "expected": "12157320931/40000",
+        "reply": "12157320931/40000"
+      },
+      {
+        "args": {
+          "amount": "9407.18",
+          "rate": "9233.07"
+        },
+        "expected": "-429582167213/500000",
+        "reply": "-429582167213/500000"
+      },
+      {
+        "args": {
+          "amount": "-953.12",
+          "rate": "5712.96"
+        },
+        "expected": "835910068/15625",
+        "reply": "835910068/15625"
+      },
+      {
+        "args": {
+          "amount": "-4236.40",
+          "rate": "9979.57"
+        },
+        "expected": "10463452587/25000",
+        "reply": "10463452587/25000"
+      },
+      {
+        "args": {
+          "amount": "-6834.42",
+          "rate": "-7901.56"
+        },
+        "expected": "-68357527119/125000",
+        "reply": "-68357527119/125000"
+      },
+      {
+        "args": {
+          "amount": "-3629.01",
+          "rate": "-9765.96"
+        },
+        "expected": "-89509168749/250000",
+        "reply": "-89509168749/250000"
+      },
+      {
+        "args": {
+          "amount": "-116.98",
+          "rate": "7291.41"
+        },
+        "expected": "4206255709/500000",
+        "reply": "4206255709/500000"
+      },
+      {
+        "args": {
+          "amount": "-7038.14",
+          "rate": "-3327.82"
+        },
+        "expected": "-60313692637/250000",
+        "reply": "-60313692637/250000"
+      },
+      {
+        "args": {
+          "amount": "-2828.34",
+          "rate": "7246.71"
+        },
+        "expected": "101066628807/500000",
+        "reply": "101066628807/500000"
+      },
+      {
+        "args": {
+          "amount": "-2626.10",
+          "rate": "2011.81"
+        },
+        "expected": "5020604241/100000",
+        "reply": "5020604241/100000"
+      },
+      {
+        "args": {
+          "amount": "-8206.16",
+          "rate": "-7660.99"
+        },
+        "expected": "-79609907123/125000",
+        "reply": "-79609907123/125000"
+      },
+      {
+        "args": {
+          "amount": "-7078.84",
+          "rate": "3102.32"
+        },
+        "expected": "6641544659/31250",
+        "reply": "6641544659/31250"
+      },
+      {
+        "args": {
+          "amount": "-1952.66",
+          "rate": "-2597.24"
+        },
+        "expected": "-6583490823/125000",
+        "reply": "-6583490823/125000"
+      },
+      {
+        "args": {
+          "amount": "8395.44",
+          "rate": "-4572.67"
+        },
+        "expected": "49036400781/125000",
+        "reply": "49036400781/125000"
+      },
+      {
+        "args": {
+          "amount": "-1605.39",
+          "rate": "-1433.65"
+        },
+        "expected": "-4924212747/200000",
+        "reply": "-4924212747/200000"
+      },
+      {
+        "args": {
+          "amount": "4619.74",
+          "rate": "4165.96"
+        },
+        "expected": "-23479597563/125000",
+        "reply": "-23479597563/125000"
+      },
+      {
+        "args": {
+          "amount": "-3095.33",
+          "rate": "4232.57"
+        },
+        "expected": "127916678981/1000000",
+        "reply": "127916678981/1000000"
+      },
+      {
+        "args": {
+          "amount": "-9336.86",
+          "rate": "5166.11"
+        },
+        "expected": "236507799073/500000",
+        "reply": "236507799073/500000"
+      },
+      {
+        "args": {
+          "amount": "5150.69",
+          "rate": "-957.86"
+        },
+        "expected": "27243544617/500000",
+        "reply": "27243544617/500000"
+      },
+      {
+        "args": {
+          "amount": "6831.30",
+          "rate": "2389.08"
+        },
+        "expected": "-3909348051/25000",
+        "reply": "-3909348051/25000"
+      },
+      {
+        "args": {
+          "amount": "6352.54",
+          "rate": "-6598.51"
+        },
+        "expected": "212762763577/500000",
+        "reply": "212762763577/500000"
+      },
+      {
+        "args": {
+          "amount": "9908.87",
+          "rate": "-2403.93"
+        },
+        "expected": "248111168591/1000000",
+        "reply": "248111168591/1000000"
+      },
+      {
+        "args": {
+          "amount": "-4997.29",
+          "rate": "7549.44"
+        },
+        "expected": "23266882511/62500",
+        "reply": "23266882511/62500"
+      },
+      {
+        "args": {
+          "amount": "2772.54",
+          "rate": "8843.00"
+        },
+        "expected": "-1212015861/5000",
+        "reply": "-1212015861/5000"
+      },
+      {
+        "args": {
+          "amount": "-7040.22",
+          "rate": "6324.49"
+        },
+        "expected": "219108894939/500000",
+        "reply": "219108894939/500000"
+      },
+      {
+        "args": {
+          "amount": "108.68",
+          "rate": "-8394.17"
+        },
+        "expected": "2307865989/250000",
+        "reply": "2307865989/250000"
+      },
+      {
+        "args": {
+          "amount": "-2810.70",
+          "rate": "8174.35"
+        },
+        "expected": "4538915109/20000",
+        "reply": "4538915109/20000"
+      },
+      {
+        "args": {
+          "amount": "6353.76",
+          "rate": "8633.44"
+        },
+        "expected": "-8471785896/15625",
+        "reply": "-8471785896/15625"
+      },
+      {
+        "args": {
+          "amount": "-41.35",
+          "rate": "4020.88"
+        },
+        "expected": "40532097/25000",
+        "reply": "40532097/25000"
+      },
+      {
+        "args": {
+          "amount": "-2136.38",
+          "rate": "-9350.20"
+        },
+        "expected": "-5047304569/25000",
+        "reply": "-5047304569/25000"
+      },
+      {
+        "args": {
+          "amount": "-8067.01",
+          "rate": "-1186.54"
+        },
+        "expected": "-51892655227/500000",
+        "reply": "-51892655227/500000"
+      },
+      {
+        "args": {
+          "amount": "9303.93",
+          "rate": "3764.10"
+        },
+        "expected": "-34090529913/100000",
+        "reply": "-34090529913/100000"
+      },
+      {
+        "args": {
+          "amount": "-7030.89",
+          "rate": "9046.87"
+        },
+        "expected": "629044588143/1000000",
+        "reply": "629044588143/1000000"
+      },
+      {
+        "args": {
+          "amount": "4629.30",
+          "rate": "8625.68"
+        },
+        "expected": "-4933491303/12500",
+        "reply": "-4933491303/12500"
+      },
+      {
+        "args": {
+          "amount": "1146.97",
+          "rate": "-8545.86"
+        },
+        "expected": "49582710221/500000",
+        "reply": "49582710221/500000"
+      },
+      {
+        "args": {
+          "amount": "-9879.43",
+          "rate": "-685.79"
+        },
+        "expected": "-77631572997/1000000",
+        "reply": "-77631572997/1000000"
+      },
+      {
+        "args": {
+          "amount": "-1649.58",
+          "rate": "-9103.42"
+        },
+        "expected": "-37954443909/250000",
+        "reply": "-37954443909/250000"
+      },
+      {
+        "args": {
+          "amount": "6182.82",
+          "rate": "-9665.22"
+        },
+        "expected": "150941493801/250000",
+        "reply": "150941493801/250000"
+      },
+      {
+        "args": {
+          "amount": "-7777.81",
+          "rate": "-7507.19"
+        },
+        "expected": "-591672784539/1000000",
+        "reply": "-591672784539/1000000"
+      },
+      {
+        "args": {
+          "amount": "3333.39",
+          "rate": "-5951.86"
+        },
+        "expected": "100866048027/500000",
+        "reply": "100866048027/500000"
+      },
+      {
+        "args": {
+          "amount": "-5380.09",
+          "rate": "-4110.31"
+        },
+        "expected": "-226518467279/1000000",
+        "reply": "-226518467279/1000000"
+      },
+      {
+        "args": {
+          "amount": "3083.99",
+          "rate": "9748.53"
+        },
+        "expected": "-297559700347/1000000",
+        "reply": "-297559700347/1000000"
+      },
+      {
+        "args": {
+          "amount": "-8244.04",
+          "rate": "3925.60"
+        },
+        "expected": "985574982/3125",
+        "reply": "985574982/3125"
+      },
+      {
+        "args": {
+          "amount": "7015.36",
+          "rate": "-1769.05"
+        },
+        "expected": "819503663/6250",
+        "reply": "819503663/6250"
+      },
+      {
+        "args": {
+          "amount": "-7482.28",
+          "rate": "-8573.77"
+        },
+        "expected": "-162248939489/250000",
+        "reply": "-162248939489/250000"
+      },
+      {
+        "args": {
+          "amount": "-4905.46",
+          "rate": "9063.63"
+        },
+        "expected": "219853642099/500000",
+        "reply": "219853642099/500000"
+      },
+      {
+        "args": {
+          "amount": "-9982.13",
+          "rate": "-6978.14"
+        },
+        "expected": "-353274568191/500000",
+        "reply": "-353274568191/500000"
+      },
+      {
+        "args": {
+          "amount": "217.12",
+          "rate": "-8927.26"
+        },
+        "expected": "612499591/31250",
+        "reply": "612499591/31250"
+      },
+      {
+        "args": {
+          "amount": "-3552.48",
+          "rate": "-9268.08"
+        },
+        "expected": "-5199987006/15625",
+        "reply": "-5199987006/15625"
+      },
+      {
+        "args": {
+          "amount": "8577.44",
+          "rate": "-8964.66"
+        },
+        "expected": "24297367897/31250",
+        "reply": "24297367897/31250"
+      },
+      {
+        "args": {
+          "amount": "-945.94",
+          "rate": "1022.94"
+        },
+        "expected": "2182614659/250000",
+        "reply": "2182614659/250000"
+      },
+      {
+        "args": {
+          "amount": "4917.12",
+          "rate": "-1834.81"
+        },
+        "expected": "1486514523/15625",
+        "reply": "1486514523/15625"
+      },
+      {
+        "args": {
+          "amount": "8989.08",
+          "rate": "-9893.32"
+        },
+        "expected": "56144220591/62500",
+        "reply": "56144220591/62500"
+      },
+      {
+        "args": {
+          "amount": "-1681.11",
+          "rate": "-6537.48"
+        },
+        "expected": "-27895835007/250000",
+        "reply": "-27895835007/250000"
+      },
+      {
+        "args": {
+          "amount": "-7119.52",
+          "rate": "-7613.34"
+        },
+        "expected": "-17161024499/31250",
+        "reply": "-17161024499/31250"
+      },
+      {
+        "args": {
+          "amount": "-4580.15",
+          "rate": "7248.52"
+        },
+        "expected": "16370646939/50000",
+        "reply": "16370646939/50000"
+      },
+      {
+        "args": {
+          "amount": "-5135.89",
+          "rate": "6930.89"
+        },
+        "expected": "350826996421/1000000",
+        "reply": "350826996421/1000000"
+      },
+      {
+        "args": {
+          "amount": "-6719.51",
+          "rate": "4580.00"
+        },
+        "expected": "37629256/125",
+        "reply": "37629256/125"
+      }
+    ],
+    "nodes": 7,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "ADOPT",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "4d8812ca8ecd41f892b42e10f847c24304e7ebd3533ba5c915341917e2a1d1f4"
+}
