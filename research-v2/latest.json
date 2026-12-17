@@ -1,8 +1,8 @@
 {
   "schema": "PINF-RESEARCH-2",
-  "at": "2026-12-16T21:22:05.103568+00:00",
+  "at": "2026-12-17T06:32:03.984504+00:00",
   "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
-  "runId": "49907983675",
+  "runId": "49992761580",
   "parents": {
     "knowledge": "28c6c4e9de85d4b02a4480d08c99acf3eb22b561d3cd3a744808bc5dfd54292b",
     "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
@@ -14,9 +14,9 @@
       "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
       "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-16T21:22:04.742381+00:00",
+      "checkedAt": "2026-12-17T06:32:03.591710+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-      "sourceHash": "e32662268da0635c3accfa71ec71a52c56cd33795d91cc4d950e65f992d52416"
+      "sourceHash": "45ffbe70bdfb6f9e80114ebb4fd83986e2bf1fe4fee919fb1dce2514e49f3cd0"
     },
     {
       "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -24,73 +24,73 @@
       "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
       "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-16T21:22:05.000175+00:00",
+      "checkedAt": "2026-12-17T06:32:03.845052+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-      "sourceHash": "5559cfcf2c21c155c60b195de0cb363fc373cf59a23bf274802ce06fb0bb4a70"
+      "sourceHash": "dae0e6138aeac7a65748dcca17c80f6e6171e92242cd838087f83e4dff17b4ca"
     },
     {
-      "url": "https://arxiv.org/abs/2612.22966",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "excerpt": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based",
-      "excerptHash": "c3bd5b3ce8f7956b2a8974e27f803cb067cbf54902e5565d45740fb386bc0bcf",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "excerpt": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology",
+      "excerptHash": "086fbb267832dd0f328d595384a238e2d0aded9a76e7d9b7bea3c45943ee1f0a",
       "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-16T21:22:05.099013+00:00",
+      "checkedAt": "2026-12-17T06:32:03.981843+00:00",
       "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     },
     {
-      "url": "https://arxiv.org/abs/2612.22969",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "excerpt": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted ",
-      "excerptHash": "28a39aa2090f47097766d7e911da7d4296bb3f9babcca29d93c75a3856f4f727",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "excerpt": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses ",
+      "excerptHash": "24e7c1911c01bb5f3f6333b83ec06276202b0ad2c94461a796ed9fcb5335aa6b",
       "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-16T21:22:05.099708+00:00",
+      "checkedAt": "2026-12-17T06:32:03.982274+00:00",
       "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     },
     {
-      "url": "https://arxiv.org/abs/2612.22981",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "excerpt": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while p",
-      "excerptHash": "f9baebfb839d2ecc716011a045b4215248e4a4163191b289cd51a498c631ee74",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "excerpt": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correl",
+      "excerptHash": "f4c7a76be77e25355044ca4407f27db94028836b32bb23a0de74ecfbc0ac8dea",
       "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-16T21:22:05.100388+00:00",
+      "checkedAt": "2026-12-17T06:32:03.982693+00:00",
       "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     },
     {
-      "url": "https://arxiv.org/abs/2612.22994",
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "excerpt": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream",
-      "excerptHash": "bc219a6fa91eec60af1c14f168052b3c17a5a0cbb9b8fb36010fe78a9e00e2a3",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "excerpt": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal",
+      "excerptHash": "9696c80695b671c1e9d1fbffae9e5f45e834fef59c50d8d7952f77c1c77afb1c",
       "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-16T21:22:05.101086+00:00",
+      "checkedAt": "2026-12-17T06:32:03.983100+00:00",
       "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     },
     {
-      "url": "https://arxiv.org/abs/2612.22997",
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "excerpt": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play out in practice. This paper presents the first systematic, empirical study of how monitorability var",
-      "excerptHash": "843d07e4d6ddc763442ce3447cef85b2847fb97f3a16022def27368aaacf6028",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "excerpt": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed ser",
+      "excerptHash": "6b95ea80918579e1e53ad07982e9881821922f6331cf9741286208f50f2020f7",
       "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-16T21:22:05.101776+00:00",
+      "checkedAt": "2026-12-17T06:32:03.983502+00:00",
       "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     },
     {
-      "url": "https://arxiv.org/abs/2612.23011",
-      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-      "excerpt": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not known failure. It locks the engineering result and keeps that result apart from money. A posted-offer model gives a test for high-type entry and strict low-type exclusion with a cash budget and",
-      "excerptHash": "4aa633c627faa52fb91c0a7afb69cce83a700f7ffdfb7e406cfd6b04cfce5166",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "excerpt": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid development of harness-style coding agents, it has become increasingly feasible to use brief initial instruc",
+      "excerptHash": "9667516fcfb5af16fbacb08e81bf7d2a958ccdb8baf1f6d8551a8589448e7cb1",
       "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-16T21:22:05.102463+00:00",
+      "checkedAt": "2026-12-17T06:32:03.983920+00:00",
       "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+      "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
     }
   ],
   "sourceFailures": [],
-  "task": "mean",
+  "task": "rectangle",
   "privateDataUsed": false,
   "generationAttempts": [
     {
@@ -104,76 +104,58 @@
   ],
   "programFailure": "UPSTREAM_BUSY",
   "synthesis": {
-    "trainingSeed": 155991070543924,
+    "trainingSeed": 276070524327038,
     "trainingExamples": [
       {
         "args": {
-          "a": "9528.55",
-          "b": "-1240.84",
-          "c": "-45.13"
+          "width": "-2625.76",
+          "height": "9195.12"
         },
-        "expected": "412129/150"
+        "expected": "-15090111432/625"
       },
       {
         "args": {
-          "a": "-3596.87",
-          "b": "-8118.21",
-          "c": "1905.79"
+          "width": "-6543.23",
+          "height": "1345.10"
         },
-        "expected": "-980929/300"
+        "expected": "-8801298673/1000"
       },
       {
         "args": {
-          "a": "3441.38",
-          "b": "-1053.29",
-          "c": "1453.78"
+          "width": "-7945.83",
+          "height": "8155.60"
         },
-        "expected": "384187/300"
+        "expected": "-16200752787/250"
       },
       {
         "args": {
-          "a": "-139.66",
-          "b": "-7327.30",
-          "c": "-5480.40"
+          "width": "2007.07",
+          "height": "1526.31"
         },
-        "expected": "-323684/75"
+        "expected": "30634110117/10000"
       }
     ],
-    "examined": 15345,
-    "states": 6008,
-    "cost": 7
+    "examined": 13,
+    "states": 11,
+    "cost": 3
   },
   "programCandidate": {
-    "task": "mean",
+    "task": "rectangle",
     "expression": [
-      "div",
+      "mul",
       [
-        "add",
-        [
-          "add",
-          [
-            "var",
-            "a"
-          ],
-          [
-            "var",
-            "b"
-          ]
-        ],
-        [
-          "var",
-          "c"
-        ]
+        "var",
+        "width"
       ],
       [
-        "const",
-        "3"
+        "var",
+        "height"
       ]
     ],
     "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
   },
   "candidateOrigin": "local_enumerative_synthesis",
-  "frozenHash": "020c9382077469b20a338eed0238f2126705f03a92c4106f7790f7766bf21c14",
+  "frozenHash": "e317bb336cadac5d0578d0d601407994a8d83edaecc384eb331bb01189aa0c39",
   "knowledgeEvidence": {
     "protocol": "PINF-SOURCE-MATCH-1",
     "verifiedCards": [
@@ -183,9 +165,9 @@
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
         "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-16T21:22:04.742381+00:00",
+        "checkedAt": "2026-12-17T06:32:03.591710+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-        "sourceHash": "e32662268da0635c3accfa71ec71a52c56cd33795d91cc4d950e65f992d52416"
+        "sourceHash": "45ffbe70bdfb6f9e80114ebb4fd83986e2bf1fe4fee919fb1dce2514e49f3cd0"
       },
       {
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -193,69 +175,69 @@
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
         "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-16T21:22:05.000175+00:00",
+        "checkedAt": "2026-12-17T06:32:03.845052+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-        "sourceHash": "5559cfcf2c21c155c60b195de0cb363fc373cf59a23bf274802ce06fb0bb4a70"
+        "sourceHash": "dae0e6138aeac7a65748dcca17c80f6e6171e92242cd838087f83e4dff17b4ca"
       },
       {
-        "url": "https://arxiv.org/abs/2612.22966",
-        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-        "excerpt": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based",
-        "excerptHash": "c3bd5b3ce8f7956b2a8974e27f803cb067cbf54902e5565d45740fb386bc0bcf",
+        "url": "https://arxiv.org/abs/2612.25152",
+        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "excerpt": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology",
+        "excerptHash": "086fbb267832dd0f328d595384a238e2d0aded9a76e7d9b7bea3c45943ee1f0a",
         "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-16T21:22:05.099013+00:00",
+        "checkedAt": "2026-12-17T06:32:03.981843+00:00",
         "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+        "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
       },
       {
-        "url": "https://arxiv.org/abs/2612.22969",
-        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-        "excerpt": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted ",
-        "excerptHash": "28a39aa2090f47097766d7e911da7d4296bb3f9babcca29d93c75a3856f4f727",
+        "url": "https://arxiv.org/abs/2612.25160",
+        "title": "Calibrating Agentic LLMs for Clinical Prediction",
+        "excerpt": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses ",
+        "excerptHash": "24e7c1911c01bb5f3f6333b83ec06276202b0ad2c94461a796ed9fcb5335aa6b",
         "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-16T21:22:05.099708+00:00",
+        "checkedAt": "2026-12-17T06:32:03.982274+00:00",
         "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+        "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
       },
       {
-        "url": "https://arxiv.org/abs/2612.22981",
-        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-        "excerpt": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while p",
-        "excerptHash": "f9baebfb839d2ecc716011a045b4215248e4a4163191b289cd51a498c631ee74",
+        "url": "https://arxiv.org/abs/2612.25177",
+        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+        "excerpt": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correl",
+        "excerptHash": "f4c7a76be77e25355044ca4407f27db94028836b32bb23a0de74ecfbc0ac8dea",
         "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-16T21:22:05.100388+00:00",
+        "checkedAt": "2026-12-17T06:32:03.982693+00:00",
         "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+        "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
       },
       {
-        "url": "https://arxiv.org/abs/2612.22994",
-        "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-        "excerpt": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream",
-        "excerptHash": "bc219a6fa91eec60af1c14f168052b3c17a5a0cbb9b8fb36010fe78a9e00e2a3",
+        "url": "https://arxiv.org/abs/2612.25198",
+        "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+        "excerpt": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal",
+        "excerptHash": "9696c80695b671c1e9d1fbffae9e5f45e834fef59c50d8d7952f77c1c77afb1c",
         "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-16T21:22:05.101086+00:00",
+        "checkedAt": "2026-12-17T06:32:03.983100+00:00",
         "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+        "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
       },
       {
-        "url": "https://arxiv.org/abs/2612.22997",
-        "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-        "excerpt": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play out in practice. This paper presents the first systematic, empirical study of how monitorability var",
-        "excerptHash": "843d07e4d6ddc763442ce3447cef85b2847fb97f3a16022def27368aaacf6028",
+        "url": "https://arxiv.org/abs/2612.25217",
+        "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+        "excerpt": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed ser",
+        "excerptHash": "6b95ea80918579e1e53ad07982e9881821922f6331cf9741286208f50f2020f7",
         "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-16T21:22:05.101776+00:00",
+        "checkedAt": "2026-12-17T06:32:03.983502+00:00",
         "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+        "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
       },
       {
-        "url": "https://arxiv.org/abs/2612.23011",
-        "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-        "excerpt": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not known failure. It locks the engineering result and keeps that result apart from money. A posted-offer model gives a test for high-type entry and strict low-type exclusion with a cash budget and",
-        "excerptHash": "4aa633c627faa52fb91c0a7afb69cce83a700f7ffdfb7e406cfd6b04cfce5166",
+        "url": "https://arxiv.org/abs/2612.25247",
+        "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+        "excerpt": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid development of harness-style coding agents, it has become increasingly feasible to use brief initial instruc",
+        "excerptHash": "9667516fcfb5af16fbacb08e81bf7d2a958ccdb8baf1f6d8551a8589448e7cb1",
         "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-16T21:22:05.102463+00:00",
+        "checkedAt": "2026-12-17T06:32:03.983920+00:00",
         "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14"
+        "sourceHash": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2"
       }
     ],
     "rejected": [],
@@ -263,593 +245,529 @@
   },
   "programEvidence": {
     "protocol": "PINF-PROGRAM-TEST-1",
-    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
-    "seed": 82239650038387,
+    "candidateHash": "324b15105b3461574070689c61898ed3a741dcd0c3126a48e004878893c9184f",
+    "seed": 84618107079101,
     "cases": [
       {
         "args": {
-          "a": "0",
-          "b": "0",
-          "c": "0"
+          "width": "0",
+          "height": "0"
         },
         "expected": "0",
         "reply": "0"
       },
       {
         "args": {
-          "a": "1",
-          "b": "1",
-          "c": "1"
+          "width": "1",
+          "height": "1"
         },
         "expected": "1",
         "reply": "1"
       },
       {
         "args": {
-          "a": "-1",
-          "b": "-1",
-          "c": "-1"
+          "width": "-1",
+          "height": "-1"
         },
-        "expected": "-1",
-        "reply": "-1"
+        "expected": "1",
+        "reply": "1"
       },
       {
         "args": {
-          "a": "309.52",
-          "b": "8117.74",
-          "c": "-389.01"
+          "width": "1644.07",
+          "height": "-6289.91"
         },
-        "expected": "32153/12",
-        "reply": "32153/12"
+        "expected": "-103410523337/10000",
+        "reply": "-103410523337/10000"
       },
       {
         "args": {
-          "a": "-1689.03",
-          "b": "-4044.52",
-          "c": "2826.91"
+          "width": "3003.34",
+          "height": "9579.57"
         },
-        "expected": "-24222/25",
-        "reply": "-24222/25"
+        "expected": "143853528819/5000",
+        "reply": "143853528819/5000"
       },
       {
         "args": {
-          "a": "-6179.21",
-          "b": "-1042.16",
-          "c": "1671.07"
+          "width": "4826.08",
+          "height": "-7592.65"
         },
-        "expected": "-18501/10",
-        "reply": "-18501/10"
+        "expected": "-4580342039/125",
+        "reply": "-4580342039/125"
       },
       {
         "args": {
-          "a": "-3352.24",
-          "b": "210.35",
-          "c": "4061.91"
+          "width": "5100.28",
+          "height": "-9020.47"
         },
-        "expected": "46001/150",
-        "reply": "46001/150"
+        "expected": "-115017306829/2500",
+        "reply": "-115017306829/2500"
       },
       {
         "args": {
-          "a": "244.15",
-          "b": "-1373.73",
-          "c": "-6769.13"
+          "width": "8937.67",
+          "height": "3514.46"
         },
-        "expected": "-789871/300",
-        "reply": "-789871/300"
+        "expected": "157055418541/5000",
+        "reply": "157055418541/5000"
       },
       {
         "args": {
-          "a": "-4133.36",
-          "b": "-6368.56",
-          "c": "-9332.17"
+          "width": "5055.16",
+          "height": "4218.03"
         },
-        "expected": "-1983409/300",
-        "reply": "-1983409/300"
+        "expected": "53307041337/2500",
+        "reply": "53307041337/2500"
       },
       {
         "args": {
-          "a": "3346.07",
-          "b": "-6113.99",
-          "c": "-2960.63"
+          "width": "9823.47",
+          "height": "7330.08"
         },
-        "expected": "-114571/60",
-        "reply": "-114571/60"
+        "expected": "45004263111/625",
+        "reply": "45004263111/625"
       },
       {
         "args": {
-          "a": "9024.62",
-          "b": "-77.60",
-          "c": "-8138.33"
+          "width": "-3848.00",
+          "height": "-9694.68"
         },
-        "expected": "80869/300",
-        "reply": "80869/300"
+        "expected": "932628216/25",
+        "reply": "932628216/25"
       },
       {
         "args": {
-          "a": "7999.20",
-          "b": "5707.91",
-          "c": "-8937.97"
+          "width": "-2049.62",
+          "height": "-9028.69"
         },
-        "expected": "238457/150",
-        "reply": "238457/150"
+        "expected": "92526917989/5000",
+        "reply": "92526917989/5000"
       },
       {
         "args": {
-          "a": "6373.26",
-          "b": "-9710.19",
-          "c": "5219.10"
+          "width": "-8314.05",
+          "height": "4847.33"
         },
-        "expected": "62739/100",
-        "reply": "62739/100"
+        "expected": "-80601887973/2000",
+        "reply": "-80601887973/2000"
       },
       {
         "args": {
-          "a": "9723.10",
-          "b": "-1769.10",
-          "c": "-865.39"
+          "width": "7692.38",
+          "height": "-1371.91"
         },
-        "expected": "236287/100",
-        "reply": "236287/100"
+        "expected": "-52766265229/5000",
+        "reply": "-52766265229/5000"
       },
       {
         "args": {
-          "a": "5296.99",
-          "b": "-2746.29",
-          "c": "-3889.86"
+          "width": "-9380.15",
+          "height": "4539.33"
         },
-        "expected": "-33479/75",
-        "reply": "-33479/75"
+        "expected": "-85159192599/2000",
+        "reply": "-85159192599/2000"
       },
       {
         "args": {
-          "a": "471.64",
-          "b": "-6129.02",
-          "c": "-2272.14"
+          "width": "-7117.36",
+          "height": "-2075.59"
         },
-        "expected": "-198238/75",
-        "reply": "-198238/75"
+        "expected": "18465901553/1250",
+        "reply": "18465901553/1250"
       },
       {
         "args": {
-          "a": "7872.98",
-          "b": "1984.23",
-          "c": "8157.61"
+          "width": "-1456.58",
+          "height": "-4504.71"
         },
-        "expected": "300247/50",
-        "reply": "300247/50"
+        "expected": "32807352459/5000",
+        "reply": "32807352459/5000"
       },
       {
         "args": {
-          "a": "5464.67",
-          "b": "5593.35",
-          "c": "-5656.80"
+          "width": "-906.19",
+          "height": "-9902.63"
         },
-        "expected": "270061/150",
-        "reply": "270061/150"
+        "expected": "89736642797/10000",
+        "reply": "89736642797/10000"
       },
       {
         "args": {
-          "a": "-734.99",
-          "b": "5688.36",
-          "c": "5819.45"
+          "width": "4712.04",
+          "height": "-9343.66"
         },
-        "expected": "179547/50",
-        "reply": "179547/50"
+        "expected": "-55034624583/1250",
+        "reply": "-55034624583/1250"
       },
       {
         "args": {
-          "a": "-9338.61",
-          "b": "-3922.15",
-          "c": "4613.38"
+          "width": "3050.85",
+          "height": "5935.62"
         },
-        "expected": "-144123/50",
-        "reply": "-144123/50"
+        "expected": "18108686277/1000",
+        "reply": "18108686277/1000"
       },
       {
         "args": {
-          "a": "7549.82",
-          "b": "5071.27",
-          "c": "-9535.43"
+          "width": "4884.51",
+          "height": "6583.43"
         },
-        "expected": "154283/150",
-        "reply": "154283/150"
+        "expected": "321568296693/10000",
+        "reply": "321568296693/10000"
       },
       {
         "args": {
-          "a": "5493.90",
-          "b": "-3897.44",
-          "c": "4867.45"
+          "width": "-4731.11",
+          "height": "-1633.70"
         },
-        "expected": "646391/300",
-        "reply": "646391/300"
+        "expected": "7729214407/1000",
+        "reply": "7729214407/1000"
       },
       {
         "args": {
-          "a": "-9491.98",
-          "b": "-7157.33",
-          "c": "6087.46"
+          "width": "-1811.77",
+          "height": "-530.71"
         },
-        "expected": "-211237/60",
-        "reply": "-211237/60"
+        "expected": "9615244567/10000",
+        "reply": "9615244567/10000"
       },
       {
         "args": {
-          "a": "-2507.04",
-          "b": "8168.65",
-          "c": "-2943.55"
+          "width": "-1813.18",
+          "height": "5799.36"
         },
-        "expected": "45301/50",
-        "reply": "45301/50"
+        "expected": "-6572052228/625",
+        "reply": "-6572052228/625"
       },
       {
         "args": {
-          "a": "8740.09",
-          "b": "-7011.87",
-          "c": "-751.33"
+          "width": "8436.51",
+          "height": "-4279.03"
         },
-        "expected": "32563/100",
-        "reply": "32563/100"
+        "expected": "-361000793853/10000",
+        "reply": "-361000793853/10000"
       },
       {
         "args": {
-          "a": "2591.03",
-          "b": "7953.71",
-          "c": "932.26"
+          "width": "-3391.84",
+          "height": "3267.38"
         },
-        "expected": "11477/3",
-        "reply": "11477/3"
+        "expected": "-6926518862/625",
+        "reply": "-6926518862/625"
       },
       {
         "args": {
-          "a": "-6440.72",
-          "b": "-1478.72",
-          "c": "-7013.88"
+          "width": "-9615.15",
+          "height": "-7854.24"
         },
-        "expected": "-373333/75",
-        "reply": "-373333/75"
+        "expected": "9439961967/125",
+        "reply": "9439961967/125"
       },
       {
         "args": {
-          "a": "-9831.76",
-          "b": "9809.01",
-          "c": "-17.29"
+          "width": "-9699.26",
+          "height": "-8593.71"
         },
-        "expected": "-1001/75",
-        "reply": "-1001/75"
+        "expected": "416763138273/5000",
+        "reply": "416763138273/5000"
       },
       {
         "args": {
-          "a": "9581.36",
-          "b": "6019.24",
-          "c": "-6063.82"
+          "width": "-7646.84",
+          "height": "3385.02"
         },
-        "expected": "476839/150",
-        "reply": "476839/150"
+        "expected": "-32355882921/1250",
+        "reply": "-32355882921/1250"
       },
       {
         "args": {
-          "a": "-5226.09",
-          "b": "-213.28",
-          "c": "-278.40"
+          "width": "4900.70",
+          "height": "5769.73"
         },
-        "expected": "-571777/300",
-        "reply": "-571777/300"
+        "expected": "28275715811/1000",
+        "reply": "28275715811/1000"
       },
       {
         "args": {
-          "a": "-76.35",
-          "b": "3767.61",
-          "c": "-3354.00"
+          "width": "2963.28",
+          "height": "6805.58"
         },
-        "expected": "5621/50",
-        "reply": "5621/50"
+        "expected": "12604274439/625",
+        "reply": "12604274439/625"
       },
       {
         "args": {
-          "a": "1293.68",
-          "b": "-9813.19",
-          "c": "8147.72"
+          "width": "4944.62",
+          "height": "-6236.28"
         },
-        "expected": "-12393/100",
-        "reply": "-12393/100"
+        "expected": "-38545043517/1250",
+        "reply": "-38545043517/1250"
       },
       {
         "args": {
-          "a": "-4828.61",
-          "b": "9008.90",
-          "c": "1473.56"
+          "width": "-7730.69",
+          "height": "-1881.09"
         },
-        "expected": "113077/60",
-        "reply": "113077/60"
+        "expected": "145421236521/10000",
+        "reply": "145421236521/10000"
       },
       {
         "args": {
-          "a": "8452.78",
-          "b": "-1797.56",
-          "c": "529.95"
+          "width": "4951.28",
+          "height": "-5939.53"
         },
-        "expected": "718517/300",
-        "reply": "718517/300"
+        "expected": "-36760345123/1250",
+        "reply": "-36760345123/1250"
       },
       {
         "args": {
-          "a": "-3100.60",
-          "b": "1261.94",
-          "c": "-4689.79"
+          "width": "-406.96",
+          "height": "-1709.53"
         },
-        "expected": "-43523/20",
-        "reply": "-43523/20"
+        "expected": "869637911/1250",
+        "reply": "869637911/1250"
       },
       {
         "args": {
-          "a": "3085.35",
-          "b": "-6717.84",
-          "c": "-1916.93"
+          "width": "-9724.90",
+          "height": "7743.84"
         },
-        "expected": "-277471/150",
-        "reply": "-277471/150"
+        "expected": "-9413508702/125",
+        "reply": "-9413508702/125"
       },
       {
         "args": {
-          "a": "8304.34",
-          "b": "-6203.61",
-          "c": "7778.18"
+          "width": "-6185.22",
+          "height": "-2999.42"
         },
-        "expected": "329297/100",
-        "reply": "329297/100"
+        "expected": "46380181431/2500",
+        "reply": "46380181431/2500"
       },
       {
         "args": {
-          "a": "8767.69",
-          "b": "1195.18",
-          "c": "-2159.04"
+          "width": "4303.02",
+          "height": "-1217.80"
         },
-        "expected": "780383/300",
-        "reply": "780383/300"
+        "expected": "-1310054439/250",
+        "reply": "-1310054439/250"
       },
       {
         "args": {
-          "a": "9271.27",
-          "b": "-8929.47",
-          "c": "6347.38"
+          "width": "5161.32",
+          "height": "3700.50"
         },
-        "expected": "334459/150",
-        "reply": "334459/150"
+        "expected": "954973233/50",
+        "reply": "954973233/50"
       },
       {
         "args": {
-          "a": "-9869.70",
-          "b": "-7977.13",
-          "c": "1063.77"
+          "width": "4982.18",
+          "height": "1451.42"
         },
-        "expected": "-839153/150",
-        "reply": "-839153/150"
+        "expected": "18078089239/2500",
+        "reply": "18078089239/2500"
       },
       {
         "args": {
-          "a": "2922.11",
-          "b": "5931.91",
-          "c": "4587.93"
+          "width": "8622.82",
+          "height": "1008.61"
         },
-        "expected": "89613/20",
-        "reply": "89613/20"
+        "expected": "43485312401/5000",
+        "reply": "43485312401/5000"
       },
       {
         "args": {
-          "a": "146.10",
-          "b": "1102.79",
-          "c": "-8335.11"
+          "width": "583.79",
+          "height": "4060.47"
         },
-        "expected": "-354311/150",
-        "reply": "-354311/150"
+        "expected": "23704617813/10000",
+        "reply": "23704617813/10000"
       },
       {
         "args": {
-          "a": "6949.65",
-          "b": "4893.86",
-          "c": "4613.27"
+          "width": "1713.32",
+          "height": "5627.17"
         },
-        "expected": "822839/150",
-        "reply": "822839/150"
+        "expected": "24102857261/2500",
+        "reply": "24102857261/2500"
       },
       {
         "args": {
-          "a": "823.61",
-          "b": "1171.15",
-          "c": "574.91"
+          "width": "2440.91",
+          "height": "1503.52"
         },
-        "expected": "256967/300",
-        "reply": "256967/300"
+        "expected": "2293723127/625",
+        "reply": "2293723127/625"
       },
       {
         "args": {
-          "a": "-1108.54",
-          "b": "1213.71",
-          "c": "-2675.98"
+          "width": "6225.25",
+          "height": "3991.23"
         },
-        "expected": "-257081/300",
-        "reply": "-257081/300"
+        "expected": "9938561823/400",
+        "reply": "9938561823/400"
       },
       {
         "args": {
-          "a": "-2822.48",
-          "b": "233.54",
-          "c": "8603.22"
+          "width": "-2252.90",
+          "height": "1741.03"
         },
-        "expected": "50119/25",
-        "reply": "50119/25"
+        "expected": "-3922366487/1000",
+        "reply": "-3922366487/1000"
       },
       {
         "args": {
-          "a": "-3912.62",
-          "b": "-1789.73",
-          "c": "-7640.71"
+          "width": "-4666.84",
+          "height": "466.22"
         },
-        "expected": "-667153/150",
-        "reply": "-667153/150"
+        "expected": "-2719717681/1250",
+        "reply": "-2719717681/1250"
       },
       {
         "args": {
-          "a": "4024.63",
-          "b": "-7924.17",
-          "c": "483.24"
+          "width": "4160.10",
+          "height": "-4846.15"
         },
-        "expected": "-34163/30",
-        "reply": "-34163/30"
+        "expected": "-4032093723/200",
+        "reply": "-4032093723/200"
       },
       {
         "args": {
-          "a": "2987.93",
-          "b": "-1374.69",
-          "c": "8341.44"
+          "width": "-2654.34",
+          "height": "8642.83"
         },
-        "expected": "248867/75",
-        "reply": "248867/75"
+        "expected": "-114705046911/5000",
+        "reply": "-114705046911/5000"
       },
       {
         "args": {
-          "a": "5594.18",
-          "b": "4831.52",
-          "c": "-5489.25"
+          "width": "1240.93",
+          "height": "-24.62"
         },
-        "expected": "98729/60",
-        "reply": "98729/60"
+        "expected": "-152758483/5000",
+        "reply": "-152758483/5000"
       },
       {
         "args": {
-          "a": "-4600.25",
-          "b": "-749.07",
-          "c": "7365.49"
+          "width": "-4260.62",
+          "height": "-125.46"
         },
-        "expected": "201617/300",
-        "reply": "201617/300"
+        "expected": "1336343463/2500",
+        "reply": "1336343463/2500"
       },
       {
         "args": {
-          "a": "3635.92",
-          "b": "5089.68",
-          "c": "6610.55"
+          "width": "9245.58",
+          "height": "-5643.36"
         },
-        "expected": "102241/20",
-        "reply": "102241/20"
+        "expected": "-32610085218/625",
+        "reply": "-32610085218/625"
       },
       {
         "args": {
-          "a": "5025.88",
-          "b": "1645.85",
-          "c": "-7234.49"
+          "width": "3272.85",
+          "height": "-3431.19"
         },
-        "expected": "-14069/75",
-        "reply": "-14069/75"
+        "expected": "-22459540383/2000",
+        "reply": "-22459540383/2000"
       },
       {
         "args": {
-          "a": "-8370.68",
-          "b": "1063.65",
-          "c": "-8060.46"
+          "width": "-251.14",
+          "height": "-272.92"
         },
-        "expected": "-1536749/300",
-        "reply": "-1536749/300"
+        "expected": "85676411/1250",
+        "reply": "85676411/1250"
       },
       {
         "args": {
-          "a": "-7937.33",
-          "b": "-8670.51",
-          "c": "-9461.02"
+          "width": "-3187.25",
+          "height": "-8784.26"
         },
-        "expected": "-434481/50",
-        "reply": "-434481/50"
+        "expected": "5599526537/200",
+        "reply": "5599526537/200"
       },
       {
         "args": {
-          "a": "881.14",
-          "b": "436.03",
-          "c": "103.23"
+          "width": "-6554.16",
+          "height": "2074.25"
         },
-        "expected": "7102/15",
-        "reply": "7102/15"
+        "expected": "-679748319/50",
+        "reply": "-679748319/50"
       },
       {
         "args": {
-          "a": "-9082.64",
-          "b": "-4247.86",
-          "c": "-1988.60"
+          "width": "1286.03",
+          "height": "1164.99"
         },
-        "expected": "-153191/30",
-        "reply": "-153191/30"
+        "expected": "14982120897/10000",
+        "reply": "14982120897/10000"
       },
       {
         "args": {
-          "a": "-4728.11",
-          "b": "-7176.39",
-          "c": "3995.66"
+          "width": "5518.90",
+          "height": "8468.85"
         },
-        "expected": "-65907/25",
-        "reply": "-65907/25"
+        "expected": "9347747253/200",
+        "reply": "9347747253/200"
       },
       {
         "args": {
-          "a": "-3557.53",
-          "b": "6296.45",
-          "c": "2670.93"
+          "width": "3357.05",
+          "height": "-4990.91"
         },
-        "expected": "108197/60",
-        "reply": "108197/60"
+        "expected": "-33509468831/2000",
+        "reply": "-33509468831/2000"
       },
       {
         "args": {
-          "a": "4887.40",
-          "b": "-6036.78",
-          "c": "-3758.71"
+          "width": "3100.84",
+          "height": "-580.33"
         },
-        "expected": "-163603/100",
-        "reply": "-163603/100"
+        "expected": "-4498776193/2500",
+        "reply": "-4498776193/2500"
       },
       {
         "args": {
-          "a": "9874.31",
-          "b": "-2007.05",
-          "c": "5331.10"
+          "width": "-4912.71",
+          "height": "-1174.66"
         },
-        "expected": "329959/75",
-        "reply": "329959/75"
+        "expected": "28853819643/5000",
+        "reply": "28853819643/5000"
       },
       {
         "args": {
-          "a": "7173.28",
-          "b": "-2826.61",
-          "c": "5103.05"
+          "width": "-4728.04",
+          "height": "1691.95"
         },
-        "expected": "236243/75",
-        "reply": "236243/75"
+        "expected": "-3999803639/500",
+        "reply": "-3999803639/500"
       },
       {
         "args": {
-          "a": "-2895.82",
-          "b": "4393.18",
-          "c": "7657.06"
+          "width": "-338.56",
+          "height": "-7852.59"
         },
-        "expected": "457721/150",
-        "reply": "457721/150"
+        "expected": "1661608044/625",
+        "reply": "1661608044/625"
       },
       {
         "args": {
-          "a": "1494.29",
-          "b": "6231.96",
-          "c": "-7967.08"
+          "width": "4253.79",
+          "height": "9976.22"
         },
-        "expected": "-24083/300",
-        "reply": "-24083/300"
+        "expected": "212183724369/5000",
+        "reply": "212183724369/5000"
       }
     ],
-    "nodes": 7,
+    "nodes": 3,
     "passed": true
   },
   "validationCompleted": true,
   "decisions": {
-    "knowledge": "NO_CHANGE",
+    "knowledge": "ADOPT",
     "programs": "NO_GAIN"
   },
-  "recordHash": "69296a845af11085e79ef3b5457a075b0789a0f4a8da262149f13d2534c82fa8"
+  "recordHash": "9ac934a6bb097ccd96ffd5e5e3cfd6c0b917e2ae494891c492ef7ace797b523f"
 }
