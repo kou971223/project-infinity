@@ -1,14 +1,14 @@
 {
   "schema": "PINF-RUNTIME-PUBLIC-1",
-  "at": "2026-12-21T01:59:58.898Z",
-  "runId": "50711096084",
+  "at": "2026-12-21T08:48:31.610Z",
+  "runId": "50763402222",
   "event": "schedule",
   "decision": "NO_CHANGE",
   "applied": false,
   "candidate": {
     "schema": "PINF-BACKEND-REPORT-1",
-    "exp": "EXP-4233e47e-3b6f-4a88-b9cc-86b61ff1b279",
-    "at": "2026-12-21T01:59:47.230Z",
+    "exp": "EXP-613dcc8b-c5f1-40a9-a14d-650d13ff5fc8",
+    "at": "2026-12-21T08:48:16.240Z",
     "protocol": {
       "id": "PINF-BACKEND-ACC-1",
       "candidateCount": 8,
@@ -80,7 +80,7 @@
     "taxonomy": "E1 application reliability",
     "overallProjectAccepted": false,
     "decision": "NO_CHANGE",
-    "elapsedMs": 4
+    "elapsedMs": 6
   },
   "sources": {
     "schema": "PINF-SOURCES-1",
@@ -95,6 +95,21 @@
         "title": "Transformers.js 3.8.1 dtypes",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "status": "official_document_body_retrieved_not_independent_validation"
+      },
+      {
+        "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+        "url": "https://arxiv.org/abs/2612.29581",
+        "status": "metadata_only_not_fulltext_verified"
+      },
+      {
+        "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+        "url": "https://arxiv.org/abs/2612.29645",
+        "status": "metadata_only_not_fulltext_verified"
+      },
+      {
+        "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+        "url": "https://arxiv.org/abs/2612.29654",
+        "status": "metadata_only_not_fulltext_verified"
       }
     ],
     "sources": [
@@ -102,11 +117,11 @@
         "id": "HF-WEBGPU-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-21T01:59:46Z",
+        "at": "2026-12-21T08:48:15Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "1cbcdaa28d301d7feac376953a2b3338e896e78118bef28c03b6215f14ff5661",
+        "sha256": "aa3a6355dc806f8ecd3d292bc7e55f008dba7d8f2671e20117ed37e3480f425b",
         "bytes": 114362,
         "scope": "documentation_body_retrieved",
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
@@ -116,11 +131,11 @@
         "id": "HF-DTYPES-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-21T01:59:46Z",
+        "at": "2026-12-21T08:48:15Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "718d832df351e6fcfe7ad1314461609d42df1cb4b3dcf8da7d530beb07d28608",
+        "sha256": "d299e8155ffcd5bc0f4232000288cb43e59589e5370c93d4536e53928b757784",
         "bytes": 115991,
         "scope": "documentation_body_retrieved",
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages const messages = [ { role : \"system\" , content : \"You are a helpful assistant.\" }, { role : \"user\" , content : \"Tell me a funny joke.\" }, ]; // Generate a response const output = await generator (messages, { max_new_tokens : 128 }); console . log (output[ 0 ]. generated_text . at (- 1 ). content ); Per-module dtypes Some encoder-decoder models, like Whisper or Florence-2, are extremely sensitive ",
@@ -130,12 +145,12 @@
         "id": "ARXIV-AI-RSS",
         "url": "https://rss.arxiv.org/rss/cs.AI",
         "kind": "primary_abstract_feed",
-        "at": "2026-12-21T01:59:47Z",
+        "at": "2026-12-21T08:48:15Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "arxiv-feed",
         "access": "fetched",
-        "sha256": "ab032a2f8ff4f384013253b4d1ff9bb00dc5a4c16299d1349399dca0356f513f",
-        "bytes": 892,
+        "sha256": "575fc5158f17d6a88b44f608603c13bbebcf148aeaebb8483972a9cc9c404771",
+        "bytes": 874465,
         "scope": "feed_only"
       }
     ],
@@ -150,5 +165,5 @@
   },
   "chatModelUpdated": false,
   "overallProjectAccepted": false,
-  "recordHash": "26a7b98cf8371481b857efbfd76f2e792f556be534ee17d9833e60d3a5e1940f"
+  "recordHash": "071315256822a79fcf745d6e9f282db05487c55f9c53d19ccc951e546d509b24"
 }
