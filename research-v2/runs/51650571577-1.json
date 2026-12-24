@@ -1,0 +1,780 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2026-12-24T19:12:36.824154+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "51650571577",
+  "parents": {
+    "knowledge": "171d7acac0c1abf9eb9708b106420ecb82faf363d780b7faf6a06cc73a569a20",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.161002+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "467fa9eeaa9bb114f9eb934170248185f6489fe290854af3e4921fc04ddde6e9"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.675350+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "2db175222d7ed4ed6fc16edfa03de5f86b1b3baa5f9d53abac91e31402d24dfa"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37768",
+      "title": "(Why) Are AI Models Dishonest?",
+      "excerpt": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt in",
+      "excerptHash": "59d50dc3078e1e91c2c1506024542ab8f918d442dbfffea6effc5e25b24582c8",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.819241+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37838",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "excerpt": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through ",
+      "excerptHash": "1bba3ba73901143107dafe08f3cdb79079fe54466612d5b4f245c3eb9d774aa3",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.820047+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37840",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "excerpt": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each org",
+      "excerptHash": "1504181239ee8d71f4ee61debe2205615ae3e88eb0a8201c918f7b8fe9cccc7c",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.820801+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37875",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "excerpt": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for compute",
+      "excerptHash": "81ec82590ac044a55413dd41bb63bfdff2392406d868b687098370c1ab273b40",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.821508+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37879",
+      "title": "Rethinking Abstraction in AI",
+      "excerpt": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of mode",
+      "excerptHash": "fa3bbd9a1cdba522c55b54fd4c94652d0985570ab7bbf960aa5a5e3c0abdedfa",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.822227+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37882",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "excerpt": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structu",
+      "excerptHash": "8e5cbd0993d20bae7e7467ecd3ce2a3d00cace482a01f7a8b4b16f451b566ea8",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T19:12:36.822941+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "percentage",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 224702285589266,
+    "trainingExamples": [
+      {
+        "args": {
+          "amount": "6054.91",
+          "rate": "-4838.98"
+        },
+        "expected": "-146497941959/500000"
+      },
+      {
+        "args": {
+          "amount": "8930.52",
+          "rate": "-2734.58"
+        },
+        "expected": "-30526526727/125000"
+      },
+      {
+        "args": {
+          "amount": "4055.49",
+          "rate": "6837.16"
+        },
+        "expected": "69320085021/250000"
+      },
+      {
+        "args": {
+          "amount": "7588.20",
+          "rate": "-6175.42"
+        },
+        "expected": "-11715080511/25000"
+      }
+    ],
+    "examined": 347,
+    "states": 188,
+    "cost": 5
+  },
+  "programCandidate": {
+    "task": "percentage",
+    "expression": [
+      "div",
+      [
+        "mul",
+        [
+          "var",
+          "amount"
+        ],
+        [
+          "var",
+          "rate"
+        ]
+      ],
+      [
+        "const",
+        "100"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "55cd872046bb1abbdd401b74b4fcf2bf2aa3402ef6727f9e07c0f5c120e229c5",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.161002+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "467fa9eeaa9bb114f9eb934170248185f6489fe290854af3e4921fc04ddde6e9"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.675350+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "2db175222d7ed4ed6fc16edfa03de5f86b1b3baa5f9d53abac91e31402d24dfa"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37768",
+        "title": "(Why) Are AI Models Dishonest?",
+        "excerpt": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt in",
+        "excerptHash": "59d50dc3078e1e91c2c1506024542ab8f918d442dbfffea6effc5e25b24582c8",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.819241+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37838",
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "excerpt": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through ",
+        "excerptHash": "1bba3ba73901143107dafe08f3cdb79079fe54466612d5b4f245c3eb9d774aa3",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.820047+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37840",
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "excerpt": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each org",
+        "excerptHash": "1504181239ee8d71f4ee61debe2205615ae3e88eb0a8201c918f7b8fe9cccc7c",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.820801+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37875",
+        "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+        "excerpt": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for compute",
+        "excerptHash": "81ec82590ac044a55413dd41bb63bfdff2392406d868b687098370c1ab273b40",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.821508+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37879",
+        "title": "Rethinking Abstraction in AI",
+        "excerpt": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of mode",
+        "excerptHash": "fa3bbd9a1cdba522c55b54fd4c94652d0985570ab7bbf960aa5a5e3c0abdedfa",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.822227+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37882",
+        "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+        "excerpt": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structu",
+        "excerptHash": "8e5cbd0993d20bae7e7467ecd3ce2a3d00cace482a01f7a8b4b16f451b566ea8",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T19:12:36.822941+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "d90d16c69fd8abfc82f934a7e513887740999422950ae86442b90818295dca5c",
+    "seed": 220739276166416,
+    "cases": [
+      {
+        "args": {
+          "amount": "0",
+          "rate": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "amount": "1",
+          "rate": "1"
+        },
+        "expected": "1/100",
+        "reply": "1/100"
+      },
+      {
+        "args": {
+          "amount": "-1",
+          "rate": "-1"
+        },
+        "expected": "1/100",
+        "reply": "1/100"
+      },
+      {
+        "args": {
+          "amount": "-2709.52",
+          "rate": "3170.53"
+        },
+        "expected": "-10738268057/125000",
+        "reply": "-10738268057/125000"
+      },
+      {
+        "args": {
+          "amount": "3543.51",
+          "rate": "-593.47"
+        },
+        "expected": "-21029668797/1000000",
+        "reply": "-21029668797/1000000"
+      },
+      {
+        "args": {
+          "amount": "1207.67",
+          "rate": "916.89"
+        },
+        "expected": "11073005463/1000000",
+        "reply": "11073005463/1000000"
+      },
+      {
+        "args": {
+          "amount": "-6271.93",
+          "rate": "8944.40"
+        },
+        "expected": "-14024662673/25000",
+        "reply": "-14024662673/25000"
+      },
+      {
+        "args": {
+          "amount": "-9285.23",
+          "rate": "6318.58"
+        },
+        "expected": "-293347342867/500000",
+        "reply": "-293347342867/500000"
+      },
+      {
+        "args": {
+          "amount": "9742.21",
+          "rate": "-4566.71"
+        },
+        "expected": "-444898478291/1000000",
+        "reply": "-444898478291/1000000"
+      },
+      {
+        "args": {
+          "amount": "-5240.17",
+          "rate": "-4397.17"
+        },
+        "expected": "230419183189/1000000",
+        "reply": "230419183189/1000000"
+      },
+      {
+        "args": {
+          "amount": "-258.41",
+          "rate": "-2999.84"
+        },
+        "expected": "484492909/62500",
+        "reply": "484492909/62500"
+      },
+      {
+        "args": {
+          "amount": "-6793.75",
+          "rate": "-4458.01"
+        },
+        "expected": "484585687/1600",
+        "reply": "484585687/1600"
+      },
+      {
+        "args": {
+          "amount": "-9912.02",
+          "rate": "7630.51"
+        },
+        "expected": "-378168838651/500000",
+        "reply": "-378168838651/500000"
+      },
+      {
+        "args": {
+          "amount": "3529.14",
+          "rate": "8964.14"
+        },
+        "expected": "79089262599/250000",
+        "reply": "79089262599/250000"
+      },
+      {
+        "args": {
+          "amount": "-8549.46",
+          "rate": "8685.29"
+        },
+        "expected": "-371272697217/500000",
+        "reply": "-371272697217/500000"
+      },
+      {
+        "args": {
+          "amount": "3840.23",
+          "rate": "-9813.46"
+        },
+        "expected": "-188429717479/500000",
+        "reply": "-188429717479/500000"
+      },
+      {
+        "args": {
+          "amount": "-868.89",
+          "rate": "7643.11"
+        },
+        "expected": "-66410218479/1000000",
+        "reply": "-66410218479/1000000"
+      },
+      {
+        "args": {
+          "amount": "9049.35",
+          "rate": "8283.16"
+        },
+        "expected": "37478606973/50000",
+        "reply": "37478606973/50000"
+      },
+      {
+        "args": {
+          "amount": "-9435.75",
+          "rate": "3722.07"
+        },
+        "expected": "-14048208801/40000",
+        "reply": "-14048208801/40000"
+      },
+      {
+        "args": {
+          "amount": "5223.18",
+          "rate": "-3805.59"
+        },
+        "expected": "-99386407881/500000",
+        "reply": "-99386407881/500000"
+      },
+      {
+        "args": {
+          "amount": "-4898.12",
+          "rate": "3889.40"
+        },
+        "expected": "-2381343491/12500",
+        "reply": "-2381343491/12500"
+      },
+      {
+        "args": {
+          "amount": "-7192.11",
+          "rate": "5941.59"
+        },
+        "expected": "-427325688549/1000000",
+        "reply": "-427325688549/1000000"
+      },
+      {
+        "args": {
+          "amount": "-248.63",
+          "rate": "9949.59"
+        },
+        "expected": "-24737665617/1000000",
+        "reply": "-24737665617/1000000"
+      },
+      {
+        "args": {
+          "amount": "-5351.17",
+          "rate": "217.42"
+        },
+        "expected": "-5817256907/500000",
+        "reply": "-5817256907/500000"
+      },
+      {
+        "args": {
+          "amount": "-8279.74",
+          "rate": "-6738.92"
+        },
+        "expected": "69745631851/125000",
+        "reply": "69745631851/125000"
+      },
+      {
+        "args": {
+          "amount": "6849.39",
+          "rate": "2970.85"
+        },
+        "expected": "40697020563/200000",
+        "reply": "40697020563/200000"
+      },
+      {
+        "args": {
+          "amount": "7808.90",
+          "rate": "7913.72"
+        },
+        "expected": "15449362027/25000",
+        "reply": "15449362027/25000"
+      },
+      {
+        "args": {
+          "amount": "3460.81",
+          "rate": "7306.24"
+        },
+        "expected": "3950860696/15625",
+        "reply": "3950860696/15625"
+      },
+      {
+        "args": {
+          "amount": "-9900.51",
+          "rate": "5033.41"
+        },
+        "expected": "-498333260391/1000000",
+        "reply": "-498333260391/1000000"
+      },
+      {
+        "args": {
+          "amount": "-5495.69",
+          "rate": "-1337.73"
+        },
+        "expected": "73517493837/1000000",
+        "reply": "73517493837/1000000"
+      },
+      {
+        "args": {
+          "amount": "23.41",
+          "rate": "-1346.32"
+        },
+        "expected": "-39396689/125000",
+        "reply": "-39396689/125000"
+      },
+      {
+        "args": {
+          "amount": "-5985.79",
+          "rate": "2897.03"
+        },
+        "expected": "-173410132037/1000000",
+        "reply": "-173410132037/1000000"
+      },
+      {
+        "args": {
+          "amount": "-7195.14",
+          "rate": "-4492.14"
+        },
+        "expected": "80803940499/250000",
+        "reply": "80803940499/250000"
+      },
+      {
+        "args": {
+          "amount": "7260.94",
+          "rate": "9446.59"
+        },
+        "expected": "342955615973/500000",
+        "reply": "342955615973/500000"
+      },
+      {
+        "args": {
+          "amount": "7128.57",
+          "rate": "-9525.88"
+        },
+        "expected": "-169764755979/250000",
+        "reply": "-169764755979/250000"
+      },
+      {
+        "args": {
+          "amount": "6480.80",
+          "rate": "6143.83"
+        },
+        "expected": "4977116683/12500",
+        "reply": "4977116683/12500"
+      },
+      {
+        "args": {
+          "amount": "-4968.82",
+          "rate": "897.71"
+        },
+        "expected": "-22302797011/500000",
+        "reply": "-22302797011/500000"
+      },
+      {
+        "args": {
+          "amount": "5634.04",
+          "rate": "304.68"
+        },
+        "expected": "1072862067/62500",
+        "reply": "1072862067/62500"
+      },
+      {
+        "args": {
+          "amount": "-1767.03",
+          "rate": "7240.56"
+        },
+        "expected": "-15992858421/125000",
+        "reply": "-15992858421/125000"
+      },
+      {
+        "args": {
+          "amount": "4399.31",
+          "rate": "-9943.42"
+        },
+        "expected": "-218720935201/500000",
+        "reply": "-218720935201/500000"
+      },
+      {
+        "args": {
+          "amount": "4993.80",
+          "rate": "6840.79"
+        },
+        "expected": "17080768551/50000",
+        "reply": "17080768551/50000"
+      },
+      {
+        "args": {
+          "amount": "9670.26",
+          "rate": "-2280.18"
+        },
+        "expected": "-55124833617/250000",
+        "reply": "-55124833617/250000"
+      },
+      {
+        "args": {
+          "amount": "-9830.80",
+          "rate": "3926.54"
+        },
+        "expected": "-4825128679/12500",
+        "reply": "-4825128679/12500"
+      },
+      {
+        "args": {
+          "amount": "3349.95",
+          "rate": "-2477.63"
+        },
+        "expected": "-16599873237/200000",
+        "reply": "-16599873237/200000"
+      },
+      {
+        "args": {
+          "amount": "-8364.42",
+          "rate": "-2385.81"
+        },
+        "expected": "99779584401/500000",
+        "reply": "99779584401/500000"
+      },
+      {
+        "args": {
+          "amount": "4113.86",
+          "rate": "-9634.94"
+        },
+        "expected": "-99091985671/250000",
+        "reply": "-99091985671/250000"
+      },
+      {
+        "args": {
+          "amount": "5903.20",
+          "rate": "5798.42"
+        },
+        "expected": "2139327059/6250",
+        "reply": "2139327059/6250"
+      },
+      {
+        "args": {
+          "amount": "-3749.56",
+          "rate": "-7468.89"
+        },
+        "expected": "70012627971/250000",
+        "reply": "70012627971/250000"
+      },
+      {
+        "args": {
+          "amount": "3545.30",
+          "rate": "-9694.62"
+        },
+        "expected": "-17185168143/50000",
+        "reply": "-17185168143/50000"
+      },
+      {
+        "args": {
+          "amount": "3585.76",
+          "rate": "4574.63"
+        },
+        "expected": "10252203293/62500",
+        "reply": "10252203293/62500"
+      },
+      {
+        "args": {
+          "amount": "-8676.97",
+          "rate": "-2392.31"
+        },
+        "expected": "207580021007/1000000",
+        "reply": "207580021007/1000000"
+      },
+      {
+        "args": {
+          "amount": "2675.60",
+          "rate": "7700.63"
+        },
+        "expected": "5150951407/25000",
+        "reply": "5150951407/25000"
+      },
+      {
+        "args": {
+          "amount": "5851.78",
+          "rate": "4163.53"
+        },
+        "expected": "121820307917/500000",
+        "reply": "121820307917/500000"
+      },
+      {
+        "args": {
+          "amount": "5052.59",
+          "rate": "9057.63"
+        },
+        "expected": "457644907617/1000000",
+        "reply": "457644907617/1000000"
+      },
+      {
+        "args": {
+          "amount": "-1772.01",
+          "rate": "5507.58"
+        },
+        "expected": "-48797434179/500000",
+        "reply": "-48797434179/500000"
+      },
+      {
+        "args": {
+          "amount": "9246.90",
+          "rate": "8815.58"
+        },
+        "expected": "40758393351/50000",
+        "reply": "40758393351/50000"
+      },
+      {
+        "args": {
+          "amount": "-1382.06",
+          "rate": "-4016.46"
+        },
+        "expected": "13877471769/250000",
+        "reply": "13877471769/250000"
+      },
+      {
+        "args": {
+          "amount": "-1046.49",
+          "rate": "1464.25"
+        },
+        "expected": "-612929193/40000",
+        "reply": "-612929193/40000"
+      },
+      {
+        "args": {
+          "amount": "-4301.36",
+          "rate": "-6102.78"
+        },
+        "expected": "16406408613/62500",
+        "reply": "16406408613/62500"
+      },
+      {
+        "args": {
+          "amount": "9831.34",
+          "rate": "1575.86"
+        },
+        "expected": "38732038631/250000",
+        "reply": "38732038631/250000"
+      },
+      {
+        "args": {
+          "amount": "-8612.90",
+          "rate": "-1811.38"
+        },
+        "expected": "7800617401/50000",
+        "reply": "7800617401/50000"
+      },
+      {
+        "args": {
+          "amount": "-8973.05",
+          "rate": "8838.81"
+        },
+        "expected": "-158622168141/200000",
+        "reply": "-158622168141/200000"
+      },
+      {
+        "args": {
+          "amount": "1058.66",
+          "rate": "762.30"
+        },
+        "expected": "403508259/50000",
+        "reply": "403508259/50000"
+      },
+      {
+        "args": {
+          "amount": "-5480.48",
+          "rate": "9380.65"
+        },
+        "expected": "-6426308089/12500",
+        "reply": "-6426308089/12500"
+      }
+    ],
+    "nodes": 5,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "NO_CHANGE",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "b33698fb234aa441d4506cc87a537ba04c697ae5b8675aa7ff8888981cacb97c"
+}
