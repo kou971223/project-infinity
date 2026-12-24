@@ -1,8 +1,8 @@
 {
   "schema": "PINF-RESEARCH-2",
-  "at": "2026-12-23T23:28:37.551968+00:00",
+  "at": "2026-12-24T06:39:51.046437+00:00",
   "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
-  "runId": "51463627581",
+  "runId": "51528557259",
   "parents": {
     "knowledge": "268b3cb797998f3a3fa7d2fb624befb5458f11267e6190373dbd92f416dc9d6c",
     "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
@@ -14,9 +14,9 @@
       "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
       "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-23T23:28:37.288825+00:00",
+      "checkedAt": "2026-12-24T06:39:50.511345+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-      "sourceHash": "894107c46fd013f580fdc324e7c86d3273c9dfb4e43f9b2a446235e11f3066bb"
+      "sourceHash": "7a30d83a22d9c3079c372dc7c832b5de7739bdd20152ce246db5965658534f6e"
     },
     {
       "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -24,18 +24,73 @@
       "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
       "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-23T23:28:37.448722+00:00",
+      "checkedAt": "2026-12-24T06:39:50.852763+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-      "sourceHash": "b41a8d5fcc2b5e85769fb3a696820ae58fe1038273e379a2157ff60f1508d86e"
-    }
-  ],
-  "sourceFailures": [
+      "sourceHash": "4d16cb6028acfebc8fd0cbf03581041ff61d4405c9ef0e7d5eb284514aed2d4a"
+    },
     {
-      "url": "https://rss.arxiv.org/rss/cs.AI",
-      "error": "ValueError"
+      "url": "https://arxiv.org/abs/2612.37768",
+      "title": "(Why) Are AI Models Dishonest?",
+      "excerpt": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt in",
+      "excerptHash": "59d50dc3078e1e91c2c1506024542ab8f918d442dbfffea6effc5e25b24582c8",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T06:39:51.042204+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37838",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "excerpt": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through ",
+      "excerptHash": "1bba3ba73901143107dafe08f3cdb79079fe54466612d5b4f245c3eb9d774aa3",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T06:39:51.043062+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37840",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "excerpt": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each org",
+      "excerptHash": "1504181239ee8d71f4ee61debe2205615ae3e88eb0a8201c918f7b8fe9cccc7c",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T06:39:51.043670+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37875",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "excerpt": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for compute",
+      "excerptHash": "81ec82590ac044a55413dd41bb63bfdff2392406d868b687098370c1ab273b40",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T06:39:51.044247+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37879",
+      "title": "Rethinking Abstraction in AI",
+      "excerpt": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of mode",
+      "excerptHash": "fa3bbd9a1cdba522c55b54fd4c94652d0985570ab7bbf960aa5a5e3c0abdedfa",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T06:39:51.044836+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37882",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "excerpt": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structu",
+      "excerptHash": "8e5cbd0993d20bae7e7467ecd3ce2a3d00cace482a01f7a8b4b16f451b566ea8",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-24T06:39:51.045414+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
     }
   ],
-  "task": "mean",
+  "sourceFailures": [],
+  "task": "rectangle",
   "privateDataUsed": false,
   "generationAttempts": [
     {
@@ -49,76 +104,58 @@
   ],
   "programFailure": "UPSTREAM_BUSY",
   "synthesis": {
-    "trainingSeed": 205279058156123,
+    "trainingSeed": 229956758045503,
     "trainingExamples": [
       {
         "args": {
-          "a": "-158.63",
-          "b": "8204.54",
-          "c": "-2392.14"
+          "width": "2399.37",
+          "height": "-5453.27"
         },
-        "expected": "188459/100"
+        "expected": "-130844124399/10000"
       },
       {
         "args": {
-          "a": "-5659.19",
-          "b": "-5785.13",
-          "c": "2933.07"
+          "width": "3737.96",
+          "height": "1918.02"
         },
-        "expected": "-34045/12"
+        "expected": "8961852549/1250"
       },
       {
         "args": {
-          "a": "-119.81",
-          "b": "-2775.67",
-          "c": "5069.57"
+          "width": "2363.45",
+          "height": "-4676.91"
         },
-        "expected": "217409/300"
+        "expected": "-22107285879/2000"
       },
       {
         "args": {
-          "a": "3959.36",
-          "b": "7482.67",
-          "c": "-5497.22"
+          "width": "600.20",
+          "height": "-9672.45"
         },
-        "expected": "594481/300"
+        "expected": "-580540449/100"
       }
     ],
-    "examined": 15345,
-    "states": 6008,
-    "cost": 7
+    "examined": 13,
+    "states": 11,
+    "cost": 3
   },
   "programCandidate": {
-    "task": "mean",
+    "task": "rectangle",
     "expression": [
-      "div",
+      "mul",
       [
-        "add",
-        [
-          "add",
-          [
-            "var",
-            "a"
-          ],
-          [
-            "var",
-            "b"
-          ]
-        ],
-        [
-          "var",
-          "c"
-        ]
+        "var",
+        "width"
       ],
       [
-        "const",
-        "3"
+        "var",
+        "height"
       ]
     ],
     "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
   },
   "candidateOrigin": "local_enumerative_synthesis",
-  "frozenHash": "db9b081a97100af658fc260d1375fa76d62a473e3541108ae45a1b93b50e2079",
+  "frozenHash": "88b1de50a357b50d9c57c2011baf03531879b930708cf43da2f2d5295ea3af1d",
   "knowledgeEvidence": {
     "protocol": "PINF-SOURCE-MATCH-1",
     "verifiedCards": [
@@ -128,9 +165,9 @@
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
         "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-23T23:28:37.288825+00:00",
+        "checkedAt": "2026-12-24T06:39:50.511345+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-        "sourceHash": "894107c46fd013f580fdc324e7c86d3273c9dfb4e43f9b2a446235e11f3066bb"
+        "sourceHash": "7a30d83a22d9c3079c372dc7c832b5de7739bdd20152ce246db5965658534f6e"
       },
       {
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -138,608 +175,599 @@
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
         "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-23T23:28:37.448722+00:00",
+        "checkedAt": "2026-12-24T06:39:50.852763+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-        "sourceHash": "b41a8d5fcc2b5e85769fb3a696820ae58fe1038273e379a2157ff60f1508d86e"
+        "sourceHash": "4d16cb6028acfebc8fd0cbf03581041ff61d4405c9ef0e7d5eb284514aed2d4a"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37768",
+        "title": "(Why) Are AI Models Dishonest?",
+        "excerpt": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt in",
+        "excerptHash": "59d50dc3078e1e91c2c1506024542ab8f918d442dbfffea6effc5e25b24582c8",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T06:39:51.042204+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37838",
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "excerpt": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through ",
+        "excerptHash": "1bba3ba73901143107dafe08f3cdb79079fe54466612d5b4f245c3eb9d774aa3",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T06:39:51.043062+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37840",
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "excerpt": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each org",
+        "excerptHash": "1504181239ee8d71f4ee61debe2205615ae3e88eb0a8201c918f7b8fe9cccc7c",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T06:39:51.043670+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37875",
+        "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+        "excerpt": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for compute",
+        "excerptHash": "81ec82590ac044a55413dd41bb63bfdff2392406d868b687098370c1ab273b40",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T06:39:51.044247+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37879",
+        "title": "Rethinking Abstraction in AI",
+        "excerpt": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of mode",
+        "excerptHash": "fa3bbd9a1cdba522c55b54fd4c94652d0985570ab7bbf960aa5a5e3c0abdedfa",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T06:39:51.044836+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.37882",
+        "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+        "excerpt": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structu",
+        "excerptHash": "8e5cbd0993d20bae7e7467ecd3ce2a3d00cace482a01f7a8b4b16f451b566ea8",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-24T06:39:51.045414+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "4eccb1de1f52b6258aac6c24632bb896e319cfaa116219a3a103888a8c29ce53"
       }
     ],
     "rejected": [],
-    "failures": [
-      {
-        "url": "https://rss.arxiv.org/rss/cs.AI",
-        "error": "ValueError"
-      }
-    ]
+    "failures": []
   },
   "programEvidence": {
     "protocol": "PINF-PROGRAM-TEST-1",
-    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
-    "seed": 89558222022403,
+    "candidateHash": "324b15105b3461574070689c61898ed3a741dcd0c3126a48e004878893c9184f",
+    "seed": 202259783711365,
     "cases": [
       {
         "args": {
-          "a": "0",
-          "b": "0",
-          "c": "0"
+          "width": "0",
+          "height": "0"
         },
         "expected": "0",
         "reply": "0"
       },
       {
         "args": {
-          "a": "1",
-          "b": "1",
-          "c": "1"
+          "width": "1",
+          "height": "1"
         },
         "expected": "1",
         "reply": "1"
       },
       {
         "args": {
-          "a": "-1",
-          "b": "-1",
-          "c": "-1"
+          "width": "-1",
+          "height": "-1"
         },
-        "expected": "-1",
-        "reply": "-1"
+        "expected": "1",
+        "reply": "1"
       },
       {
         "args": {
-          "a": "2732.49",
-          "b": "5444.98",
-          "c": "2435.29"
+          "width": "-2470.11",
+          "height": "-9383.85"
         },
-        "expected": "265319/75",
-        "reply": "265319/75"
+        "expected": "46358283447/2000",
+        "reply": "46358283447/2000"
       },
       {
         "args": {
-          "a": "-4216.87",
-          "b": "6952.49",
-          "c": "-7727.23"
+          "width": "-8461.12",
+          "height": "-5820.40"
         },
-        "expected": "-166387/100",
-        "reply": "-166387/100"
+        "expected": "6155887856/125",
+        "reply": "6155887856/125"
       },
       {
         "args": {
-          "a": "-1090.32",
-          "b": "-4838.90",
-          "c": "9876.41"
+          "width": "9409.27",
+          "height": "-9122.59"
         },
-        "expected": "131573/100",
-        "reply": "131573/100"
+        "expected": "-858369124093/10000",
+        "reply": "-858369124093/10000"
       },
       {
         "args": {
-          "a": "-3255.64",
-          "b": "-516.40",
-          "c": "-8282.69"
+          "width": "7498.96",
+          "height": "162.58"
         },
-        "expected": "-1205473/300",
-        "reply": "-1205473/300"
+        "expected": "761988073/625",
+        "reply": "761988073/625"
       },
       {
         "args": {
-          "a": "-1199.52",
-          "b": "-2979.20",
-          "c": "-3009.82"
+          "width": "-8145.95",
+          "height": "1713.32"
         },
-        "expected": "-119809/50",
-        "reply": "-119809/50"
+        "expected": "-6978309527/500",
+        "reply": "-6978309527/500"
       },
       {
         "args": {
-          "a": "4343.96",
-          "b": "8159.16",
-          "c": "2008.45"
+          "width": "7875.92",
+          "height": "-1319.47"
         },
-        "expected": "483719/100",
-        "reply": "483719/100"
+        "expected": "-12990050203/1250",
+        "reply": "-12990050203/1250"
       },
       {
         "args": {
-          "a": "8724.88",
-          "b": "-2037.79",
-          "c": "5258.95"
+          "width": "-8997.85",
+          "height": "3714.96"
         },
-        "expected": "298651/75",
-        "reply": "298651/75"
+        "expected": "-8356663209/250",
+        "reply": "-8356663209/250"
       },
       {
         "args": {
-          "a": "-7754.66",
-          "b": "-9501.08",
-          "c": "12.56"
+          "width": "-1891.45",
+          "height": "-2770.25"
         },
-        "expected": "-862159/150",
-        "reply": "-862159/150"
+        "expected": "419183149/80",
+        "reply": "419183149/80"
       },
       {
         "args": {
-          "a": "9876.26",
-          "b": "-8209.42",
-          "c": "-4808.26"
+          "width": "-425.30",
+          "height": "-9886.22"
         },
-        "expected": "-52357/50",
-        "reply": "-52357/50"
+        "expected": "2102304683/500",
+        "reply": "2102304683/500"
       },
       {
         "args": {
-          "a": "-420.86",
-          "b": "8807.64",
-          "c": "5046.93"
+          "width": "2413.82",
+          "height": "-4569.15"
         },
-        "expected": "1343371/300",
-        "reply": "1343371/300"
+        "expected": "-11029105653/1000",
+        "reply": "-11029105653/1000"
       },
       {
         "args": {
-          "a": "9318.56",
-          "b": "7362.77",
-          "c": "1031.53"
+          "width": "1372.61",
+          "height": "-8371.80"
         },
-        "expected": "885643/150",
-        "reply": "885643/150"
+        "expected": "-5745608199/500",
+        "reply": "-5745608199/500"
       },
       {
         "args": {
-          "a": "9147.81",
-          "b": "-3307.88",
-          "c": "-9843.51"
+          "width": "-313.92",
+          "height": "-8166.63"
         },
-        "expected": "-200179/150",
-        "reply": "-200179/150"
+        "expected": "1602292806/625",
+        "reply": "1602292806/625"
       },
       {
         "args": {
-          "a": "7251.50",
-          "b": "4918.56",
-          "c": "-9997.96"
+          "width": "-9832.64",
+          "height": "2441.46"
         },
-        "expected": "21721/30",
-        "reply": "21721/30"
+        "expected": "-15003748284/625",
+        "reply": "-15003748284/625"
       },
       {
         "args": {
-          "a": "-8452.67",
-          "b": "-3835.33",
-          "c": "6728.41"
+          "width": "-6524.67",
+          "height": "-7336.01"
         },
-        "expected": "-555959/300",
-        "reply": "-555959/300"
+        "expected": "478650443667/10000",
+        "reply": "478650443667/10000"
       },
       {
         "args": {
-          "a": "8715.05",
-          "b": "-9161.56",
-          "c": "-3957.99"
+          "width": "6395.17",
+          "height": "-1335.30"
         },
-        "expected": "-8809/6",
-        "reply": "-8809/6"
+        "expected": "-8539470501/1000",
+        "reply": "-8539470501/1000"
       },
       {
         "args": {
-          "a": "-1049.74",
-          "b": "3185.98",
-          "c": "6380.66"
+          "width": "-167.03",
+          "height": "-7393.61"
         },
-        "expected": "85169/30",
-        "reply": "85169/30"
+        "expected": "12349546783/10000",
+        "reply": "12349546783/10000"
       },
       {
         "args": {
-          "a": "5879.31",
-          "b": "8639.88",
-          "c": "8484.97"
+          "width": "4756.38",
+          "height": "-9309.62"
         },
-        "expected": "575104/75",
-        "reply": "575104/75"
+        "expected": "-110700225939/2500",
+        "reply": "-110700225939/2500"
       },
       {
         "args": {
-          "a": "1624.83",
-          "b": "1179.02",
-          "c": "4168.80"
+          "width": "-2074.19",
+          "height": "-3040.19"
         },
-        "expected": "139453/60",
-        "reply": "139453/60"
+        "expected": "63059316961/10000",
+        "reply": "63059316961/10000"
       },
       {
         "args": {
-          "a": "-8888.67",
-          "b": "-230.03",
-          "c": "-6207.60"
+          "width": "6982.18",
+          "height": "5728.95"
         },
-        "expected": "-153263/30",
-        "reply": "-153263/30"
+        "expected": "40000560111/1000",
+        "reply": "40000560111/1000"
       },
       {
         "args": {
-          "a": "-5917.82",
-          "b": "-2376.44",
-          "c": "-3168.75"
+          "width": "4401.17",
+          "height": "1365.23"
         },
-        "expected": "-1146301/300",
-        "reply": "-1146301/300"
+        "expected": "60086093191/10000",
+        "reply": "60086093191/10000"
       },
       {
         "args": {
-          "a": "-5117.65",
-          "b": "7115.93",
-          "c": "208.37"
+          "width": "4146.09",
+          "height": "-6219.00"
         },
-        "expected": "14711/20",
-        "reply": "14711/20"
+        "expected": "-2578453371/100",
+        "reply": "-2578453371/100"
       },
       {
         "args": {
-          "a": "7051.29",
-          "b": "-6442.02",
-          "c": "-8762.82"
+          "width": "8448.34",
+          "height": "932.40"
         },
-        "expected": "-54357/20",
-        "reply": "-54357/20"
+        "expected": "984654027/125",
+        "reply": "984654027/125"
       },
       {
         "args": {
-          "a": "-547.33",
-          "b": "-4947.75",
-          "c": "-3209.21"
+          "width": "8308.78",
+          "height": "5300.06"
         },
-        "expected": "-290143/100",
-        "reply": "-290143/100"
+        "expected": "110092581317/2500",
+        "reply": "110092581317/2500"
       },
       {
         "args": {
-          "a": "-7314.19",
-          "b": "6349.02",
-          "c": "-2060.95"
+          "width": "1377.81",
+          "height": "-60.73"
         },
-        "expected": "-75653/75",
-        "reply": "-75653/75"
+        "expected": "-836744013/10000",
+        "reply": "-836744013/10000"
       },
       {
         "args": {
-          "a": "-5693.04",
-          "b": "-231.72",
-          "c": "-2234.39"
+          "width": "3568.69",
+          "height": "6804.17"
         },
-        "expected": "-163183/60",
-        "reply": "-163183/60"
+        "expected": "242819734373/10000",
+        "reply": "242819734373/10000"
       },
       {
         "args": {
-          "a": "2161.98",
-          "b": "2564.67",
-          "c": "2740.31"
+          "width": "-1041.43",
+          "height": "-1491.05"
         },
-        "expected": "186674/75",
-        "reply": "186674/75"
+        "expected": "3105648403/2000",
+        "reply": "3105648403/2000"
       },
       {
         "args": {
-          "a": "-9847.78",
-          "b": "-352.61",
-          "c": "-4530.45"
+          "width": "1655.22",
+          "height": "2315.77"
         },
-        "expected": "-122757/25",
-        "reply": "-122757/25"
+        "expected": "19165544097/5000",
+        "reply": "19165544097/5000"
       },
       {
         "args": {
-          "a": "1964.58",
-          "b": "9969.96",
-          "c": "-4893.50"
+          "width": "5295.05",
+          "height": "-9282.62"
         },
-        "expected": "176026/75",
-        "reply": "176026/75"
+        "expected": "-49151937031/1000",
+        "reply": "-49151937031/1000"
       },
       {
         "args": {
-          "a": "1820.72",
-          "b": "4405.82",
-          "c": "-8847.13"
+          "width": "-8162.63",
+          "height": "2268.18"
         },
-        "expected": "-87353/100",
-        "reply": "-87353/100"
+        "expected": "-92571570567/5000",
+        "reply": "-92571570567/5000"
       },
       {
         "args": {
-          "a": "9670.08",
-          "b": "-7894.28",
-          "c": "-6651.09"
+          "width": "8087.33",
+          "height": "9239.16"
         },
-        "expected": "-487529/300",
-        "reply": "-487529/300"
+        "expected": "186800339607/2500",
+        "reply": "186800339607/2500"
       },
       {
         "args": {
-          "a": "-3999.71",
-          "b": "1137.16",
-          "c": "-8426.23"
+          "width": "-9756.51",
+          "height": "9748.86"
         },
-        "expected": "-564439/150",
-        "reply": "-564439/150"
+        "expected": "-475574250393/5000",
+        "reply": "-475574250393/5000"
       },
       {
         "args": {
-          "a": "162.94",
-          "b": "-2049.73",
-          "c": "-3026.88"
+          "width": "-3877.14",
+          "height": "-974.20"
         },
-        "expected": "-163789/100",
-        "reply": "-163789/100"
+        "expected": "944277447/250",
+        "reply": "944277447/250"
       },
       {
         "args": {
-          "a": "6812.85",
-          "b": "-3398.70",
-          "c": "997.57"
+          "width": "-1571.70",
+          "height": "-9212.24"
         },
-        "expected": "110293/75",
-        "reply": "110293/75"
+        "expected": "1809859701/125",
+        "reply": "1809859701/125"
       },
       {
         "args": {
-          "a": "6354.70",
-          "b": "-6483.12",
-          "c": "9060.71"
+          "width": "-9088.44",
+          "height": "2098.58"
         },
-        "expected": "297743/100",
-        "reply": "297743/100"
+        "expected": "-23841023019/1250",
+        "reply": "-23841023019/1250"
       },
       {
         "args": {
-          "a": "-1292.09",
-          "b": "1271.49",
-          "c": "-5459.19"
+          "width": "7319.69",
+          "height": "6542.26"
         },
-        "expected": "-547979/300",
-        "reply": "-547979/300"
+        "expected": "239436575497/5000",
+        "reply": "239436575497/5000"
       },
       {
         "args": {
-          "a": "-5469.79",
-          "b": "7050.81",
-          "c": "-3114.58"
+          "width": "-5410.30",
+          "height": "-8776.31"
         },
-        "expected": "-38339/75",
-        "reply": "-38339/75"
+        "expected": "47482469993/1000",
+        "reply": "47482469993/1000"
       },
       {
         "args": {
-          "a": "4572.80",
-          "b": "-3322.79",
-          "c": "6179.88"
+          "width": "1002.93",
+          "height": "7779.30"
         },
-        "expected": "247663/100",
-        "reply": "247663/100"
+        "expected": "7802093349/1000",
+        "reply": "7802093349/1000"
       },
       {
         "args": {
-          "a": "2467.26",
-          "b": "-6475.83",
-          "c": "6626.77"
+          "width": "-3943.84",
+          "height": "2774.08"
         },
-        "expected": "13091/15",
-        "reply": "13091/15"
+        "expected": "-6837829792/625",
+        "reply": "-6837829792/625"
       },
       {
         "args": {
-          "a": "1568.22",
-          "b": "6960.55",
-          "c": "2439.39"
+          "width": "9156.90",
+          "height": "-7624.47"
         },
-        "expected": "274204/75",
-        "reply": "274204/75"
+        "expected": "-69816509343/1000",
+        "reply": "-69816509343/1000"
       },
       {
         "args": {
-          "a": "1023.48",
-          "b": "-4781.31",
-          "c": "-4966.44"
+          "width": "9195.28",
+          "height": "2702.52"
         },
-        "expected": "-290809/100",
-        "reply": "-290809/100"
+        "expected": "15531517566/625",
+        "reply": "15531517566/625"
       },
       {
         "args": {
-          "a": "6571.70",
-          "b": "4404.45",
-          "c": "1245.38"
+          "width": "-8997.54",
+          "height": "1325.77"
         },
-        "expected": "1222153/300",
-        "reply": "1222153/300"
+        "expected": "-59643343029/5000",
+        "reply": "-59643343029/5000"
       },
       {
         "args": {
-          "a": "7261.86",
-          "b": "9505.31",
-          "c": "-1280.01"
+          "width": "-3272.27",
+          "height": "-6800.12"
         },
-        "expected": "387179/75",
-        "reply": "387179/75"
+        "expected": "55629571681/2500",
+        "reply": "55629571681/2500"
       },
       {
         "args": {
-          "a": "-6346.20",
-          "b": "-463.04",
-          "c": "-5712.37"
+          "width": "-59.60",
+          "height": "3538.04"
         },
-        "expected": "-417387/100",
-        "reply": "-417387/100"
+        "expected": "-26358398/125",
+        "reply": "-26358398/125"
       },
       {
         "args": {
-          "a": "-5659.52",
-          "b": "-4977.01",
-          "c": "-2969.49"
+          "width": "2866.94",
+          "height": "-2925.95"
         },
-        "expected": "-226767/50",
-        "reply": "-226767/50"
+        "expected": "-8388523093/1000",
+        "reply": "-8388523093/1000"
       },
       {
         "args": {
-          "a": "-1739.72",
-          "b": "4071.41",
-          "c": "-9157.48"
+          "width": "9627.82",
+          "height": "-616.74"
         },
-        "expected": "-682579/300",
-        "reply": "-682579/300"
+        "expected": "-14844654267/2500",
+        "reply": "-14844654267/2500"
       },
       {
         "args": {
-          "a": "8452.96",
-          "b": "-6085.19",
-          "c": "9727.35"
+          "width": "-9768.99",
+          "height": "-4439.07"
         },
-        "expected": "302378/75",
-        "reply": "302378/75"
+        "expected": "433652304393/10000",
+        "reply": "433652304393/10000"
       },
       {
         "args": {
-          "a": "9025.39",
-          "b": "-627.23",
-          "c": "-6399.27"
+          "width": "5641.16",
+          "height": "-6061.27"
         },
-        "expected": "199889/300",
-        "reply": "199889/300"
+        "expected": "-85481484683/2500",
+        "reply": "-85481484683/2500"
       },
       {
         "args": {
-          "a": "-8750.98",
-          "b": "-6787.74",
-          "c": "2716.87"
+          "width": "1727.94",
+          "height": "5722.58"
         },
-        "expected": "-85479/20",
-        "reply": "-85479/20"
+        "expected": "24720687213/2500",
+        "reply": "24720687213/2500"
       },
       {
         "args": {
-          "a": "4509.94",
-          "b": "115.27",
-          "c": "-5755.89"
+          "width": "2641.65",
+          "height": "3340.80"
         },
-        "expected": "-28267/75",
-        "reply": "-28267/75"
+        "expected": "220630608/25",
+        "reply": "220630608/25"
       },
       {
         "args": {
-          "a": "-1494.09",
-          "b": "-4970.80",
-          "c": "-1019.34"
+          "width": "4237.61",
+          "height": "-408.51"
         },
-        "expected": "-748423/300",
-        "reply": "-748423/300"
+        "expected": "-17311060611/10000",
+        "reply": "-17311060611/10000"
       },
       {
         "args": {
-          "a": "3783.89",
-          "b": "-5132.16",
-          "c": "8255.56"
+          "width": "-6530.04",
+          "height": "-8900.93"
         },
-        "expected": "230243/100",
-        "reply": "230243/100"
+        "expected": "145308572343/2500",
+        "reply": "145308572343/2500"
       },
       {
         "args": {
-          "a": "-3492.26",
-          "b": "-8902.48",
-          "c": "9257.24"
+          "width": "7380.15",
+          "height": "6345.33"
         },
-        "expected": "-6275/6",
-        "reply": "-6275/6"
+        "expected": "93658974399/2000",
+        "reply": "93658974399/2000"
       },
       {
         "args": {
-          "a": "3923.33",
-          "b": "598.51",
-          "c": "-5515.58"
+          "width": "8901.97",
+          "height": "379.68"
         },
-        "expected": "-49687/150",
-        "reply": "-49687/150"
+        "expected": "2112437481/625",
+        "reply": "2112437481/625"
       },
       {
         "args": {
-          "a": "-1850.42",
-          "b": "-5275.45",
-          "c": "-2078.63"
+          "width": "8253.58",
+          "height": "-5945.63"
         },
-        "expected": "-18409/6",
-        "reply": "-18409/6"
+        "expected": "-245363664277/5000",
+        "reply": "-245363664277/5000"
       },
       {
         "args": {
-          "a": "-1839.47",
-          "b": "-6463.27",
-          "c": "-4371.57"
+          "width": "-8379.45",
+          "height": "3456.99"
         },
-        "expected": "-422477/100",
-        "reply": "-422477/100"
+        "expected": "-57935349711/2000",
+        "reply": "-57935349711/2000"
       },
       {
         "args": {
-          "a": "137.48",
-          "b": "-7251.75",
-          "c": "7125.16"
+          "width": "-4659.02",
+          "height": "-7216.16"
         },
-        "expected": "363/100",
-        "reply": "363/100"
+        "expected": "21012646102/625",
+        "reply": "21012646102/625"
       },
       {
         "args": {
-          "a": "-9710.04",
-          "b": "-442.32",
-          "c": "-3817.56"
+          "width": "-2474.34",
+          "height": "-3407.52"
         },
-        "expected": "-116416/25",
-        "reply": "-116416/25"
+        "expected": "5269601898/625",
+        "reply": "5269601898/625"
       },
       {
         "args": {
-          "a": "-129.19",
-          "b": "-9944.16",
-          "c": "1764.76"
+          "width": "896.84",
+          "height": "-2764.26"
         },
-        "expected": "-276953/100",
-        "reply": "-276953/100"
+        "expected": "-3098873673/1250",
+        "reply": "-3098873673/1250"
       },
       {
         "args": {
-          "a": "9515.15",
-          "b": "-254.12",
-          "c": "-8217.55"
+          "width": "-1051.48",
+          "height": "5477.87"
         },
-        "expected": "26087/75",
-        "reply": "26087/75"
+        "expected": "-14399676869/2500",
+        "reply": "-14399676869/2500"
       },
       {
         "args": {
-          "a": "-8139.68",
-          "b": "-4301.66",
-          "c": "1373.60"
+          "width": "3158.57",
+          "height": "-9662.04"
         },
-        "expected": "-553387/150",
-        "reply": "-553387/150"
+        "expected": "-76295574207/2500",
+        "reply": "-76295574207/2500"
       },
       {
         "args": {
-          "a": "5789.07",
-          "b": "-8006.22",
-          "c": "832.52"
+          "width": "5109.27",
+          "height": "7431.18"
         },
-        "expected": "-138463/300",
-        "reply": "-138463/300"
+        "expected": "189839525193/5000",
+        "reply": "189839525193/5000"
       }
     ],
-    "nodes": 7,
+    "nodes": 3,
     "passed": true
   },
   "validationCompleted": true,
   "decisions": {
-    "knowledge": "NO_CHANGE",
+    "knowledge": "ADOPT",
     "programs": "NO_GAIN"
   },
-  "recordHash": "f096a0958a7932ca68cd5dc079e2145166bf1a015b77add9d70f5e061cf612d9"
+  "recordHash": "5d0adf4e79aebe30009af01659926d01df91636b96fda93c3e58ec7f418dbce8"
 }
