@@ -1,8 +1,8 @@
 {
   "schema": "PINF-RESEARCH-2",
-  "at": "2026-12-25T18:57:52.876997+00:00",
+  "at": "2026-12-26T06:34:14.455247+00:00",
   "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
-  "runId": "51832776678",
+  "runId": "51909865838",
   "parents": {
     "knowledge": "8f87e42959accfe2b7c553ea492735bbd2a99181f10e70fe54274dbf5f15420f",
     "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
@@ -14,9 +14,9 @@
       "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
       "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.505324+00:00",
+      "checkedAt": "2026-12-26T06:34:14.194633+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-      "sourceHash": "340f05737ac59f24a906c8b8e67759fc1f2c07350129ed74edb19f7cf0c0528d"
+      "sourceHash": "14cb7b2007873f4d811c5c7fadfdcf6f2e3723ce2c60bcda44328f82d84ffb06"
     },
     {
       "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -24,73 +24,13 @@
       "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
       "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
       "kind": "official_document_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.763424+00:00",
+      "checkedAt": "2026-12-26T06:34:14.370867+00:00",
       "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-      "sourceHash": "f661482622f5dd130e78849a23840c96a69b036f7bfa3ae990c8dadf09abc880"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.39780",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "excerpt": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied ",
-      "excerptHash": "3b03fe75f81337904d9f456337de161e6ea48f3c5847a52054d9183318819d34",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.872181+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.39815",
-      "title": "Safe Automated Research",
-      "excerpt": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through ",
-      "excerptHash": "682ceefe91cdeac1a6fea5f440b6114c34c8128a779a20ad08dc24e48fd5edfb",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.872952+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.39824",
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "excerpt": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to th",
-      "excerptHash": "e75b25e3c9b303a93a6c48acc4733a45d8cb862ef9fd01c91058d6db1cac1441",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.873655+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.39826",
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "excerpt": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation,",
-      "excerptHash": "1f3f6fb93cc2f873d06ff1e6471f0bb7bfcdcd264c882cd5b81ec92c0ba63c89",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.874360+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.39836",
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "excerpt": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional fo",
-      "excerptHash": "2042bf81821cb54064cf9e3c14b3f671a2b4d8ae1b2476143b2254297f1463ee",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.875065+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.39837",
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "excerpt": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogat",
-      "excerptHash": "308a93948b0021aa64e6ad6312bf54ac3f5e98c9f0f1dfc3ad08a4226033eaeb",
-      "kind": "abstract_excerpt",
-      "checkedAt": "2026-12-25T18:57:52.875762+00:00",
-      "source": "https://rss.arxiv.org/rss/cs.AI",
-      "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
+      "sourceHash": "5b0ee4ecc7ca0d48115361ae8ce66b123e48c0c948d61b2b7b197c27c1d828f9"
     }
   ],
   "sourceFailures": [],
-  "task": "mean",
+  "task": "rectangle",
   "privateDataUsed": false,
   "generationAttempts": [
     {
@@ -104,76 +44,58 @@
   ],
   "programFailure": "UPSTREAM_BUSY",
   "synthesis": {
-    "trainingSeed": 244251097354762,
+    "trainingSeed": 86190850839258,
     "trainingExamples": [
       {
         "args": {
-          "a": "4541.03",
-          "b": "8716.56",
-          "c": "-2789.00"
+          "width": "-2311.06",
+          "height": "-2810.92"
         },
-        "expected": "348953/100"
+        "expected": "8120255969/1250"
       },
       {
         "args": {
-          "a": "46.72",
-          "b": "3658.91",
-          "c": "5622.03"
+          "width": "-8272.85",
+          "height": "-2124.05"
         },
-        "expected": "155461/50"
+        "expected": "7028778817/400"
       },
       {
         "args": {
-          "a": "3381.44",
-          "b": "2247.35",
-          "c": "-7153.05"
+          "width": "4373.42",
+          "height": "6433.47"
         },
-        "expected": "-76213/150"
+        "expected": "140681331837/5000"
       },
       {
         "args": {
-          "a": "-7145.69",
-          "b": "-9841.46",
-          "c": "-3040.55"
+          "width": "-1739.03",
+          "height": "5451.89"
         },
-        "expected": "-66759/10"
+        "expected": "-94810002667/10000"
       }
     ],
-    "examined": 15345,
-    "states": 6008,
-    "cost": 7
+    "examined": 13,
+    "states": 11,
+    "cost": 3
   },
   "programCandidate": {
-    "task": "mean",
+    "task": "rectangle",
     "expression": [
-      "div",
+      "mul",
       [
-        "add",
-        [
-          "add",
-          [
-            "var",
-            "a"
-          ],
-          [
-            "var",
-            "b"
-          ]
-        ],
-        [
-          "var",
-          "c"
-        ]
+        "var",
+        "width"
       ],
       [
-        "const",
-        "3"
+        "var",
+        "height"
       ]
     ],
     "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
   },
   "candidateOrigin": "local_enumerative_synthesis",
-  "frozenHash": "ce9d18add431d6cc2ef9d1f0c643e20613004a2b9d9ea4d7d8e65278d880e722",
+  "frozenHash": "0d2ad26e3138982d2073cf6fa4c7cbd8f1023f09bb8783c4fe00ab332b313c19",
   "knowledgeEvidence": {
     "protocol": "PINF-SOURCE-MATCH-1",
     "verifiedCards": [
@@ -183,9 +105,9 @@
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
         "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.505324+00:00",
+        "checkedAt": "2026-12-26T06:34:14.194633+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
-        "sourceHash": "340f05737ac59f24a906c8b8e67759fc1f2c07350129ed74edb19f7cf0c0528d"
+        "sourceHash": "14cb7b2007873f4d811c5c7fadfdcf6f2e3723ce2c60bcda44328f82d84ffb06"
       },
       {
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
@@ -193,69 +115,9 @@
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
         "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
         "kind": "official_document_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.763424+00:00",
+        "checkedAt": "2026-12-26T06:34:14.370867+00:00",
         "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
-        "sourceHash": "f661482622f5dd130e78849a23840c96a69b036f7bfa3ae990c8dadf09abc880"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.39780",
-        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-        "excerpt": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied ",
-        "excerptHash": "3b03fe75f81337904d9f456337de161e6ea48f3c5847a52054d9183318819d34",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.872181+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.39815",
-        "title": "Safe Automated Research",
-        "excerpt": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through ",
-        "excerptHash": "682ceefe91cdeac1a6fea5f440b6114c34c8128a779a20ad08dc24e48fd5edfb",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.872952+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.39824",
-        "title": "Design and Analysis of Nano Medical Foundation Models",
-        "excerpt": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to th",
-        "excerptHash": "e75b25e3c9b303a93a6c48acc4733a45d8cb862ef9fd01c91058d6db1cac1441",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.873655+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.39826",
-        "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-        "excerpt": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation,",
-        "excerptHash": "1f3f6fb93cc2f873d06ff1e6471f0bb7bfcdcd264c882cd5b81ec92c0ba63c89",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.874360+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.39836",
-        "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-        "excerpt": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional fo",
-        "excerptHash": "2042bf81821cb54064cf9e3c14b3f671a2b4d8ae1b2476143b2254297f1463ee",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.875065+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
-      },
-      {
-        "url": "https://arxiv.org/abs/2612.39837",
-        "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-        "excerpt": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogat",
-        "excerptHash": "308a93948b0021aa64e6ad6312bf54ac3f5e98c9f0f1dfc3ad08a4226033eaeb",
-        "kind": "abstract_excerpt",
-        "checkedAt": "2026-12-25T18:57:52.875762+00:00",
-        "source": "https://rss.arxiv.org/rss/cs.AI",
-        "sourceHash": "acbae624f880aa27c966c9ecf94160ad6f693b00f7ce062aee916a209fe9e9e5"
+        "sourceHash": "5b0ee4ecc7ca0d48115361ae8ce66b123e48c0c948d61b2b7b197c27c1d828f9"
       }
     ],
     "rejected": [],
@@ -263,587 +125,523 @@
   },
   "programEvidence": {
     "protocol": "PINF-PROGRAM-TEST-1",
-    "candidateHash": "5b29df32de3ef5f6f03e428b5388d189f4b0c818561ad9e1f14ef2d162680a0f",
-    "seed": 2336432313501,
+    "candidateHash": "324b15105b3461574070689c61898ed3a741dcd0c3126a48e004878893c9184f",
+    "seed": 187141777504407,
     "cases": [
       {
         "args": {
-          "a": "0",
-          "b": "0",
-          "c": "0"
+          "width": "0",
+          "height": "0"
         },
         "expected": "0",
         "reply": "0"
       },
       {
         "args": {
-          "a": "1",
-          "b": "1",
-          "c": "1"
+          "width": "1",
+          "height": "1"
         },
         "expected": "1",
         "reply": "1"
       },
       {
         "args": {
-          "a": "-1",
-          "b": "-1",
-          "c": "-1"
+          "width": "-1",
+          "height": "-1"
         },
-        "expected": "-1",
-        "reply": "-1"
+        "expected": "1",
+        "reply": "1"
       },
       {
         "args": {
-          "a": "-5770.04",
-          "b": "-8874.20",
-          "c": "-5445.87"
+          "width": "3220.36",
+          "height": "5719.48"
         },
-        "expected": "-2009011/300",
-        "reply": "-2009011/300"
+        "expected": "11511740383/625",
+        "reply": "11511740383/625"
       },
       {
         "args": {
-          "a": "-760.16",
-          "b": "3626.69",
-          "c": "4563.83"
+          "width": "1182.00",
+          "height": "-2208.92"
         },
-        "expected": "185759/75",
-        "reply": "185759/75"
+        "expected": "-65273586/25",
+        "reply": "-65273586/25"
       },
       {
         "args": {
-          "a": "1500.99",
-          "b": "-1427.71",
-          "c": "9466.49"
+          "width": "-2792.90",
+          "height": "-7710.16"
         },
-        "expected": "953977/300",
-        "reply": "953977/300"
+        "expected": "2691713233/125",
+        "reply": "2691713233/125"
       },
       {
         "args": {
-          "a": "473.17",
-          "b": "9076.07",
-          "c": "7230.60"
+          "width": "8381.13",
+          "height": "-3840.01"
         },
-        "expected": "139832/25",
-        "reply": "139832/25"
+        "expected": "-321836230113/10000",
+        "reply": "-321836230113/10000"
       },
       {
         "args": {
-          "a": "-1407.96",
-          "b": "5779.02",
-          "c": "2280.65"
+          "width": "-1821.93",
+          "height": "4880.96"
         },
-        "expected": "665171/300",
-        "reply": "665171/300"
+        "expected": "-5557979658/625",
+        "reply": "-5557979658/625"
       },
       {
         "args": {
-          "a": "4042.26",
-          "b": "9823.10",
-          "c": "-7163.55"
+          "width": "9204.88",
+          "height": "-4817.51"
         },
-        "expected": "670181/300",
-        "reply": "670181/300"
+        "expected": "-55430751811/1250",
+        "reply": "-55430751811/1250"
       },
       {
         "args": {
-          "a": "8472.97",
-          "b": "6868.39",
-          "c": "-5817.91"
+          "width": "8389.67",
+          "height": "8259.59"
         },
-        "expected": "190469/60",
-        "reply": "190469/60"
+        "expected": "692952344353/10000",
+        "reply": "692952344353/10000"
       },
       {
         "args": {
-          "a": "9688.03",
-          "b": "-8981.48",
-          "c": "-5136.90"
+          "width": "-7783.29",
+          "height": "-3335.76"
         },
-        "expected": "-88607/60",
-        "reply": "-88607/60"
+        "expected": "32453984313/1250",
+        "reply": "32453984313/1250"
       },
       {
         "args": {
-          "a": "-9004.72",
-          "b": "-9311.59",
-          "c": "-1987.78"
+          "width": "3138.73",
+          "height": "6430.83"
         },
-        "expected": "-676803/100",
-        "reply": "-676803/100"
+        "expected": "201846390459/10000",
+        "reply": "201846390459/10000"
       },
       {
         "args": {
-          "a": "-8596.29",
-          "b": "5764.19",
-          "c": "-57.91"
+          "width": "3345.09",
+          "height": "1535.15"
         },
-        "expected": "-289001/300",
-        "reply": "-289001/300"
+        "expected": "10270429827/2000",
+        "reply": "10270429827/2000"
       },
       {
         "args": {
-          "a": "5812.67",
-          "b": "-6411.20",
-          "c": "1975.54"
+          "width": "7157.99",
+          "height": "-7939.68"
         },
-        "expected": "137701/300",
-        "reply": "137701/300"
+        "expected": "-35520093777/625",
+        "reply": "-35520093777/625"
       },
       {
         "args": {
-          "a": "7126.66",
-          "b": "-909.72",
-          "c": "4894.87"
+          "width": "2161.05",
+          "height": "3765.54"
         },
-        "expected": "1111181/300",
-        "reply": "1111181/300"
+        "expected": "8137520217/1000",
+        "reply": "8137520217/1000"
       },
       {
         "args": {
-          "a": "-9616.94",
-          "b": "-8319.71",
-          "c": "-43.74"
+          "width": "-7817.97",
+          "height": "4511.73"
         },
-        "expected": "-1798039/300",
-        "reply": "-1798039/300"
+        "expected": "-352725697881/10000",
+        "reply": "-352725697881/10000"
       },
       {
         "args": {
-          "a": "-7237.99",
-          "b": "-4460.13",
-          "c": "1729.21"
+          "width": "-4579.47",
+          "height": "-7455.54"
         },
-        "expected": "-332297/100",
-        "reply": "-332297/100"
+        "expected": "170712108819/5000",
+        "reply": "170712108819/5000"
       },
       {
         "args": {
-          "a": "-6256.73",
-          "b": "-4853.53",
-          "c": "-228.58"
+          "width": "2788.78",
+          "height": "8662.51"
         },
-        "expected": "-283471/75",
-        "reply": "-283471/75"
+        "expected": "120789173189/5000",
+        "reply": "120789173189/5000"
       },
       {
         "args": {
-          "a": "3864.07",
-          "b": "3438.86",
-          "c": "5434.73"
+          "width": "4844.47",
+          "height": "-9447.02"
         },
-        "expected": "636883/150",
-        "reply": "636883/150"
+        "expected": "-228829024897/5000",
+        "reply": "-228829024897/5000"
       },
       {
         "args": {
-          "a": "9451.64",
-          "b": "-8271.55",
-          "c": "8863.12"
+          "width": "-9861.05",
+          "height": "9663.82"
         },
-        "expected": "1004321/300",
-        "reply": "1004321/300"
+        "expected": "-95295412211/1000",
+        "reply": "-95295412211/1000"
       },
       {
         "args": {
-          "a": "-7199.19",
-          "b": "-4998.64",
-          "c": "1906.69"
+          "width": "-3862.76",
+          "height": "-8646.56"
         },
-        "expected": "-171519/50",
-        "reply": "-171519/50"
+        "expected": "20874741316/625",
+        "reply": "20874741316/625"
       },
       {
         "args": {
-          "a": "-2186.92",
-          "b": "8413.55",
-          "c": "3766.99"
+          "width": "6945.37",
+          "height": "-4641.70"
         },
-        "expected": "499681/150",
-        "reply": "499681/150"
+        "expected": "-32238323929/1000",
+        "reply": "-32238323929/1000"
       },
       {
         "args": {
-          "a": "-2536.20",
-          "b": "2605.50",
-          "c": "-9241.05"
+          "width": "-6043.90",
+          "height": "-6596.27"
         },
-        "expected": "-12229/4",
-        "reply": "-12229/4"
+        "expected": "39867196253/1000",
+        "reply": "39867196253/1000"
       },
       {
         "args": {
-          "a": "7405.23",
-          "b": "5256.91",
-          "c": "-6173.93"
+          "width": "-1352.51",
+          "height": "-1348.16"
         },
-        "expected": "648821/300",
-        "reply": "648821/300"
+        "expected": "1139624926/625",
+        "reply": "1139624926/625"
       },
       {
         "args": {
-          "a": "1681.92",
-          "b": "6829.75",
-          "c": "7167.30"
+          "width": "4760.44",
+          "height": "7240.70"
         },
-        "expected": "1567897/300",
-        "reply": "1567897/300"
+        "expected": "8617229477/250",
+        "reply": "8617229477/250"
       },
       {
         "args": {
-          "a": "1569.84",
-          "b": "2434.70",
-          "c": "-4266.09"
+          "width": "-79.89",
+          "height": "-3300.84"
         },
-        "expected": "-5231/60",
-        "reply": "-5231/60"
+        "expected": "659260269/2500",
+        "reply": "659260269/2500"
       },
       {
         "args": {
-          "a": "7808.38",
-          "b": "7809.28",
-          "c": "-1018.71"
+          "width": "-2566.25",
+          "height": "-8749.45"
         },
-        "expected": "291979/60",
-        "reply": "291979/60"
+        "expected": "359252417/16",
+        "reply": "359252417/16"
       },
       {
         "args": {
-          "a": "9430.61",
-          "b": "-9403.34",
-          "c": "1094.28"
+          "width": "-5744.21",
+          "height": "2157.24"
         },
-        "expected": "7477/20",
-        "reply": "7477/20"
+        "expected": "-30979098951/2500",
+        "reply": "-30979098951/2500"
       },
       {
         "args": {
-          "a": "390.31",
-          "b": "-8480.58",
-          "c": "3991.12"
+          "width": "-5877.18",
+          "height": "-2970.01"
         },
-        "expected": "-81983/60",
-        "reply": "-81983/60"
+        "expected": "87276416859/5000",
+        "reply": "87276416859/5000"
       },
       {
         "args": {
-          "a": "-3350.27",
-          "b": "-9215.64",
-          "c": "2858.98"
+          "width": "8371.94",
+          "height": "8504.29"
         },
-        "expected": "-970693/300",
-        "reply": "-970693/300"
+        "expected": "355987028113/5000",
+        "reply": "355987028113/5000"
       },
       {
         "args": {
-          "a": "2272.75",
-          "b": "5289.16",
-          "c": "-5968.16"
+          "width": "-9106.95",
+          "height": "-4740.01"
         },
-        "expected": "2125/4",
-        "reply": "2125/4"
+        "expected": "86334068139/2000",
+        "reply": "86334068139/2000"
       },
       {
         "args": {
-          "a": "6371.26",
-          "b": "3098.42",
-          "c": "685.82"
+          "width": "6502.44",
+          "height": "-4427.44"
         },
-        "expected": "20311/6",
-        "reply": "20311/6"
+        "expected": "-17993226846/625",
+        "reply": "-17993226846/625"
       },
       {
         "args": {
-          "a": "-7984.41",
-          "b": "7112.89",
-          "c": "-2338.00"
+          "width": "-8769.17",
+          "height": "-3543.06"
         },
-        "expected": "-26746/25",
-        "reply": "-26746/25"
+        "expected": "155348477301/5000",
+        "reply": "155348477301/5000"
       },
       {
         "args": {
-          "a": "-7194.34",
-          "b": "4908.86",
-          "c": "3611.06"
+          "width": "4568.61",
+          "height": "-6805.27"
         },
-        "expected": "22093/50",
-        "reply": "22093/50"
+        "expected": "-310906245747/10000",
+        "reply": "-310906245747/10000"
       },
       {
         "args": {
-          "a": "-818.67",
-          "b": "-6829.74",
-          "c": "-4419.16"
+          "width": "-8806.39",
+          "height": "5893.49"
         },
-        "expected": "-1206757/300",
-        "reply": "-1206757/300"
+        "expected": "-519003714011/10000",
+        "reply": "-519003714011/10000"
       },
       {
         "args": {
-          "a": "-4300.62",
-          "b": "-9350.30",
-          "c": "-5881.30"
+          "width": "-3082.03",
+          "height": "-8913.93"
         },
-        "expected": "-325537/50",
-        "reply": "-325537/50"
+        "expected": "274729996779/10000",
+        "reply": "274729996779/10000"
       },
       {
         "args": {
-          "a": "7609.21",
-          "b": "-9201.03",
-          "c": "-1010.87"
+          "width": "-859.56",
+          "height": "-9973.44"
         },
-        "expected": "-260269/300",
-        "reply": "-260269/300"
+        "expected": "5357981304/625",
+        "reply": "5357981304/625"
       },
       {
         "args": {
-          "a": "-1361.48",
-          "b": "-630.07",
-          "c": "7843.27"
+          "width": "8700.03",
+          "height": "-1292.40"
         },
-        "expected": "146293/75",
-        "reply": "146293/75"
+        "expected": "-2810979693/250",
+        "reply": "-2810979693/250"
       },
       {
         "args": {
-          "a": "-5726.25",
-          "b": "-703.28",
-          "c": "3157.01"
+          "width": "-2698.25",
+          "height": "-9039.96"
         },
-        "expected": "-27271/25",
-        "reply": "-27271/25"
+        "expected": "2439207207/100",
+        "reply": "2439207207/100"
       },
       {
         "args": {
-          "a": "2699.75",
-          "b": "3304.73",
-          "c": "-7953.85"
+          "width": "9816.51",
+          "height": "217.59"
         },
-        "expected": "-64979/100",
-        "reply": "-64979/100"
+        "expected": "21359744109/10000",
+        "reply": "21359744109/10000"
       },
       {
         "args": {
-          "a": "-6136.61",
-          "b": "-1062.79",
-          "c": "2726.59"
+          "width": "3868.49",
+          "height": "-3072.01"
         },
-        "expected": "-447281/300",
-        "reply": "-447281/300"
+        "expected": "-118840399649/10000",
+        "reply": "-118840399649/10000"
       },
       {
         "args": {
-          "a": "-2008.91",
-          "b": "1359.12",
-          "c": "-238.35"
+          "width": "5062.73",
+          "height": "2266.87"
         },
-        "expected": "-44407/150",
-        "reply": "-44407/150"
+        "expected": "114765507551/10000",
+        "reply": "114765507551/10000"
       },
       {
         "args": {
-          "a": "-7013.60",
-          "b": "2105.95",
-          "c": "-3353.92"
+          "width": "5872.74",
+          "height": "6105.87"
         },
-        "expected": "-826157/300",
-        "reply": "-826157/300"
+        "expected": "179290934919/5000",
+        "reply": "179290934919/5000"
       },
       {
         "args": {
-          "a": "7601.58",
-          "b": "147.91",
-          "c": "-5709.95"
+          "width": "3039.88",
+          "height": "5072.56"
         },
-        "expected": "101977/150",
-        "reply": "101977/150"
+        "expected": "9637483558/625",
+        "reply": "9637483558/625"
       },
       {
         "args": {
-          "a": "6990.50",
-          "b": "6391.06",
-          "c": "-9890.13"
+          "width": "-3279.54",
+          "height": "-6366.46"
         },
-        "expected": "116381/100",
-        "reply": "116381/100"
+        "expected": "52197650571/2500",
+        "reply": "52197650571/2500"
       },
       {
         "args": {
-          "a": "2815.19",
-          "b": "969.04",
-          "c": "6189.27"
+          "width": "-7009.99",
+          "height": "2436.53"
         },
-        "expected": "6649/2",
-        "reply": "6649/2"
+        "expected": "-170800509347/10000",
+        "reply": "-170800509347/10000"
       },
       {
         "args": {
-          "a": "2211.53",
-          "b": "342.34",
-          "c": "-4238.64"
+          "width": "-9914.02",
+          "height": "8802.83"
         },
-        "expected": "-56159/100",
-        "reply": "-56159/100"
+        "expected": "-436357163383/5000",
+        "reply": "-436357163383/5000"
       },
       {
         "args": {
-          "a": "-5939.51",
-          "b": "-8860.57",
-          "c": "-4162.62"
+          "width": "-7580.55",
+          "height": "1291.08"
         },
-        "expected": "-63209/10",
-        "reply": "-63209/10"
+        "expected": "-4893548247/500",
+        "reply": "-4893548247/500"
       },
       {
         "args": {
-          "a": "-1612.07",
-          "b": "8615.09",
-          "c": "-7369.38"
+          "width": "6975.88",
+          "height": "-3973.12"
         },
-        "expected": "-3053/25",
-        "reply": "-3053/25"
+        "expected": "-17322505216/625",
+        "reply": "-17322505216/625"
       },
       {
         "args": {
-          "a": "-8729.15",
-          "b": "5868.18",
-          "c": "-3909.54"
+          "width": "6765.41",
+          "height": "-357.72"
         },
-        "expected": "-677051/300",
-        "reply": "-677051/300"
+        "expected": "-6050306163/2500",
+        "reply": "-6050306163/2500"
       },
       {
         "args": {
-          "a": "2380.54",
-          "b": "9198.91",
-          "c": "-1898.35"
+          "width": "-9815.66",
+          "height": "665.68"
         },
-        "expected": "96811/30",
-        "reply": "96811/30"
+        "expected": "-4083805343/625",
+        "reply": "-4083805343/625"
       },
       {
         "args": {
-          "a": "7974.30",
-          "b": "-6576.45",
-          "c": "-7770.96"
+          "width": "6193.45",
+          "height": "-862.39"
         },
-        "expected": "-212437/100",
-        "reply": "-212437/100"
+        "expected": "-10682338691/2000",
+        "reply": "-10682338691/2000"
       },
       {
         "args": {
-          "a": "-6341.19",
-          "b": "-3208.76",
-          "c": "-259.67"
+          "width": "5629.89",
+          "height": "-3982.44"
         },
-        "expected": "-490481/150",
-        "reply": "-490481/150"
+        "expected": "-56051747829/2500",
+        "reply": "-56051747829/2500"
       },
       {
         "args": {
-          "a": "-8332.18",
-          "b": "-1140.09",
-          "c": "2260.53"
+          "width": "6817.30",
+          "height": "-4897.11"
         },
-        "expected": "-360587/150",
-        "reply": "-360587/150"
+        "expected": "-33385068003/1000",
+        "reply": "-33385068003/1000"
       },
       {
         "args": {
-          "a": "-7164.09",
-          "b": "7393.94",
-          "c": "-1313.10"
+          "width": "-5523.02",
+          "height": "5022.37"
         },
-        "expected": "-4333/12",
-        "reply": "-4333/12"
+        "expected": "-138693249787/5000",
+        "reply": "-138693249787/5000"
       },
       {
         "args": {
-          "a": "3437.29",
-          "b": "7586.49",
-          "c": "-6959.43"
+          "width": "-1174.28",
+          "height": "-7778.48"
         },
-        "expected": "81287/60",
-        "reply": "81287/60"
+        "expected": "5708820934/625",
+        "reply": "5708820934/625"
       },
       {
         "args": {
-          "a": "-7974.92",
-          "b": "9852.61",
-          "c": "5591.57"
+          "width": "-1867.72",
+          "height": "5692.63"
         },
-        "expected": "373463/150",
-        "reply": "373463/150"
+        "expected": "-26580597259/2500",
+        "reply": "-26580597259/2500"
       },
       {
         "args": {
-          "a": "-9037.02",
-          "b": "-3467.59",
-          "c": "5062.97"
+          "width": "-2092.00",
+          "height": "-3934.37"
         },
-        "expected": "-186041/75",
-        "reply": "-186041/75"
+        "expected": "205767551/25",
+        "reply": "205767551/25"
       },
       {
         "args": {
-          "a": "4581.08",
-          "b": "-6441.02",
-          "c": "-9430.91"
+          "width": "7575.92",
+          "height": "703.26"
         },
-        "expected": "-225817/60",
-        "reply": "-225817/60"
+        "expected": "3329900937/625",
+        "reply": "3329900937/625"
       },
       {
         "args": {
-          "a": "-7.05",
-          "b": "1271.23",
-          "c": "1040.49"
+          "width": "9341.69",
+          "height": "-1853.31"
         },
-        "expected": "230467/300",
-        "reply": "230467/300"
+        "expected": "-173130474939/10000",
+        "reply": "-173130474939/10000"
       },
       {
         "args": {
-          "a": "-4945.25",
-          "b": "-5637.03",
-          "c": "-5782.40"
+          "width": "-543.79",
+          "height": "3406.23"
         },
-        "expected": "-409117/75",
-        "reply": "-409117/75"
+        "expected": "-18522738117/10000",
+        "reply": "-18522738117/10000"
       },
       {
         "args": {
-          "a": "-5097.19",
-          "b": "4268.71",
-          "c": "-3986.10"
+          "width": "-4074.29",
+          "height": "-8714.05"
         },
-        "expected": "-80243/50",
-        "reply": "-80243/50"
+        "expected": "71007133549/2000",
+        "reply": "71007133549/2000"
       },
       {
         "args": {
-          "a": "-2631.06",
-          "b": "-8403.97",
-          "c": "-9892.79"
+          "width": "4422.60",
+          "height": "1099.78"
         },
-        "expected": "-348797/50",
-        "reply": "-348797/50"
+        "expected": "1215971757/250",
+        "reply": "1215971757/250"
       },
       {
         "args": {
-          "a": "-8644.59",
-          "b": "-8333.96",
-          "c": "1857.15"
+          "width": "9773.14",
+          "height": "3793.83"
         },
-        "expected": "-75607/15",
-        "reply": "-75607/15"
+        "expected": "185388158631/5000",
+        "reply": "185388158631/5000"
       }
     ],
-    "nodes": 7,
+    "nodes": 3,
     "passed": true
   },
   "validationCompleted": true,
@@ -851,5 +649,5 @@
     "knowledge": "NO_CHANGE",
     "programs": "NO_GAIN"
   },
-  "recordHash": "74ba43b740c11dad0d412e009e94e27e2c68fec351ec699a9b63a5377bad3e60"
+  "recordHash": "a4d111c8c065f2920f357ccc1d280df022f732c12b76e8eb512d77cdb258938c"
 }
