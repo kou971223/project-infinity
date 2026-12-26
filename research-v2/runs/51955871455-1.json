@@ -1,0 +1,660 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2026-12-26T13:41:24.152687+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "51955871455",
+  "parents": {
+    "knowledge": "8f87e42959accfe2b7c553ea492735bbd2a99181f10e70fe54274dbf5f15420f",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-26T13:41:23.818963+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "a8ac5924ff99c0a38381a273b0ddb5697bef2727bd89a2e3a1dff8878af1ba18"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-26T13:41:24.017769+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "02855d9109b64152f7b1c752b7b6d5b8937439393099f11e3d1d7612b6b2061c"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "percentage",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 61409079925940,
+    "trainingExamples": [
+      {
+        "args": {
+          "amount": "6321.69",
+          "rate": "-5114.06"
+        },
+        "expected": "-161647509807/500000"
+      },
+      {
+        "args": {
+          "amount": "-247.54",
+          "rate": "-7621.83"
+        },
+        "expected": "9433538991/500000"
+      },
+      {
+        "args": {
+          "amount": "4437.01",
+          "rate": "3225.23"
+        },
+        "expected": "143103777623/1000000"
+      },
+      {
+        "args": {
+          "amount": "7677.25",
+          "rate": "8938.17"
+        },
+        "expected": "27448226253/40000"
+      }
+    ],
+    "examined": 347,
+    "states": 188,
+    "cost": 5
+  },
+  "programCandidate": {
+    "task": "percentage",
+    "expression": [
+      "div",
+      [
+        "mul",
+        [
+          "var",
+          "amount"
+        ],
+        [
+          "var",
+          "rate"
+        ]
+      ],
+      [
+        "const",
+        "100"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "d42fad2a0d5350db56ff900056f6ed9239ed34afc57346556e7d6908506ecb9d",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-26T13:41:23.818963+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "a8ac5924ff99c0a38381a273b0ddb5697bef2727bd89a2e3a1dff8878af1ba18"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-26T13:41:24.017769+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "02855d9109b64152f7b1c752b7b6d5b8937439393099f11e3d1d7612b6b2061c"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "d90d16c69fd8abfc82f934a7e513887740999422950ae86442b90818295dca5c",
+    "seed": 105702920406776,
+    "cases": [
+      {
+        "args": {
+          "amount": "0",
+          "rate": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "amount": "1",
+          "rate": "1"
+        },
+        "expected": "1/100",
+        "reply": "1/100"
+      },
+      {
+        "args": {
+          "amount": "-1",
+          "rate": "-1"
+        },
+        "expected": "1/100",
+        "reply": "1/100"
+      },
+      {
+        "args": {
+          "amount": "8425.08",
+          "rate": "-3872.25"
+        },
+        "expected": "-3262401603/10000",
+        "reply": "-3262401603/10000"
+      },
+      {
+        "args": {
+          "amount": "-72.06",
+          "rate": "8165.55"
+        },
+        "expected": "-588409533/100000",
+        "reply": "-588409533/100000"
+      },
+      {
+        "args": {
+          "amount": "-7914.83",
+          "rate": "-6723.80"
+        },
+        "expected": "26608866977/50000",
+        "reply": "26608866977/50000"
+      },
+      {
+        "args": {
+          "amount": "7145.24",
+          "rate": "-247.59"
+        },
+        "expected": "-4422724929/250000",
+        "reply": "-4422724929/250000"
+      },
+      {
+        "args": {
+          "amount": "-4031.52",
+          "rate": "6696.66"
+        },
+        "expected": "-8436787101/31250",
+        "reply": "-8436787101/31250"
+      },
+      {
+        "args": {
+          "amount": "-6548.09",
+          "rate": "-8331.39"
+        },
+        "expected": "545546915451/1000000",
+        "reply": "545546915451/1000000"
+      },
+      {
+        "args": {
+          "amount": "-6481.30",
+          "rate": "2586.73"
+        },
+        "expected": "-16765373149/100000",
+        "reply": "-16765373149/100000"
+      },
+      {
+        "args": {
+          "amount": "-886.17",
+          "rate": "-6660.26"
+        },
+        "expected": "29510613021/500000",
+        "reply": "29510613021/500000"
+      },
+      {
+        "args": {
+          "amount": "4509.84",
+          "rate": "-5266.80"
+        },
+        "expected": "-742263291/3125",
+        "reply": "-742263291/3125"
+      },
+      {
+        "args": {
+          "amount": "-3304.36",
+          "rate": "-8903.19"
+        },
+        "expected": "73548362271/250000",
+        "reply": "73548362271/250000"
+      },
+      {
+        "args": {
+          "amount": "487.02",
+          "rate": "-9515.00"
+        },
+        "expected": "-46339953/1000",
+        "reply": "-46339953/1000"
+      },
+      {
+        "args": {
+          "amount": "-3454.65",
+          "rate": "9748.89"
+        },
+        "expected": "-67358005677/200000",
+        "reply": "-67358005677/200000"
+      },
+      {
+        "args": {
+          "amount": "9317.92",
+          "rate": "-4620.62"
+        },
+        "expected": "-13454552347/31250",
+        "reply": "-13454552347/31250"
+      },
+      {
+        "args": {
+          "amount": "5277.74",
+          "rate": "8992.30"
+        },
+        "expected": "23729510701/50000",
+        "reply": "23729510701/50000"
+      },
+      {
+        "args": {
+          "amount": "9013.70",
+          "rate": "-4426.04"
+        },
+        "expected": "-9973749187/25000",
+        "reply": "-9973749187/25000"
+      },
+      {
+        "args": {
+          "amount": "-7529.50",
+          "rate": "7200.84"
+        },
+        "expected": "-2710936239/5000",
+        "reply": "-2710936239/5000"
+      },
+      {
+        "args": {
+          "amount": "-8223.16",
+          "rate": "8121.03"
+        },
+        "expected": "-166951322637/250000",
+        "reply": "-166951322637/250000"
+      },
+      {
+        "args": {
+          "amount": "5045.94",
+          "rate": "-2238.13"
+        },
+        "expected": "-56467348461/500000",
+        "reply": "-56467348461/500000"
+      },
+      {
+        "args": {
+          "amount": "2094.92",
+          "rate": "1536.21"
+        },
+        "expected": "8045592633/250000",
+        "reply": "8045592633/250000"
+      },
+      {
+        "args": {
+          "amount": "-7203.78",
+          "rate": "-3069.19"
+        },
+        "expected": "110548847691/500000",
+        "reply": "110548847691/500000"
+      },
+      {
+        "args": {
+          "amount": "7416.05",
+          "rate": "-9770.23"
+        },
+        "expected": "-144913028383/200000",
+        "reply": "-144913028383/200000"
+      },
+      {
+        "args": {
+          "amount": "-6084.01",
+          "rate": "-7115.91"
+        },
+        "expected": "432932675991/1000000",
+        "reply": "432932675991/1000000"
+      },
+      {
+        "args": {
+          "amount": "811.91",
+          "rate": "2698.40"
+        },
+        "expected": "273857243/12500",
+        "reply": "273857243/12500"
+      },
+      {
+        "args": {
+          "amount": "-3571.52",
+          "rate": "7072.24"
+        },
+        "expected": "-3946663532/15625",
+        "reply": "-3946663532/15625"
+      },
+      {
+        "args": {
+          "amount": "997.42",
+          "rate": "5063.93"
+        },
+        "expected": "25254325303/500000",
+        "reply": "25254325303/500000"
+      },
+      {
+        "args": {
+          "amount": "-5178.69",
+          "rate": "8800.92"
+        },
+        "expected": "-113943090987/250000",
+        "reply": "-113943090987/250000"
+      },
+      {
+        "args": {
+          "amount": "-4886.01",
+          "rate": "-1608.06"
+        },
+        "expected": "39284986203/500000",
+        "reply": "39284986203/500000"
+      },
+      {
+        "args": {
+          "amount": "5798.29",
+          "rate": "8141.07"
+        },
+        "expected": "472042847703/1000000",
+        "reply": "472042847703/1000000"
+      },
+      {
+        "args": {
+          "amount": "-9825.99",
+          "rate": "8305.48"
+        },
+        "expected": "-204023908563/250000",
+        "reply": "-204023908563/250000"
+      },
+      {
+        "args": {
+          "amount": "8675.96",
+          "rate": "5906.74"
+        },
+        "expected": "64058299963/125000",
+        "reply": "64058299963/125000"
+      },
+      {
+        "args": {
+          "amount": "9228.69",
+          "rate": "2335.88"
+        },
+        "expected": "53892780993/250000",
+        "reply": "53892780993/250000"
+      },
+      {
+        "args": {
+          "amount": "-4871.16",
+          "rate": "-9993.26"
+        },
+        "expected": "60848460477/125000",
+        "reply": "60848460477/125000"
+      },
+      {
+        "args": {
+          "amount": "4627.44",
+          "rate": "-8641.87"
+        },
+        "expected": "-49987168641/125000",
+        "reply": "-49987168641/125000"
+      },
+      {
+        "args": {
+          "amount": "8047.80",
+          "rate": "2769.34"
+        },
+        "expected": "5571773613/25000",
+        "reply": "5571773613/25000"
+      },
+      {
+        "args": {
+          "amount": "111.82",
+          "rate": "-8108.87"
+        },
+        "expected": "-4533669217/500000",
+        "reply": "-4533669217/500000"
+      },
+      {
+        "args": {
+          "amount": "9341.00",
+          "rate": "-8365.75"
+        },
+        "expected": "-312577883/400",
+        "reply": "-312577883/400"
+      },
+      {
+        "args": {
+          "amount": "-2944.80",
+          "rate": "-7320.09"
+        },
+        "expected": "2694525129/12500",
+        "reply": "2694525129/12500"
+      },
+      {
+        "args": {
+          "amount": "5339.95",
+          "rate": "-5806.37"
+        },
+        "expected": "-62011450963/200000",
+        "reply": "-62011450963/200000"
+      },
+      {
+        "args": {
+          "amount": "5063.96",
+          "rate": "-9210.49"
+        },
+        "expected": "-116603882351/250000",
+        "reply": "-116603882351/250000"
+      },
+      {
+        "args": {
+          "amount": "7892.81",
+          "rate": "6387.35"
+        },
+        "expected": "100828279907/200000",
+        "reply": "100828279907/200000"
+      },
+      {
+        "args": {
+          "amount": "6978.67",
+          "rate": "-3196.62"
+        },
+        "expected": "-111540780477/500000",
+        "reply": "-111540780477/500000"
+      },
+      {
+        "args": {
+          "amount": "7703.32",
+          "rate": "-792.46"
+        },
+        "expected": "-7630716209/125000",
+        "reply": "-7630716209/125000"
+      },
+      {
+        "args": {
+          "amount": "3518.42",
+          "rate": "6839.65"
+        },
+        "expected": "24064761353/100000",
+        "reply": "24064761353/100000"
+      },
+      {
+        "args": {
+          "amount": "-9692.38",
+          "rate": "9091.93"
+        },
+        "expected": "-440612202467/500000",
+        "reply": "-440612202467/500000"
+      },
+      {
+        "args": {
+          "amount": "3114.52",
+          "rate": "-5830.97"
+        },
+        "expected": "-45401681711/250000",
+        "reply": "-45401681711/250000"
+      },
+      {
+        "args": {
+          "amount": "1895.54",
+          "rate": "948.44"
+        },
+        "expected": "2247257447/125000",
+        "reply": "2247257447/125000"
+      },
+      {
+        "args": {
+          "amount": "-9259.44",
+          "rate": "7479.80"
+        },
+        "expected": "-4328672457/6250",
+        "reply": "-4328672457/6250"
+      },
+      {
+        "args": {
+          "amount": "468.74",
+          "rate": "-4269.81"
+        },
+        "expected": "-10007153697/500000",
+        "reply": "-10007153697/500000"
+      },
+      {
+        "args": {
+          "amount": "1504.61",
+          "rate": "-6262.50"
+        },
+        "expected": "-75380961/800",
+        "reply": "-75380961/800"
+      },
+      {
+        "args": {
+          "amount": "6063.57",
+          "rate": "9837.16"
+        },
+        "expected": "149120770653/250000",
+        "reply": "149120770653/250000"
+      },
+      {
+        "args": {
+          "amount": "-376.30",
+          "rate": "-2.81"
+        },
+        "expected": "1057403/100000",
+        "reply": "1057403/100000"
+      },
+      {
+        "args": {
+          "amount": "9790.22",
+          "rate": "9230.30"
+        },
+        "expected": "45183333833/50000",
+        "reply": "45183333833/50000"
+      },
+      {
+        "args": {
+          "amount": "6489.95",
+          "rate": "-2861.68"
+        },
+        "expected": "-4643040029/25000",
+        "reply": "-4643040029/25000"
+      },
+      {
+        "args": {
+          "amount": "-6888.45",
+          "rate": "3626.70"
+        },
+        "expected": "-4996468323/20000",
+        "reply": "-4996468323/20000"
+      },
+      {
+        "args": {
+          "amount": "-9787.01",
+          "rate": "-3465.56"
+        },
+        "expected": "84793675939/250000",
+        "reply": "84793675939/250000"
+      },
+      {
+        "args": {
+          "amount": "-941.78",
+          "rate": "-9323.61"
+        },
+        "expected": "43903947129/500000",
+        "reply": "43903947129/500000"
+      },
+      {
+        "args": {
+          "amount": "-4490.79",
+          "rate": "-9616.92"
+        },
+        "expected": "107968920417/250000",
+        "reply": "107968920417/250000"
+      },
+      {
+        "args": {
+          "amount": "4450.14",
+          "rate": "7259.55"
+        },
+        "expected": "32306013837/100000",
+        "reply": "32306013837/100000"
+      },
+      {
+        "args": {
+          "amount": "-9995.52",
+          "rate": "-4776.31"
+        },
+        "expected": "7459640958/15625",
+        "reply": "7459640958/15625"
+      },
+      {
+        "args": {
+          "amount": "5307.96",
+          "rate": "4670.82"
+        },
+        "expected": "30990657159/125000",
+        "reply": "30990657159/125000"
+      },
+      {
+        "args": {
+          "amount": "-7798.89",
+          "rate": "-4357.85"
+        },
+        "expected": "67972785573/200000",
+        "reply": "67972785573/200000"
+      }
+    ],
+    "nodes": 5,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "NO_CHANGE",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "10690f26086da43c9d8511c75e7e29a07d4ca4fcac39724f69b6f6711973300d"
+}
