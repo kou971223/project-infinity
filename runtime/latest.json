@@ -1,14 +1,14 @@
 {
   "schema": "PINF-RUNTIME-PUBLIC-1",
-  "at": "2026-12-28T01:00:00.085Z",
-  "runId": "52198895663",
+  "at": "2026-12-28T08:01:25.254Z",
+  "runId": "52252688118",
   "event": "schedule",
   "decision": "NO_CHANGE",
   "applied": false,
   "candidate": {
     "schema": "PINF-BACKEND-REPORT-1",
-    "exp": "EXP-2ace3d29-e4f8-4495-b769-b15b1f272e25",
-    "at": "2026-12-28T00:59:46.694Z",
+    "exp": "EXP-eb95f3f2-1b4b-407b-8578-da1415881f93",
+    "at": "2026-12-28T08:01:11.114Z",
     "protocol": {
       "id": "PINF-BACKEND-ACC-1",
       "candidateCount": 8,
@@ -80,7 +80,7 @@
     "taxonomy": "E1 application reliability",
     "overallProjectAccepted": false,
     "decision": "NO_CHANGE",
-    "elapsedMs": 3
+    "elapsedMs": 5
   },
   "sources": {
     "schema": "PINF-SOURCES-1",
@@ -102,11 +102,11 @@
         "id": "HF-WEBGPU-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-28T00:59:45Z",
+        "at": "2026-12-28T08:01:10Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "a46d6d241947b6a1a421676037811df2ada81583836abde843d97cd47ed67f83",
+        "sha256": "0c1dedff1079d4dcbdc42e5446c038214076c882878da65acfb7e566777cddca",
         "bytes": 114362,
         "scope": "documentation_body_retrieved",
         "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
@@ -116,11 +116,11 @@
         "id": "HF-DTYPES-3.8.1",
         "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
         "kind": "official_versioned_documentation",
-        "at": "2026-12-28T00:59:46Z",
+        "at": "2026-12-28T08:01:10Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "huggingface-docs",
         "access": "fetched",
-        "sha256": "59979c705b08cdd66f2b99ff1a990dbec9d63a35d420744d75f950b13d8c0d4c",
+        "sha256": "58843087ff9da40a534b17fd97b70fad259bd5155a85f1a1106b6428d1551a39",
         "bytes": 115991,
         "scope": "documentation_body_retrieved",
         "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages const messages = [ { role : \"system\" , content : \"You are a helpful assistant.\" }, { role : \"user\" , content : \"Tell me a funny joke.\" }, ]; // Generate a response const output = await generator (messages, { max_new_tokens : 128 }); console . log (output[ 0 ]. generated_text . at (- 1 ). content ); Per-module dtypes Some encoder-decoder models, like Whisper or Florence-2, are extremely sensitive ",
@@ -130,11 +130,11 @@
         "id": "ARXIV-AI-RSS",
         "url": "https://rss.arxiv.org/rss/cs.AI",
         "kind": "primary_abstract_feed",
-        "at": "2026-12-28T00:59:46Z",
+        "at": "2026-12-28T08:01:10Z",
         "claimVerification": "not_adjudicated",
         "dependencyCluster": "arxiv-feed",
         "access": "fetched",
-        "sha256": "e0badc97ca9a1f382045ec46b5f3b4f45d57f2a74d386a5c2dd04f1788a29292",
+        "sha256": "55315a0142ac44f21d426b45077aac458570f4c94d0615bb6e93806d22e6fc4f",
         "bytes": 892,
         "scope": "feed_only"
       }
@@ -150,5 +150,5 @@
   },
   "chatModelUpdated": false,
   "overallProjectAccepted": false,
-  "recordHash": "3ca2a0a4bcfddeca4af54df893e48cd983f052f864189b572639423b39751794"
+  "recordHash": "b735098dc4efcfcb6629889f53480ffe0168da7f1ac980cd3bafd587591f4205"
 }
