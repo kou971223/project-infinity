@@ -1,0 +1,787 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2026-12-30T07:11:21.234527+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "52700761640",
+  "parents": {
+    "knowledge": "8f87e42959accfe2b7c553ea492735bbd2a99181f10e70fe54274dbf5f15420f",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-30T07:11:20.757953+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "0283f5299e67cbc93ad5a91ecd041d505a3445505b59365293723327e5f07739"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2026-12-30T07:11:21.046450+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "2bf6dc606c95002e6abb4de6997319ac86706eff10acefae7bb61c742ca2be19"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45468",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "excerpt": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural network trained once on simulated decision makers. It receives the answered questions and returns, in a single evaluation, a posterior probability for each of six methods and a distribution over the",
+      "excerptHash": "e1a66102d93e730d89ab04c15d4dd365f622768077a5496e4c1458dadf9a46de",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-30T07:11:21.230973+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45484",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "excerpt": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in pr",
+      "excerptHash": "f006f348e5d4b97b2e536237c0485d48a74329b54915f6a70108a069a2438cc6",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-30T07:11:21.231528+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45506",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "excerpt": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run therefore counts as a success only if it followed the SOP. Yet judges are usually validated by how often they agree with benchmark labels, and for procedure benchmarks those labels check only the ",
+      "excerptHash": "7839cb6cecd74f78202cf3c528a771e6d39e1b6354f4ff77b4707ff1dc965b8e",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-30T07:11:21.232072+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45519",
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "excerpt": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet scales without introducing trainable parameters. We prove that this loss can distinguish configurations with identical coordinate and pairwise-distance reconstruction errors. For each model, w",
+      "excerptHash": "4b280cc943163eab6054359d7ea97d52d4a18b2318cf2c22cf6db0cb1f8f06ab",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-30T07:11:21.232598+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45553",
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "excerpt": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance routines, assignments, occurrences and calendar. This paper formalises a maintenance-plan restructuring method developed and applied by the author across a portfolio of multi-technical commercial sites, with the assistance of large language models (LLMs). It does not claim a discovery; it provides a",
+      "excerptHash": "40b16c088770e22db4264cbf87aa722555dbaa3742fbc759743810f1b9f23f01",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-30T07:11:21.233147+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.45556",
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "excerpt": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM agent that writes a Python program for validation purpose after a successful solve. The Python program recomputes the objective and constraint values purely based on the problem specification to c",
+      "excerptHash": "e9d1ce206e618fd6d5fdb988c18817be1cc86d22970315c63578e0d9e1594a50",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2026-12-30T07:11:21.233673+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "discount",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 248269499819334,
+    "trainingExamples": [
+      {
+        "args": {
+          "amount": "1181.65",
+          "rate": "2999.51"
+        },
+        "expected": "-6852411983/200000"
+      },
+      {
+        "args": {
+          "amount": "-1720.57",
+          "rate": "-856.29"
+        },
+        "expected": "-16453638853/1000000"
+      },
+      {
+        "args": {
+          "amount": "-2766.35",
+          "rate": "2682.96"
+        },
+        "expected": "1786342849/25000"
+      },
+      {
+        "args": {
+          "amount": "-9112.72",
+          "rate": "-2664.14"
+        },
+        "expected": "-15743021163/62500"
+      }
+    ],
+    "examined": 55145,
+    "states": 23816,
+    "cost": 7
+  },
+  "programCandidate": {
+    "task": "discount",
+    "expression": [
+      "div",
+      [
+        "mul",
+        [
+          "sub",
+          [
+            "const",
+            "100"
+          ],
+          [
+            "var",
+            "rate"
+          ]
+        ],
+        [
+          "var",
+          "amount"
+        ]
+      ],
+      [
+        "const",
+        "100"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "133d1a5eb9964876df69900c087ce6a93696cdbcf9a7f2bbda5d6e2c8f47d7ae",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-30T07:11:20.757953+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "0283f5299e67cbc93ad5a91ecd041d505a3445505b59365293723327e5f07739"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2026-12-30T07:11:21.046450+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "2bf6dc606c95002e6abb4de6997319ac86706eff10acefae7bb61c742ca2be19"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45468",
+        "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+        "excerpt": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural network trained once on simulated decision makers. It receives the answered questions and returns, in a single evaluation, a posterior probability for each of six methods and a distribution over the",
+        "excerptHash": "e1a66102d93e730d89ab04c15d4dd365f622768077a5496e4c1458dadf9a46de",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-30T07:11:21.230973+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45484",
+        "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+        "excerpt": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in pr",
+        "excerptHash": "f006f348e5d4b97b2e536237c0485d48a74329b54915f6a70108a069a2438cc6",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-30T07:11:21.231528+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45506",
+        "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+        "excerpt": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run therefore counts as a success only if it followed the SOP. Yet judges are usually validated by how often they agree with benchmark labels, and for procedure benchmarks those labels check only the ",
+        "excerptHash": "7839cb6cecd74f78202cf3c528a771e6d39e1b6354f4ff77b4707ff1dc965b8e",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-30T07:11:21.232072+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45519",
+        "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+        "excerpt": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet scales without introducing trainable parameters. We prove that this loss can distinguish configurations with identical coordinate and pairwise-distance reconstruction errors. For each model, w",
+        "excerptHash": "4b280cc943163eab6054359d7ea97d52d4a18b2318cf2c22cf6db0cb1f8f06ab",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-30T07:11:21.232598+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45553",
+        "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+        "excerpt": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance routines, assignments, occurrences and calendar. This paper formalises a maintenance-plan restructuring method developed and applied by the author across a portfolio of multi-technical commercial sites, with the assistance of large language models (LLMs). It does not claim a discovery; it provides a",
+        "excerptHash": "40b16c088770e22db4264cbf87aa722555dbaa3742fbc759743810f1b9f23f01",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-30T07:11:21.233147+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45556",
+        "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+        "excerpt": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM agent that writes a Python program for validation purpose after a successful solve. The Python program recomputes the objective and constraint values purely based on the problem specification to c",
+        "excerptHash": "e9d1ce206e618fd6d5fdb988c18817be1cc86d22970315c63578e0d9e1594a50",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2026-12-30T07:11:21.233673+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "eb42662404572873b051aaf0c428cb3074aadf55c1b3103a8729a41651b43acf"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "c1dc18c52d1974dfed21804cde39729d94e18f15d8cdd7ca899a186768151df7",
+    "seed": 95706618389512,
+    "cases": [
+      {
+        "args": {
+          "amount": "0",
+          "rate": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "amount": "1",
+          "rate": "1"
+        },
+        "expected": "99/100",
+        "reply": "99/100"
+      },
+      {
+        "args": {
+          "amount": "-1",
+          "rate": "-1"
+        },
+        "expected": "-101/100",
+        "reply": "-101/100"
+      },
+      {
+        "args": {
+          "amount": "-7285.80",
+          "rate": "-9314.04"
+        },
+        "expected": "-8573601579/12500",
+        "reply": "-8573601579/12500"
+      },
+      {
+        "args": {
+          "amount": "-8629.20",
+          "rate": "-393.05"
+        },
+        "expected": "-212731353/5000",
+        "reply": "-212731353/5000"
+      },
+      {
+        "args": {
+          "amount": "-493.18",
+          "rate": "-4982.80"
+        },
+        "expected": "-313341913/12500",
+        "reply": "-313341913/12500"
+      },
+      {
+        "args": {
+          "amount": "1337.85",
+          "rate": "379.39"
+        },
+        "expected": "-747563823/200000",
+        "reply": "-747563823/200000"
+      },
+      {
+        "args": {
+          "amount": "-9000.14",
+          "rate": "2408.44"
+        },
+        "expected": "25970353977/125000",
+        "reply": "25970353977/125000"
+      },
+      {
+        "args": {
+          "amount": "-1784.16",
+          "rate": "4283.98"
+        },
+        "expected": "2332778049/31250",
+        "reply": "2332778049/31250"
+      },
+      {
+        "args": {
+          "amount": "3918.83",
+          "rate": "5723.68"
+        },
+        "expected": "-3443475921/15625",
+        "reply": "-3443475921/15625"
+      },
+      {
+        "args": {
+          "amount": "3670.25",
+          "rate": "7204.01"
+        },
+        "expected": "-10429397081/40000",
+        "reply": "-10429397081/40000"
+      },
+      {
+        "args": {
+          "amount": "-9292.70",
+          "rate": "1032.81"
+        },
+        "expected": "8668323487/100000",
+        "reply": "8668323487/100000"
+      },
+      {
+        "args": {
+          "amount": "4683.41",
+          "rate": "-9120.67"
+        },
+        "expected": "431841780847/1000000",
+        "reply": "431841780847/1000000"
+      },
+      {
+        "args": {
+          "amount": "7696.31",
+          "rate": "-4041.03"
+        },
+        "expected": "318706505993/1000000",
+        "reply": "318706505993/1000000"
+      },
+      {
+        "args": {
+          "amount": "1781.82",
+          "rate": "8287.99"
+        },
+        "expected": "-72947621709/500000",
+        "reply": "-72947621709/500000"
+      },
+      {
+        "args": {
+          "amount": "-3296.56",
+          "rate": "-6337.93"
+        },
+        "expected": "-26528778151/125000",
+        "reply": "-26528778151/125000"
+      },
+      {
+        "args": {
+          "amount": "4447.61",
+          "rate": "5326.11"
+        },
+        "expected": "-232436990971/1000000",
+        "reply": "-232436990971/1000000"
+      },
+      {
+        "args": {
+          "amount": "-5004.44",
+          "rate": "-5457.46"
+        },
+        "expected": "-34764968903/125000",
+        "reply": "-34764968903/125000"
+      },
+      {
+        "args": {
+          "amount": "-3913.15",
+          "rate": "-9014.45"
+        },
+        "expected": "-14266484007/40000",
+        "reply": "-14266484007/40000"
+      },
+      {
+        "args": {
+          "amount": "-1054.79",
+          "rate": "8106.35"
+        },
+        "expected": "16890035833/200000",
+        "reply": "16890035833/200000"
+      },
+      {
+        "args": {
+          "amount": "-2782.57",
+          "rate": "9420.18"
+        },
+        "expected": "129670266313/500000",
+        "reply": "129670266313/500000"
+      },
+      {
+        "args": {
+          "amount": "-5534.75",
+          "rate": "6063.53"
+        },
+        "expected": "13202659067/40000",
+        "reply": "13202659067/40000"
+      },
+      {
+        "args": {
+          "amount": "-9790.67",
+          "rate": "-4410.93"
+        },
+        "expected": "-441650270231/1000000",
+        "reply": "-441650270231/1000000"
+      },
+      {
+        "args": {
+          "amount": "6129.95",
+          "rate": "9749.81"
+        },
+        "expected": "-118305705619/200000",
+        "reply": "-118305705619/200000"
+      },
+      {
+        "args": {
+          "amount": "4910.49",
+          "rate": "9359.19"
+        },
+        "expected": "-454671599031/1000000",
+        "reply": "-454671599031/1000000"
+      },
+      {
+        "args": {
+          "amount": "9012.37",
+          "rate": "-1857.68"
+        },
+        "expected": "22054170627/125000",
+        "reply": "22054170627/125000"
+      },
+      {
+        "args": {
+          "amount": "3190.67",
+          "rate": "4997.93"
+        },
+        "expected": "-156276783131/1000000",
+        "reply": "-156276783131/1000000"
+      },
+      {
+        "args": {
+          "amount": "-9783.93",
+          "rate": "-8305.86"
+        },
+        "expected": "-411211729149/500000",
+        "reply": "-411211729149/500000"
+      },
+      {
+        "args": {
+          "amount": "-4068.73",
+          "rate": "4405.33"
+        },
+        "expected": "175172253309/1000000",
+        "reply": "175172253309/1000000"
+      },
+      {
+        "args": {
+          "amount": "3951.73",
+          "rate": "4465.03"
+        },
+        "expected": "-172494200019/1000000",
+        "reply": "-172494200019/1000000"
+      },
+      {
+        "args": {
+          "amount": "-7521.47",
+          "rate": "-9747.87"
+        },
+        "expected": "-740704587689/1000000",
+        "reply": "-740704587689/1000000"
+      },
+      {
+        "args": {
+          "amount": "-7805.50",
+          "rate": "9777.99"
+        },
+        "expected": "15108310189/20000",
+        "reply": "15108310189/20000"
+      },
+      {
+        "args": {
+          "amount": "-6150.87",
+          "rate": "6249.49"
+        },
+        "expected": "378247135563/1000000",
+        "reply": "378247135563/1000000"
+      },
+      {
+        "args": {
+          "amount": "-6529.17",
+          "rate": "-1251.21"
+        },
+        "expected": "-88222797957/1000000",
+        "reply": "-88222797957/1000000"
+      },
+      {
+        "args": {
+          "amount": "-7999.13",
+          "rate": "-8287.45"
+        },
+        "expected": "-134184605837/200000",
+        "reply": "-134184605837/200000"
+      },
+      {
+        "args": {
+          "amount": "6997.13",
+          "rate": "-8497.43"
+        },
+        "expected": "601573353759/1000000",
+        "reply": "601573353759/1000000"
+      },
+      {
+        "args": {
+          "amount": "2097.36",
+          "rate": "1333.74"
+        },
+        "expected": "-1617248079/62500",
+        "reply": "-1617248079/62500"
+      },
+      {
+        "args": {
+          "amount": "6991.33",
+          "rate": "3605.19"
+        },
+        "expected": "-245059400027/1000000",
+        "reply": "-245059400027/1000000"
+      },
+      {
+        "args": {
+          "amount": "-4207.72",
+          "rate": "2397.03"
+        },
+        "expected": "24163147679/250000",
+        "reply": "24163147679/250000"
+      },
+      {
+        "args": {
+          "amount": "-2869.61",
+          "rate": "-5741.61"
+        },
+        "expected": "-167631424721/1000000",
+        "reply": "-167631424721/1000000"
+      },
+      {
+        "args": {
+          "amount": "6578.37",
+          "rate": "4574.75"
+        },
+        "expected": "-11774624463/40000",
+        "reply": "-11774624463/40000"
+      },
+      {
+        "args": {
+          "amount": "-1171.13",
+          "rate": "2280.09"
+        },
+        "expected": "25531688017/1000000",
+        "reply": "25531688017/1000000"
+      },
+      {
+        "args": {
+          "amount": "-8136.53",
+          "rate": "-952.11"
+        },
+        "expected": "-85605245783/1000000",
+        "reply": "-85605245783/1000000"
+      },
+      {
+        "args": {
+          "amount": "-7233.72",
+          "rate": "9982.76"
+        },
+        "expected": "44680699167/62500",
+        "reply": "44680699167/62500"
+      },
+      {
+        "args": {
+          "amount": "4563.82",
+          "rate": "-8609.32"
+        },
+        "expected": "49684711003/125000",
+        "reply": "49684711003/125000"
+      },
+      {
+        "args": {
+          "amount": "-586.32",
+          "rate": "6111.67"
+        },
+        "expected": "4405952943/125000",
+        "reply": "4405952943/125000"
+      },
+      {
+        "args": {
+          "amount": "2627.72",
+          "rate": "8428.63"
+        },
+        "expected": "-54713269059/250000",
+        "reply": "-54713269059/250000"
+      },
+      {
+        "args": {
+          "amount": "-1371.58",
+          "rate": "-3012.72"
+        },
+        "expected": "-2668340311/62500",
+        "reply": "-2668340311/62500"
+      },
+      {
+        "args": {
+          "amount": "3960.68",
+          "rate": "29.39"
+        },
+        "expected": "699159037/250000",
+        "reply": "699159037/250000"
+      },
+      {
+        "args": {
+          "amount": "305.91",
+          "rate": "-275.38"
+        },
+        "expected": "574162479/500000",
+        "reply": "574162479/500000"
+      },
+      {
+        "args": {
+          "amount": "825.91",
+          "rate": "-5950.66"
+        },
+        "expected": "24986503003/500000",
+        "reply": "24986503003/500000"
+      },
+      {
+        "args": {
+          "amount": "6437.00",
+          "rate": "1402.89"
+        },
+        "expected": "-838670293/10000",
+        "reply": "-838670293/10000"
+      },
+      {
+        "args": {
+          "amount": "9829.78",
+          "rate": "-6586.27"
+        },
+        "expected": "328622815603/500000",
+        "reply": "328622815603/500000"
+      },
+      {
+        "args": {
+          "amount": "7722.85",
+          "rate": "-4595.36"
+        },
+        "expected": "2266347561/6250",
+        "reply": "2266347561/6250"
+      },
+      {
+        "args": {
+          "amount": "-3836.21",
+          "rate": "-1158.83"
+        },
+        "expected": "-48291362343/1000000",
+        "reply": "-48291362343/1000000"
+      },
+      {
+        "args": {
+          "amount": "-7432.79",
+          "rate": "286.25"
+        },
+        "expected": "110748571/8000",
+        "reply": "110748571/8000"
+      },
+      {
+        "args": {
+          "amount": "94.31",
+          "rate": "-7198.71"
+        },
+        "expected": "6883413401/1000000",
+        "reply": "6883413401/1000000"
+      },
+      {
+        "args": {
+          "amount": "-4402.45",
+          "rate": "2394.28"
+        },
+        "expected": "5050226493/50000",
+        "reply": "5050226493/50000"
+      },
+      {
+        "args": {
+          "amount": "8222.38",
+          "rate": "4792.72"
+        },
+        "expected": "-24115829421/62500",
+        "reply": "-24115829421/62500"
+      },
+      {
+        "args": {
+          "amount": "6739.48",
+          "rate": "-7993.37"
+        },
+        "expected": "136362763119/250000",
+        "reply": "136362763119/250000"
+      },
+      {
+        "args": {
+          "amount": "-9451.83",
+          "rate": "5388.92"
+        },
+        "expected": "124974931809/250000",
+        "reply": "124974931809/250000"
+      },
+      {
+        "args": {
+          "amount": "6738.16",
+          "rate": "7585.01"
+        },
+        "expected": "-63043993727/125000",
+        "reply": "-63043993727/125000"
+      },
+      {
+        "args": {
+          "amount": "-5361.48",
+          "rate": "4489.70"
+        },
+        "expected": "5883822189/25000",
+        "reply": "5883822189/25000"
+      },
+      {
+        "args": {
+          "amount": "-4289.47",
+          "rate": "-6021.61"
+        },
+        "expected": "-262584624467/1000000",
+        "reply": "-262584624467/1000000"
+      }
+    ],
+    "nodes": 7,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "ADOPT",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "e86b00a987464a4646b25af0b05564c5c566e0e1addb323c252e83ec7b9144e5"
+}
