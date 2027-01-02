@@ -1,0 +1,780 @@
+{
+  "schema": "PINF-RESEARCH-2",
+  "at": "2027-01-02T18:41:30.264869+00:00",
+  "baseCommit": "0dc1bc7e7a4a89d9385d6158468806a938c52f89",
+  "runId": "53340897380",
+  "parents": {
+    "knowledge": "ef729aca185bb225bffbe665495139561cfd818136ceb4f27a4e54b21e862ed8",
+    "programs": "6d26a0068808d97ed3529f6fd1c21e891636d0eca75c4ad235a76839293ece31"
+  },
+  "cards": [
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "title": "Transformers.js 3.8.1 WebGPU",
+      "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+      "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2027-01-02T18:41:29.644279+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+      "sourceHash": "28ef74c5396eaa312ba88a3950605a9c571fdd4dcee7e7369ee8905f2875a283"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "title": "Transformers.js 3.8.1 quantization dtypes",
+      "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+      "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+      "kind": "official_document_excerpt",
+      "checkedAt": "2027-01-02T18:41:30.154809+00:00",
+      "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+      "sourceHash": "a9df1d2273b529eff23d433f34201a8144deb04ee03b63938e172731406da6ae"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49216",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "excerpt": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head row",
+      "excerptHash": "5b79b9c60916ad1148b545e7c6346e9bea1ad82abe119158b17760e0a907d0ae",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2027-01-02T18:41:30.261346+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49247",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "excerpt": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check ca",
+      "excerptHash": "64079d7bb1325b143e092da3cd781138e00a76469fbb182a3dbd7de6924abdc4",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2027-01-02T18:41:30.261940+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49257",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "excerpt": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, pro",
+      "excerptHash": "8e00e7a0b89252ce4d65b8466590069026deff34991825d41aa0ece680d19265",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2027-01-02T18:41:30.262461+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49295",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "excerpt": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and de",
+      "excerptHash": "638487b0c7158fa38164204083e13fed8e655c00464ee92b29b3fa4bcaec2abd",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2027-01-02T18:41:30.263002+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49305",
+      "title": "On the reliability of introspective self-reports in language models",
+      "excerpt": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the ori",
+      "excerptHash": "72f8e05f1547ae27162e73d7ddcf6180ff1412aadaa57a07cd4d33d174c820b7",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2027-01-02T18:41:30.263519+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.49306",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "excerpt": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connecte",
+      "excerptHash": "6ab1af3f120a00fb067a5c08a1206c0da990a5ac0e2a7a76f605c637e5f2bd82",
+      "kind": "abstract_excerpt",
+      "checkedAt": "2027-01-02T18:41:30.264042+00:00",
+      "source": "https://rss.arxiv.org/rss/cs.AI",
+      "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+    }
+  ],
+  "sourceFailures": [],
+  "task": "percentage",
+  "privateDataUsed": false,
+  "generationAttempts": [
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    },
+    {
+      "ok": false,
+      "reason": "UPSTREAM_BUSY"
+    }
+  ],
+  "programFailure": "UPSTREAM_BUSY",
+  "synthesis": {
+    "trainingSeed": 178782236482162,
+    "trainingExamples": [
+      {
+        "args": {
+          "amount": "116.82",
+          "rate": "-7389.37"
+        },
+        "expected": "-4316131017/500000"
+      },
+      {
+        "args": {
+          "amount": "4204.37",
+          "rate": "-3422.54"
+        },
+        "expected": "-71948122499/500000"
+      },
+      {
+        "args": {
+          "amount": "9364.54",
+          "rate": "-6314.88"
+        },
+        "expected": "-9239991618/15625"
+      },
+      {
+        "args": {
+          "amount": "-3266.05",
+          "rate": "1236.35"
+        },
+        "expected": "-1615192367/40000"
+      }
+    ],
+    "examined": 347,
+    "states": 188,
+    "cost": 5
+  },
+  "programCandidate": {
+    "task": "percentage",
+    "expression": [
+      "div",
+      [
+        "mul",
+        [
+          "var",
+          "amount"
+        ],
+        [
+          "var",
+          "rate"
+        ]
+      ],
+      [
+        "const",
+        "100"
+      ]
+    ],
+    "hypothesis": "Program synthesized from training examples; requires separate held-out validation."
+  },
+  "candidateOrigin": "local_enumerative_synthesis",
+  "frozenHash": "c31da59fef0cc33ab89ed8ce3ff015f4db478bea73f356ff3232a8e22c52d173",
+  "knowledgeEvidence": {
+    "protocol": "PINF-SOURCE-MATCH-1",
+    "verifiedCards": [
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "title": "Transformers.js 3.8.1 WebGPU",
+        "excerpt": "Due to the experimental nature of WebGPU, especially in non-Chromium browsers, you may experience issues when trying to run a model (even it it can run in WASM). If you do, please open an issue on GitHub and we’ll do our best to address it. Thanks! Update on GitHub ← Server-side Inference in Node.js Using quantized models (dtypes) → Running models on WebGPU Usage in Transformers.js v3 Reporting bugs and providing feedback",
+        "excerptHash": "26e3c487aa2c64d702cb596e33afdd1ab77f30b583e4b74988f540f2e9ad5b70",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2027-01-02T18:41:29.644279+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/webgpu",
+        "sourceHash": "28ef74c5396eaa312ba88a3950605a9c571fdd4dcee7e7369ee8905f2875a283"
+      },
+      {
+        "url": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "title": "Transformers.js 3.8.1 quantization dtypes",
+        "excerpt": "The list of available quantizations depends on the model, but some common ones are: full-precision ( \"fp32\" ), half-precision ( \"fp16\" ), 8-bit ( \"q8\" , \"int8\" , \"uint8\" ), and 4-bit ( \"q4\" , \"bnb4\" , \"q4f16\" ). (e.g., mixedbread-ai/mxbai-embed-xsmall-v1) Basic usage Example: Run Qwen2.5-0.5B-Instruct in 4-bit quantization ( demo ) Copied import { pipeline } from \"@huggingface/transformers\" ; // Create a text generation pipeline const generator = await pipeline ( \"text-generation\" , \"onnx-community/Qwen2.5-0.5B-Instruct\" , { dtype : \"q4\" , device : \"webgpu\" }, ); // Define the list of messages",
+        "excerptHash": "d6b691d4fbab4fe50ea024070a4274664af0aaaa60f0ec5f765a7dd2fb1f765d",
+        "kind": "official_document_excerpt",
+        "checkedAt": "2027-01-02T18:41:30.154809+00:00",
+        "source": "https://huggingface.co/docs/transformers.js/v3.8.1/guides/dtypes",
+        "sourceHash": "a9df1d2273b529eff23d433f34201a8144deb04ee03b63938e172731406da6ae"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49216",
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "excerpt": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head row",
+        "excerptHash": "5b79b9c60916ad1148b545e7c6346e9bea1ad82abe119158b17760e0a907d0ae",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2027-01-02T18:41:30.261346+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49247",
+        "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+        "excerpt": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check ca",
+        "excerptHash": "64079d7bb1325b143e092da3cd781138e00a76469fbb182a3dbd7de6924abdc4",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2027-01-02T18:41:30.261940+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49257",
+        "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+        "excerpt": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, pro",
+        "excerptHash": "8e00e7a0b89252ce4d65b8466590069026deff34991825d41aa0ece680d19265",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2027-01-02T18:41:30.262461+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49295",
+        "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+        "excerpt": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and de",
+        "excerptHash": "638487b0c7158fa38164204083e13fed8e655c00464ee92b29b3fa4bcaec2abd",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2027-01-02T18:41:30.263002+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49305",
+        "title": "On the reliability of introspective self-reports in language models",
+        "excerpt": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the ori",
+        "excerptHash": "72f8e05f1547ae27162e73d7ddcf6180ff1412aadaa57a07cd4d33d174c820b7",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2027-01-02T18:41:30.263519+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.49306",
+        "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+        "excerpt": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connecte",
+        "excerptHash": "6ab1af3f120a00fb067a5c08a1206c0da990a5ac0e2a7a76f605c637e5f2bd82",
+        "kind": "abstract_excerpt",
+        "checkedAt": "2027-01-02T18:41:30.264042+00:00",
+        "source": "https://rss.arxiv.org/rss/cs.AI",
+        "sourceHash": "feb1531b0dd9220564b093c6528e143e7ebd1374e9a20458500c5e38c0a30724"
+      }
+    ],
+    "rejected": [],
+    "failures": []
+  },
+  "programEvidence": {
+    "protocol": "PINF-PROGRAM-TEST-1",
+    "candidateHash": "d90d16c69fd8abfc82f934a7e513887740999422950ae86442b90818295dca5c",
+    "seed": 205049725876238,
+    "cases": [
+      {
+        "args": {
+          "amount": "0",
+          "rate": "0"
+        },
+        "expected": "0",
+        "reply": "0"
+      },
+      {
+        "args": {
+          "amount": "1",
+          "rate": "1"
+        },
+        "expected": "1/100",
+        "reply": "1/100"
+      },
+      {
+        "args": {
+          "amount": "-1",
+          "rate": "-1"
+        },
+        "expected": "1/100",
+        "reply": "1/100"
+      },
+      {
+        "args": {
+          "amount": "2088.49",
+          "rate": "4856.44"
+        },
+        "expected": "25356565939/250000",
+        "reply": "25356565939/250000"
+      },
+      {
+        "args": {
+          "amount": "1913.22",
+          "rate": "4346.25"
+        },
+        "expected": "332613297/4000",
+        "reply": "332613297/4000"
+      },
+      {
+        "args": {
+          "amount": "9823.30",
+          "rate": "-3323.23"
+        },
+        "expected": "-32645085259/100000",
+        "reply": "-32645085259/100000"
+      },
+      {
+        "args": {
+          "amount": "-9018.44",
+          "rate": "-1966.15"
+        },
+        "expected": "8865802903/50000",
+        "reply": "8865802903/50000"
+      },
+      {
+        "args": {
+          "amount": "2795.40",
+          "rate": "1859.37"
+        },
+        "expected": "2598841449/50000",
+        "reply": "2598841449/50000"
+      },
+      {
+        "args": {
+          "amount": "-9768.97",
+          "rate": "-4997.64"
+        },
+        "expected": "122054488077/250000",
+        "reply": "122054488077/250000"
+      },
+      {
+        "args": {
+          "amount": "-814.09",
+          "rate": "-8845.79"
+        },
+        "expected": "72012691811/1000000",
+        "reply": "72012691811/1000000"
+      },
+      {
+        "args": {
+          "amount": "-2069.73",
+          "rate": "-885.11"
+        },
+        "expected": "18319387203/1000000",
+        "reply": "18319387203/1000000"
+      },
+      {
+        "args": {
+          "amount": "-9210.67",
+          "rate": "8062.47"
+        },
+        "expected": "-742607505549/1000000",
+        "reply": "-742607505549/1000000"
+      },
+      {
+        "args": {
+          "amount": "134.75",
+          "rate": "-5424.82"
+        },
+        "expected": "-146198899/20000",
+        "reply": "-146198899/20000"
+      },
+      {
+        "args": {
+          "amount": "5070.86",
+          "rate": "-278.30"
+        },
+        "expected": "-705610169/50000",
+        "reply": "-705610169/50000"
+      },
+      {
+        "args": {
+          "amount": "5594.43",
+          "rate": "8356.84"
+        },
+        "expected": "116879391003/250000",
+        "reply": "116879391003/250000"
+      },
+      {
+        "args": {
+          "amount": "1820.18",
+          "rate": "-8776.98"
+        },
+        "expected": "-39939208641/250000",
+        "reply": "-39939208641/250000"
+      },
+      {
+        "args": {
+          "amount": "-5006.59",
+          "rate": "-7033.18"
+        },
+        "expected": "176061243281/500000",
+        "reply": "176061243281/500000"
+      },
+      {
+        "args": {
+          "amount": "-9111.57",
+          "rate": "1575.19"
+        },
+        "expected": "-143524539483/1000000",
+        "reply": "-143524539483/1000000"
+      },
+      {
+        "args": {
+          "amount": "8761.35",
+          "rate": "8103.43"
+        },
+        "expected": "141993972861/200000",
+        "reply": "141993972861/200000"
+      },
+      {
+        "args": {
+          "amount": "-8014.91",
+          "rate": "1148.44"
+        },
+        "expected": "-23011608101/250000",
+        "reply": "-23011608101/250000"
+      },
+      {
+        "args": {
+          "amount": "981.14",
+          "rate": "-8860.94"
+        },
+        "expected": "-21734556679/250000",
+        "reply": "-21734556679/250000"
+      },
+      {
+        "args": {
+          "amount": "-817.22",
+          "rate": "-678.28"
+        },
+        "expected": "692879977/125000",
+        "reply": "692879977/125000"
+      },
+      {
+        "args": {
+          "amount": "-2056.49",
+          "rate": "-6765.50"
+        },
+        "expected": "2782636619/20000",
+        "reply": "2782636619/20000"
+      },
+      {
+        "args": {
+          "amount": "-7709.45",
+          "rate": "-3772.91"
+        },
+        "expected": "58174121999/200000",
+        "reply": "58174121999/200000"
+      },
+      {
+        "args": {
+          "amount": "6325.87",
+          "rate": "-4460.66"
+        },
+        "expected": "-141087776371/500000",
+        "reply": "-141087776371/500000"
+      },
+      {
+        "args": {
+          "amount": "4262.94",
+          "rate": "-1078.69"
+        },
+        "expected": "-22991953743/500000",
+        "reply": "-22991953743/500000"
+      },
+      {
+        "args": {
+          "amount": "2314.56",
+          "rate": "-2221.26"
+        },
+        "expected": "-803318679/15625",
+        "reply": "-803318679/15625"
+      },
+      {
+        "args": {
+          "amount": "47.04",
+          "rate": "1186.17"
+        },
+        "expected": "17436699/31250",
+        "reply": "17436699/31250"
+      },
+      {
+        "args": {
+          "amount": "-5374.34",
+          "rate": "-5615.17"
+        },
+        "expected": "150889163689/500000",
+        "reply": "150889163689/500000"
+      },
+      {
+        "args": {
+          "amount": "-7222.45",
+          "rate": "2326.70"
+        },
+        "expected": "-3360894883/20000",
+        "reply": "-3360894883/20000"
+      },
+      {
+        "args": {
+          "amount": "-3109.92",
+          "rate": "-9710.48"
+        },
+        "expected": "4718564994/15625",
+        "reply": "4718564994/15625"
+      },
+      {
+        "args": {
+          "amount": "-1473.89",
+          "rate": "2458.83"
+        },
+        "expected": "-36240449487/1000000",
+        "reply": "-36240449487/1000000"
+      },
+      {
+        "args": {
+          "amount": "7126.48",
+          "rate": "-8623.35"
+        },
+        "expected": "-15363532827/25000",
+        "reply": "-15363532827/25000"
+      },
+      {
+        "args": {
+          "amount": "-7896.62",
+          "rate": "-2419.79"
+        },
+        "expected": "95540810549/500000",
+        "reply": "95540810549/500000"
+      },
+      {
+        "args": {
+          "amount": "6845.26",
+          "rate": "533.10"
+        },
+        "expected": "1824604053/50000",
+        "reply": "1824604053/50000"
+      },
+      {
+        "args": {
+          "amount": "-9853.22",
+          "rate": "9992.12"
+        },
+        "expected": "-123068195783/125000",
+        "reply": "-123068195783/125000"
+      },
+      {
+        "args": {
+          "amount": "-3150.85",
+          "rate": "9040.60"
+        },
+        "expected": "-2848557451/10000",
+        "reply": "-2848557451/10000"
+      },
+      {
+        "args": {
+          "amount": "1095.27",
+          "rate": "-3353.67"
+        },
+        "expected": "-36731741409/1000000",
+        "reply": "-36731741409/1000000"
+      },
+      {
+        "args": {
+          "amount": "784.88",
+          "rate": "1360.75"
+        },
+        "expected": "53401273/5000",
+        "reply": "53401273/5000"
+      },
+      {
+        "args": {
+          "amount": "1406.22",
+          "rate": "3813.03"
+        },
+        "expected": "26809795233/500000",
+        "reply": "26809795233/500000"
+      },
+      {
+        "args": {
+          "amount": "-9656.72",
+          "rate": "5231.79"
+        },
+        "expected": "-63152413911/125000",
+        "reply": "-63152413911/125000"
+      },
+      {
+        "args": {
+          "amount": "-542.73",
+          "rate": "6885.46"
+        },
+        "expected": "-18684728529/500000",
+        "reply": "-18684728529/500000"
+      },
+      {
+        "args": {
+          "amount": "-7682.60",
+          "rate": "2271.29"
+        },
+        "expected": "-8724706277/50000",
+        "reply": "-8724706277/50000"
+      },
+      {
+        "args": {
+          "amount": "2165.74",
+          "rate": "-7390.67"
+        },
+        "expected": "-80031348229/500000",
+        "reply": "-80031348229/500000"
+      },
+      {
+        "args": {
+          "amount": "-6758.82",
+          "rate": "-4422.16"
+        },
+        "expected": "18680364657/62500",
+        "reply": "18680364657/62500"
+      },
+      {
+        "args": {
+          "amount": "6975.85",
+          "rate": "-2863.58"
+        },
+        "expected": "-19975904543/100000",
+        "reply": "-19975904543/100000"
+      },
+      {
+        "args": {
+          "amount": "-8188.52",
+          "rate": "-417.80"
+        },
+        "expected": "427645457/12500",
+        "reply": "427645457/12500"
+      },
+      {
+        "args": {
+          "amount": "2795.03",
+          "rate": "-6599.97"
+        },
+        "expected": "-184471141491/1000000",
+        "reply": "-184471141491/1000000"
+      },
+      {
+        "args": {
+          "amount": "-6683.96",
+          "rate": "7048.24"
+        },
+        "expected": "-14721923197/31250",
+        "reply": "-14721923197/31250"
+      },
+      {
+        "args": {
+          "amount": "9893.47",
+          "rate": "1373.11"
+        },
+        "expected": "135848225917/1000000",
+        "reply": "135848225917/1000000"
+      },
+      {
+        "args": {
+          "amount": "3735.21",
+          "rate": "7122.87"
+        },
+        "expected": "266054152527/1000000",
+        "reply": "266054152527/1000000"
+      },
+      {
+        "args": {
+          "amount": "2232.50",
+          "rate": "-5164.65"
+        },
+        "expected": "-92240649/800",
+        "reply": "-92240649/800"
+      },
+      {
+        "args": {
+          "amount": "634.30",
+          "rate": "-7839.00"
+        },
+        "expected": "-49722777/1000",
+        "reply": "-49722777/1000"
+      },
+      {
+        "args": {
+          "amount": "-3617.18",
+          "rate": "9595.85"
+        },
+        "expected": "-34709916703/100000",
+        "reply": "-34709916703/100000"
+      },
+      {
+        "args": {
+          "amount": "8066.77",
+          "rate": "5369.87"
+        },
+        "expected": "433175062199/1000000",
+        "reply": "433175062199/1000000"
+      },
+      {
+        "args": {
+          "amount": "-3239.08",
+          "rate": "-6487.99"
+        },
+        "expected": "52537796623/250000",
+        "reply": "52537796623/250000"
+      },
+      {
+        "args": {
+          "amount": "-8951.96",
+          "rate": "-7820.29"
+        },
+        "expected": "175017308171/250000",
+        "reply": "175017308171/250000"
+      },
+      {
+        "args": {
+          "amount": "5796.98",
+          "rate": "4275.55"
+        },
+        "expected": "24785277839/100000",
+        "reply": "24785277839/100000"
+      },
+      {
+        "args": {
+          "amount": "4769.57",
+          "rate": "822.39"
+        },
+        "expected": "39224466723/1000000",
+        "reply": "39224466723/1000000"
+      },
+      {
+        "args": {
+          "amount": "331.16",
+          "rate": "1355.16"
+        },
+        "expected": "280484241/62500",
+        "reply": "280484241/62500"
+      },
+      {
+        "args": {
+          "amount": "-6588.74",
+          "rate": "6550.17"
+        },
+        "expected": "-215786835429/500000",
+        "reply": "-215786835429/500000"
+      },
+      {
+        "args": {
+          "amount": "6735.82",
+          "rate": "-7270.38"
+        },
+        "expected": "-122429927529/250000",
+        "reply": "-122429927529/250000"
+      },
+      {
+        "args": {
+          "amount": "8259.74",
+          "rate": "-8802.50"
+        },
+        "expected": "-1454127227/2000",
+        "reply": "-1454127227/2000"
+      },
+      {
+        "args": {
+          "amount": "9570.11",
+          "rate": "210.24"
+        },
+        "expected": "628756227/31250",
+        "reply": "628756227/31250"
+      }
+    ],
+    "nodes": 5,
+    "passed": true
+  },
+  "validationCompleted": true,
+  "decisions": {
+    "knowledge": "NO_CHANGE",
+    "programs": "NO_GAIN"
+  },
+  "recordHash": "63c4e9d3972480982efd1231cbf75a0285333399c899bfa6393503ad1fe39966"
+}
